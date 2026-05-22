@@ -1,0 +1,43 @@
+[0] Contents
+[0] DSM-5 Classification xiii
+[0] Preface xli
+[0] Section I DSM-5 Basics
+[1] Introduction 5
+[1] Use of the Manual 19
+[1] Cautionary Statement for Forensic Use of DSM-5 25
+[0] Section II Diagnostic Criteria and Codes
+[1] Neurodevelopmental Disorders 31
+[1] Schizophrenia Spectrum and Other Psychotic Disorders 87
+[1] Bipolar and Related Disorders 123
+[1] Depressive Disorders 155
+[1] Anxiety Disorders 189
+[1] Obsessive-Compulsive and Related Disorders 235
+[1] Trauma- and Stressor-Related Disorders 265
+[1] Dissociative Disorders 291
+[1] Somatic Symptom and Related Disorders 309
+[1] Feeding and Eating Disorders 329
+[1] Elimination Disorders 355
+[1] Sleep-Wake Disorders 361
+[1] Sexual Dysfunctions 423
+[1] Gender Dysphoria 451
+[1] Disruptive, Impulse-Control, and Conduct Disorders 461
+[1] Substance-Related and Addictive Disorders 481
+[1] Neurocognitive Disorders 591
+[1] Personality Disorders 645
+[1] Paraphilic Disorders 685
+[1] Other Mental Disorders 707
+[1] Medication-Induced Movement Disorders and Other Adverse Effects of Medication 709
+[1] Other Conditions That May Be a Focus of Clinical Attention 715
+[0] Section III Emerging Measures and Models
+[1] Assessment Measures 733
+[1] Cultural Formulation 749
+[1] Alternative DSM-5 Model for Personality Disorders 761
+[1] Conditions for Further Study 783
+[0] Appendix
+[1] Highlights of Changes From DSM-IV to DSM-5 809
+[1] Glossary of Technical Terms 817
+[1] Glossary of Cultural Concepts of Distress 833
+[1] Alphabetical Listing of DSM-5 Diagnoses and Codes (ICD-9-CM and ICD-10-CM) 839
+[1] Numerical Listing of DSM-5 Diagnoses and Codes (ICD-9-CM) 863
+[1] Numerical Listing of DSM-5 Diagnoses and Codes (ICD-10-CM) 877
+[1] DSM-5 Advisors and Other Contributors 897

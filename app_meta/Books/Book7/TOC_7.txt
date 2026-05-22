@@ -1,0 +1,392 @@
+[0] 1. METHODS | 1
+[1] Overview of Methods Used in Histology | 1
+[1] Tissue Preparation | 2
+[1] Histochemistry and Cytochemistry | 3
+[1] Folder 1.1 Clinical Correlation: Frozen Sections | 4
+[1] Folder 1.2 Functional Considerations: Feulgen Microspectrophotometry | 7
+[1] Folder 1.3 Clinical Correlation: Monoclonal Antibodies in Medicine | 9
+[1] Folder 1.4 Proper Use of the Light Microscope | 11
+[1] Microscopy | 13
+[0] 2. CELL CYTOPLASM | 22
+[1] Overview of the Cell and Cytoplasm | 22
+[1] Membranous Organelles | 25
+[1] Folder 2.1 Clinical Correlation: Lysosomal Storage Diseases | 42
+[1] Nonmembranous Organelles | 56
+[1] Folder 2.2 Clinical Correlation: Abnormalities in Microtubules and Filaments | 68
+[1] Inclusions | 71
+[1] Folder 2.3 Clinical Correlation: Abnormal Duplication of Centrioles and Cancer | 72
+[1] Cytoplasmic Matrix | 73
+[0] 3. THE CELL NUCLEUS | 75
+[1] Overview of the Nucleus | 75
+[1] Nuclear Components | 75
+[1] Folder 3.1 Clinical Correlation: Cytogenetic Testing | 80
+[1] Folder 3.2 Clinical Correlation: Regulation of Cell Cycle and Cancer Treatment | 81
+[1] Cell Renewal | 84
+[1] Cell Cycle | 86
+[1] Cell Death | 93
+[0] 4. TISSUES: CONCEPT AND CLASSIFICATION | 98
+[1] Overview of Tissues | 98
+[1] Epithelium | 99
+[1] Connective Tissue | 99
+[1] Muscle Tissue | 100
+[1] Nerve Tissue | 101
+[1] Histogenesis of Tissues | 102
+[1] Identifying Tissues | 102
+[1] Folder 4.1 Clinical Correlation: Ovarian Teratomas | 103
+[0] 5. EPITHELIAL TISSUE | 105
+[1] Overview of Epithelial Structure and Function | 105
+[1] Classification of Epithelium | 106
+[1] Cell Polarity | 107
+[1] Folder 5.1 Clinical Correlation: Epithelial Metaplasia | 109
+[1] The Apical Domain and its Modifications | 109
+[1] Folder 5.2 Clinical Correlation: Primary Ciliary Dyskinesia | 120
+[1] The Lateral Domain and its Specializations in Cell-To-Cell Adhesion | 121
+[1] Folder 5.3 Clinical Correlation: Junctional Complexes as a Target of Pathogenic Agents | 128
+[1] The Basal Domain and its Specializations in Cell-To-Extracellular Matrix Adhesion | 134
+[1] Folder 5.4 Functional Considerations: Basement Membrane and Basal Lamina Terminology | 138
+[1] Glands | 146
+[1] Epithelial Cell Renewal | 150
+[1] Folder 5.5 Functional Considerations: Mucus and Serous Membranes | 150
+[1] Plate 1 Simple Squamous and Cuboidal Epithelia | 152
+[1] Plate 2 Simple and Stratified Epithelia | 154
+[1] Plate 3 Stratified Epithelia and Epithelioid Tissues | 156
+[0] 6. CONNECTIVE TISSUE | 158
+[1] General Structure and Function of Connective Tissue | 158
+[1] Embryonic Connective Tissue | 159
+[1] Connective Tissue Proper | 160
+[1] Connective Tissue Fibers | 161
+[1] Extracellular Matrix | 173
+[1] Connective Tissue Cells | 178
+[1] Folder 6.1 Clinical Correlation: Collagenopathies | 170
+[1] Folder 6.2 Clinical Correlation: Sun Exposure and Molecular Changes in Photoaged Skin | 173
+[1] Folder 6.3 Clinical Correlation: Role of Myofibroblasts in Wound Repair | 183
+[1] Folder 6.4 Functional Considerations: The Mononuclear
+[1] Phagocytotic System | 185
+[1] Folder 6.5 Clinical Correlation: The Role of Mast Cells and Basophils in Allergic Reactions | 188
+[1] Plate 4 Loose and Dense Irregular Connective Tissue | 192
+[1] Plate 5 Dense Regular Connective Tissue, Tendons, and Ligaments | 194
+[1] Plate 6 Elastic Fibers and Elastic Lamellae | 196
+ึ[0] 7. CARTILAGE | 198
+[1] Overview of Cartilage | 198
+[1] Hyaline Cartilage | 199
+[1] Folder 7.1 Clinical Correlation: Osteoarthritis | 199
+[1] Elastic Cartilage | 204
+[1] Fibrocartilage | 204
+[1] Chondrogenesis and Cartilage Growth | 206
+[1] Repair of Hyaline Cartilage | 207
+[1] Folder 7.2 Clinical Correlation: Malignant Tumors of the Cartilage; Chondrosarcomas | 208
+[1] Plate 7 Hyaline Cartilage | 210
+[1] Plate 8 Cartilage and the Developing Skeleton | 212
+[1] Plate 9 Elastic Cartilage | 214
+[1] Plate 10 Fibrocartilage | 216
+[0] 8. BONE | 218
+[1] Overview of Bone | 218
+[1] Bones and Bone Tissue | 219
+[1] General Structure of Bones | 220
+[1] Folder 8.1 Clinical Correlation: Joint Diseases | 221
+[1] Cells of Bone Tissue | 223
+[1] Bone Formation | 232
+[1] Folder 8.2 Clinical Correlation: Osteoporosis | 233
+[1] Folder 8.3 Clinical Correlation: Nutritional Factors in Bone Formation | 234
+[1] Biologic Mineralization and Matrix Vesicles | 241
+[1] Physiologic Aspects of Bone | 242
+[1] Folder 8.4 Functional Considerations: Hormonal Regulation of Bone Growth | 242
+[1] Plate 11 Bone, Ground Section | 244
+[1] Plate 12 Bone and Bone Tissue | 246
+[1] Plate 13 Endochondral Bone Formation | | 248
+[1] Plate 14 Endochondral Bone Formation II | 250
+[1] Plate 15 Intramembranous Bone Formation | 252
+[0] 9. ADIPOSE TISSUE | 254
+[1] Overview of Adipose Tissue | 254
+[1] White Adipose Tissue | 254
+[1] Brown Adipose Tissue | 259
+[1] Folder 9.1 Clinical Correlation: Obesity | 261
+[1] Folder 9.2 Clinical Correlation: Adipose Tissue Tumors | 262
+[1] Folder 9.3 Clinical Correlation: PET Scanning and Brown Adipose Tissue Interference | 264
+[1] Plate 16 Adipose Tissue | 266
+[0] 10. BLOOD | 268
+[1] Overview of Blood | 268
+[1] Plasma | 269
+[1] Erythrocytes | 270
+[1] Folder 10.1 — Clinical Correlation: ABO and Rh Blood Group Systems | 273
+[1] Folder 10.2 — Clinical Correlation: Hemoglobin in Patients with Diabetes | 274
+[1] Leukocytes | 275
+[1] Folder 10.3 Clinical Correlation: Hemoglobin Disorders | 276
+[1] Folder 10.4 — Clinical Correlation: Inherited Disorders of Neutrophils; Chronic Granulomatous Disease (CGD) | 281
+[1] Folder 10.5 — Clinical Correlation: Hemoglobin Breakdown and Jaundice | 281
+[1] Thrombocytes | 286
+[1] Formation of Blood Cells (Hemopoiesis) | 289
+[1] Bone Marrow | 298
+[1] Folder 10.6 — Clinical Correlation: Cellularity of the Bone Marrow | 300
+[1] Plate 17 Erythrocytes and Granulocytes | 302
+[1] Plate 18 Agranulocytes and Red Marrow | 304
+[1] Plate 19 Erythropoiesis | 306
+[1] Plate 20 Granulopoiesis | 308
+[0] 11. MUSCLE TISSUE | 310
+[1] Overview and Classification of Muscle | 310
+[1] Skeletal Muscle | 311
+[1] Folder 11.1 Functional Considerations: Muscle Metabolism and Ischemia | 316
+[1] Folder 11.2 — Clinical Correlation: Muscular Dystrophies— Dystrophin and Dystrophin- Associated Proteins | 319
+[1] Folder 11.3. Functional Considerations: The Sliding Filament Model | 323
+[1] Folder 11.4 Clinical Correlation: Myasthenia Gravis | 325
+[1] Cardiac Muscle | 327
+[1] Smooth Muscle | 331
+[1] Folder 11.5 Functional Considerations: Comparison of the Three Muscle Types | 337
+[1] Plate 21 Skeletal Muscle | | 340
+[1] Plate 22 Skeletal Muscle Il and Electron Microscopy | 342
+[1] Plate 23 Myotendinal Junction | 344
+[1] Plate 24 Cardiac Muscle | 346
+[1] Plate 25 Cardiac Muscle, Purkinje Fibers | 348
+[1] Plate 26 Smooth Muscle | | 350
+[0] 12. NERVE TISSUE | 352
+[1] Overview of the Nervous System | 352
+[1] Composition of Nerve Tissue | 353
+[1] The Neuron | 353
+[1] Folder 12.1. Clinical Correlation: Parkinson's Disease | 358
+[1] Supporting Cells of the Nervous System; The Neuroglia | 363
+[1] Folder 12.2 Clinical Correlation: Demyelinating Diseases | 366
+[1] Origin of Nerve Tissue Cells | 373
+[1] Organization of the Peripheral Nervous System | 375
+[1] Organization of the Autonomic Nervous System | 378
+[1] Organization of the Central Nervous System | 381
+[1] Response of Neurons to Injury | 386
+[1] Folder 12.3. Clinical Correlation: Gliosis: Scar formation in the CNS | 389
+[1] Plate 27 Sympathetic and Dorsal Root Ganglia | 390
+[1] Plate 28 Peripheral Nerve | 392
+[1] Plate 29 Cerebrum | 394
+[1] Plate 30 Cerebellum | 396
+[1] Plate 31 Spinal Cord | 398
+[0] 13. CARDIOVASCULAR SYSTEM | 400
+[1] Overview of the Cardiovascular System | 400
+[1] Heart | 402
+[1] General Features of Arteries and Veins | 408
+[1] Folder 13.1. Clinical Correlation: Atherosclerosis | 411
+[1] Arteries | 414
+[1] Folder 13.2 _ Clinical Correlation: Hypertension | 416
+[1] Capillaries | 421
+[1] Arteriovenous Shunts | 423
+[1] Veins | 424
+[1] Atypical Blood Vessels | 426
+[1] Lymphatic Vessels | 427
+[1] Folder 13.3. Clinical Correlation: Ischemic Heart Disease | 429
+[1] Plate 32 Heart | 432
+[1] Plate 33 Aorta | 434
+[1] Plate 34 Muscular Arteries and Veins | 436
+[1] Plate 35 Arterioles, Venules, and Lymphatic Vessels | 438
+[0] 14. LYMPHATIC SYSTEM | 440
+[1] Overview of the Lymphatic System | 440
+[1] Cells of the Lymphatic System | 441
+[1] Lymphatic Tissues and Organs | 453
+[1] Folder 14.1 Functional Considerations: Origin of the Names T Lymphocyte and B Lymphocyte | 447
+[1] Folder 14.2 Clinical Correlation: Hypersensitivity Reactions | 447
+[1] Folder 14.3 Clinical Correlation: Human Immunodeficiency Virus (HIV) and Acquired Immunodeficiency Syndrome (AIDS) | 455
+[1] Folder 14.4 Clinical Correlation: Reactive (Inflammatory) Lymphadenitis | 466
+[1] Plate 36 Palatine Tonsil | 476
+[1] Plate 37 Lymph Node | | 478
+[1] Plate 38 Lymph Node II | 480
+[1] Plate 39 Spleen | | 482
+[1] Plate 40 Spleen II | 484 
+[1] Plate 41 Thymus | 486
+[0] 15. INTEGUMENTARY SYSTEM | 488
+[1] Overview of the Integumentary System | 488
+[1] Layers of the Skin | 489
+[1] Folder 15.1 Clinical Correlation: Cancers of Epidermal Origin | 492
+[1] Cells of the Epidermis | 493
+[1] Folder 15.2 Functional Considerations: Skin Color | 499
+[1] Structures of Skin | 501
+[1] Folder 15.3 Functional Considerations: Hair Growth and Hair Characteristics | 504
+[1] Folder 15.4 Functional Considerations: The Role of Sebum | 505
+[1] Folder 15.5 Clinical Correlation: Sweating and Disease | 507
+[1] Folder 15.6 Clinical Correlation: Skin Repair | 512
+[1] Plate 42 Skin I | 514
+[1] Plate 43 Skin II | 516
+[1] Plate 44 Apocrine and Eccrine Sweat Glands | 518
+[1] Plate 45 Sweat and Sebaceous Glands | 520
+[1] Plate 46 Integument and Sensory Organs | 522
+[1] Plate 47 Hair Follicle and Nail | 524
+[0] 16. DIGESTIVE SYSTEM I: ORAL CAVITY AND ASSOCIATED STRUCTURES | 526
+[1] Overview of the Digestive System | 526
+[1] Oral Cavity | 527
+[1] Tongue | 529
+[1] Folder 16.1 Clinical Correlation: The Genetic Basis of Taste | 533
+[1] Teeth and Supporting Tissues | 534
+[1] Folder 16.2 — Clinical Correlation: Classification of Permanent (Secondary) and Deciduous (Primary) Dentition | 534
+[1] Salivary Glands | 545
+[1] Folder 16.3 — Clinical Correlation: Dental Caries | 547
+[1] Folder 16.4 — Clinical Correlation: Salivary Gland Tumors | 555
+[1] Plate 48 Lip, A Mucocutaneous Junction | 556
+[1] Plate 49 Tongue | | 558
+[1] Plate 50 Tongue II - Foliate Papillae and Taste Buds | 560
+[1] Plate 51 Submandibular Gland | 562
+[1] Plate 52 Parotid Gland | 564
+[1] Plate 53 Sublingual Gland | 566
+[0] 17. DIGESTIVE SYSTEM II: ESOPHAGUS AND GASTROINTESTINAL TRACT | 568
+[1] Overview of the Esophagus and Gastrointestinal Tract | 569
+[1] Esophagus | 572
+[1] Stomach | 574
+[1] Folder 17.1 Clinical Correlation: Pernicious Anemia and Peptic Ulcer Disease | 578
+[1] Folder 17.2 — Clinical Correlation: Zollinger-Ellison Syndrome | 580
+[1] Folder 17.3 Functional Considerations: The Gastrointestinal Endocrine System | 581
+[1] Small Intestine | 586
+[1] Folder 17.4 — Functional Considerations: Digestive and Absorptive Functions of Enterocytes | 587
+[1] Folder 17.5 — Functional Considerations: Immune Functions of the Alimentary Canal | 595
+[1] Large Intestine | 597
+[1] Folder 17.6 — Clinical Correlation: The Pattern of Lymph Vessel Distribution and Diseases of the Large Intestine | 602
+[1] Plate 54 Esophagus | 606
+[1] Plate 55 Esophagus And Stomach, Cardiac Region | 608
+[1] Plate 56 Stomach | | 610
+[1] Plate 57 Stomach II | 612
+[1] Plate 58 Gastroduodenal Junction | 614
+[1] Plate 59 Duodenum | 616
+[1] Plate 60 Jejunum | 618
+[1] Plate 61 lleum | 620
+[1] Plate 62 Colon | 622
+[1] Plate 63 Appendix | 624
+[1] Plate 64 Anal Canal | 626
+[0] 18. DIGESTIVE SYSTEM III: LIVER, GALLBLADDER, AND PANCREAS | 628
+[1] Liver | 628
+[1] Folder 18.1 Clinical Correlation: Lipoproteins | 630
+[1] Folder 18.2 Clinical Correlation: Congestive Heart Failure and Liver Necrosis | 635
+[1] Gallbladder | 643
+[1] Pancreas | 647
+[1] Folder 18.3. Insulin Production and Alzheimer’s Disease | 655
+[1] Folder 18.4 Functional Considerations: Insulin Synthesis, an Example of Posttranslational Processing | 655
+[1] Plate 65 Liver I |656
+[1] Plate 66 Liver II | 658
+[1] Plate 67 Gallbladder | 660
+[1] Plate 68 Pancreas | 662
+[0] 19. RESPIRATORY SYSTEM | 664
+[1] Overview of the Respiratory System | 664
+[1] Nasal Cavities | 665
+[1] Pharynx | 670
+[1] Larynx | 670
+[1] Trachea | 670
+[1] Folder 19.1 Clinical Correlations: Squamous Metaplasia in the Respiratory Tract | 672
+[1] Bronchi | 676
+[1] Bronchioles | 677
+[1] Alveoli | 678
+[1] Folder 19.2 Clinical Correlations: Cystic Fibrosis | 685 
+[1] Folder 19.3 Clinical Correlations: Emphysema and Pneumonia | 686
+[1] Blood Supply | 687
+[1] Lymphatic Vessels | 687
+[1] Nerves | 687
+[1] Plate 69 Olfactory Mucosa | 688
+[1] Plate 70 Larynx | 690
+[1] Plate 71 Trachea | 692
+[1] Plate 72 Bronchioles and End Respiratory Passages | 694
+[1] Plate 73 Terminal Bronchiole, Respiratory Bronchiole, and Alveolus | 696
+[0] 20. URINARY SYSTEM | 698
+[1] Overview of the Urinary System | 698
+[1] Folder 20.1 Functional Considerations: Kidney and Vitamin D | 699
+[1] General Structure of the Kidney | 699
+[1] Folder 20.2 Clinical Correlation: Antiglomerular Basement Membrane Antibody-Induced Glomerulonephritis; Goodpasture Syndrome | 712
+[1] Folder 20.3 Clinical Correlation: Examination of the Urine—Urinalysis | 714
+[1] Kidney Tubule Function | 714
+[1] Folder 20.4 Clinical Correlation: Renin—Angiotensin—Aldosterone System and Hypertension | 714
+[1] Folder 20.5 Functional Considerations: Structure and Function of Aquaporin Water Channels | 717
+[1] Interstitial Cells | 720
+[1] Histophysiology of the Kidney | 720
+[1] Folder 20.6 Functional Considerations: Hormonal Regulation of Collecting Duct Function | 721
+[1] Blood Supply | 721
+[1] Lymphatic Vessels | 723
+[1] Nerve Supply | 723
+[1] Ureter, Urinary Bladder, and Urethra | 723
+[1] Plate 74 KIDNEY I | 728
+[1] Plate 75 KIDNEY II | 730
+[1] Plate 76 KIDNEY III | 732
+[1] Plate 77 KIDNEY IV | 734
+[1] Plate 78 URETER | 736
+[1] Plate 79 URINARY BLADDER | 738
+[0] 21. ENDOCRINE ORGANS | 740
+[1] Overview of the Endocrine System | 740
+[1] Pituitary Gland (Hypophysis) | 742
+[1] Folder 21.1 Functional Considerations: Regulation of Pituitary Gland Secretion | 743
+[1] Folder 21.2 Clinical Correlation: Principles of Endocrine Diseases | 750
+[1] Hypothalamus | 751
+[1] Pineal Gland | 752
+[1] Folder 21.3 Clinical Correlation: Pathologies Associated with ADH Secretion | 753
+[1] Thyroid Gland | 755
+[1] Folder 21.4 Clinical Correlation: Abnormal Thyroid Function | 758
+[1] Parathyroid Glands | 760
+[1] Adrenal Glands | 762
+[1] Folder 21.5 Clinical Correlation: Chromaffin Cells and Pheochromocytoma | 766
+[1] Folder 21.6 Functional Considerations: Biosynthesis of Adrenal Hormones | 769
+[1] Plate 80 Pituitary I | 772
+[1] Plate 81 Pituitary Il | 774
+[1] Plate 82 Pineal Gland | 776
+[1] Plate 83 Parathyroid and Thyroid Glands | 778
+[1] Plate 84 Adrenal Gland I |780
+[1] Plate 85 Adrenal Gland II | 782
+[0] 22. MALE REPRODUCTIVE SYSTEM | 784
+[1] Overview of the Male Reproductive System | 784
+[1] Testis | 784
+[1] Folder 22.1 Functional Considerations: Hormonal Regulation of Spermatogenesis | 788
+[1] Folder 22.2 Clinical Correlation: Factors Affecting Spermatogenesis | 789
+[1] Spermatogenesis | 792
+[1] Seminiferous Tubules | 798
+[1] Intratesticular Ducts | 802
+[1] Folder 22.3 Clinical Correlation: Sperm-Specific Antigens and the Immune Response | 803
+[1] Excurrent Duct System | 803
+[1] Accessory Sex Glands | 808
+[1] Prostate Gland | 808
+[1] Folder 22.4 Clinical Correlation: Benign Prostatic Hypertrophy and Cancer of the Prostate | 811
+[1] Semen | 813
+[1] Penis | 813
+[1] Folder 22.5 Clinical Correlation: Mechanism of Erection and Erectile Dysfunction | 815
+[1] Plate 86 Testis || 818
+[1] Plate 87 Testis Il | 820
+[1] Plate 88 Efferent Ductules and Epididymis | 822
+[1] Plate 89 Spermatic Cord and Ductus Deferens | 824
+[1] Plate 90 Prostate Gland | 826
+[1] Plate 91 Seminal Vesicle | 828
+[0] 23. FEMALE REPRODUCTIVE SYSTEM | 830
+[1] Overview of the Female Reproductive System | 830
+[1] Ovary | 831
+[1] Folder 23.1. Clinical Correlation: Polycystic Ovarian Disease | 839
+[1] Folder 23.2 _ Clinical Correlation: In Vitro Fertilization | 844
+[1] Uterine Tubes | 845
+[1] Folder 23.3. Functional Considerations: Summary of Hormonal Regulation of the Ovarian Cycle | 846
+[1] Uterus | 848
+[1] Placenta | 854
+[1] Folder 23.4 —_ Clinical Correlation: Fate of the Mature Placenta at Birth | 860
+[1] Vagina | 860
+[1] External Genitalia | 861
+[1] Folder 23.5 Clinical Correlation: Cytologic Pap Smears | 862
+[1] Mammary Glands | 863
+[1] Folder 23.6 — Clinical Correlation: Cervix and HPV Infections | 868
+[1] Folder 23.7 Functional Considerations: Lactation and Infertility | 870
+[1] Plate 92 Ovary I | 872
+[1] Plate 93 Ovary II | 874
+[1] Plate 94 Corpus Luteum | 876
+[1] Plate 95 Uterine Tube | 878
+[1] Plate 96 Uterus I| 880
+[1] Plate 97 Uterus II | 882
+[1] Plate 98 Cervix | 884
+[1] Plate 99 Placenta I | 886
+[1] Plate 100 Placenta II | 888
+[1] Plate 101 Vagina | 890
+[1] Plate 102 Mammary Gland-Inactive Stage | 892
+[1] Plate 103 Mammary Gland, Late Proliferative and Lactating Stages | 894
+[0] 24. EYE | 896
+[1] Overview of the Eye | 896
+[1] General Structure of the Eye | 896
+[1] Microscopic Structure of the Eye | 899
+[1] Folder 24.1 Clinical Correlation: Glaucoma | 905
+[1] Folder 24.2 Clinical Correlation: Retinal Detachment | 908
+[1] Folder 24.3 Clinical Correlation: Age-Related Macular Degeneration (ARMD) | 909
+[1] Folder 24.4 — Clinical Correlation: Conjunctivitis | 917
+[1] Plate 104 Eye I | 920
+[1] Plate 105 Eye II: Retina | 922
+[1] Plate 106 Eye Ill: Anterior Segment | 924
+[1] Plate 107 Eye IV: Sclera, Cornea, and Lens | 926
+[0] 25. EAR | 928
+[1] Overview of the Ear | 928
+[1] External Ear | 928
+[1] Middle Ear | 929
+[1] Internal Ear | 932
+[1] Folder 25.1 Clinical Correlation: Otosclerosis | 933
+[1] Folder 25.2 Clinical Correlation: Hearing Loss—Vestibular Dysfunction | 934
+[1] Folder 25.3 Clinical Correlation: Vertigo | 937
+[1] Plate 108 Ear | 946
+[1] Plate 109 Cochlear Canal and Organ of Corti | 948
+

@@ -1,0 +1,48 @@
+Section I Principles of Practice
+Chapter 1: Initial Assessment and Communication by Jonathan S. Berek, Paula J. Adams Hillard 2
+Chapter 2: Principles of Patient Care by Joanna M. Cain 23
+Chapter 3: Safety and Quality by John P. Keats, Joseph C. Gambone 34
+Chapter 4: Clinical Research by Maureen G. Phipps, Daniel W. Cramer 47
+Section II Basic Principles 
+Chapter 5: Anatomy and Embryology by Eric R. Sokol, Rene Genadry, Jean R. Anderson 62
+Chapter 6: Molecular Biology and Genetics by Oliver Dorigo, Otoniel Mart´ınez-Maza, Jonathan S. Berek 112
+Chapter 7: Reproductive Physiology by David L. Olive, Steven F. Palter 138
+Section III Preventive and Primary Care
+Chapter 8: Preventive Health Care and Screening by Paula J. Adams Hillard 160 
+Chapter 9: Primary Care by Sharon T. Phelan, Thomas E. Nolan 180
+Chapter 10: Family Planning by Phillip G. Stubblefield, Danielle M. Roncari 211
+Chapter 11: Sexuality, Sexual Dysfunction, and Sexual Assault by Rosemary Basson, David A. Baram 270
+Chapter 12: Common Psychiatric Problems by Nada Logan Stotland 305
+Chapter 13: Complementary Therapy by Tracy W. Gaudet 335
+Section IV General Gynecology
+Chapter 14: Benign Diseases of the Female Reproductive Tract by Paula J. Adams Hillard 374
+Chapter 15: Uterine Fibroids by William H. Parker 438
+Chapter 16: Pelvic Pain and Dysmenorrhea by Andrea J. Rapkin, Leena Nathan 470
+Chapter 17: Endometriosis by Thomas M. D’Hooghe 505
+Chapter 18: Genitourinary Infections and Sexually Transmitted Diseases by David E. Soper 557
+Chapter 19: Intraepithelial Disease of the Cervix, Vagina, and Vulva by Francisco Garcia, Kenneth D. Hatch, Jonathan S. Berek 574
+Chapter 20: Early Pregnancy Loss and Ectopic Pregnancy by Amy J. Voedisch, Carrie E. Frederick, Antonia F. Nicosia, Thomas G. Stovall 619
+Chapter 21: Benign Breast Disease by Camelia A. Lawrence, Baiba J. Grube, Armando E. Giuliano 652
+Section V Operative Gynecology
+Chapter 22: Preoperative Evaluation and Postoperative Management by Daniel L. Clarke-Pearson, Emily Ko, Lisa Abaid, Kevin Schuler 682
+Chapter 23: Gynecologic Endoscopy by Malcolm G. Munro, Andrew I. Brill, William H. Parker 749
+Chapter 24: Hysterectomy by Tommaso Falcone, Thomas G. Stovall 803
+Chapter 25: Robotic Operations by Javier F. Magrina 843 
+Section VI Urogynecology and Pelvic Reconstructive Surgery
+Chapter 26: Lower Urinary Tract Disorders by Shawn A. Menefee, Ingrid Nygaard 862
+Chapter 27: Pelvic Organ Prolapse by Jonathan L. Gleason, Holly E. Richter, R. Edward Varner 906
+Chapter 28: Anorectal Dysfunction by Robert E. Gutman, Geoffrey W. Cundiff 940
+Section VII Reproductive Endocrinology
+Chapter 29: Puberty by Robert W. Rebar, Arasen A. V. Paupoo 992
+Chapter 30: Amenorrhea by Valerie L. Baker, Wendy J. Schillings, Howard D. McClamrock 1035
+Chapter 31: Endocrine Disorders by Oumar Kuzbari, Jessie Dorais, C. Matthew Peterson 1066
+Chapter 32: Infertility and Assisted Reproductive Technology by Mira Aubuchon, Richard O. Burney, Danny J. Schust, Mylene W.M. Yao 1133
+Chapter 33: Recurrent Pregnancy Loss by Ruth B. Lathi, Danny J. Schust 1190
+Chapter 34: Menopause by Jan L. Shifren, Isaac Schiff 1233 
+Section VIII Gynecologic Oncology
+Chapter 35: Uterine Cancer by Sean C. Dowdy, Andrea Mariani, John R. Lurain 1250 
+Chapter 36: Cervical and Vaginal Cancer by Caela Miller, John C. Elkas 1304
+Chapter 37: Ovarian, Fallopian Tube, and Peritoneal Cancer by Jonathan S. Berek, Teri A. Longacre, Michael Friedlander 1350 
+Chapter 38: Vulvar Cancer by Christine H. Holschneider, Jonathan S. Berek 1428
+Chapter 39: Gestational Trophoblastic Disease by Ross S. Berkowitz, Donald P. Goldstein 1458 
+Chapter 40: Breast Cancer by Junko Ozao-Choy, Armando E. Giuliano 1479

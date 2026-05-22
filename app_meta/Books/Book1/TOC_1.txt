@@ -1,0 +1,349 @@
+Contents
+[1] 1 The Body
+[2] What is anatomy? 2
+[3] How can gross anatomy be studied? 2
+[3] Important anatomical terms 2
+[2] Imaging 3
+[3] Diagnostic imaging techniques 3
+[3] Image interpretation 6
+[4] Plain radiography 6
+[4] Computed tomography 7
+[4] Magnetic resonance imaging 7
+[4] Nuclear medicine imaging 7
+[3] Safety in imaging 8
+[2] Body systems 8
+[3] Skeletal system 8
+[4] Cartilage 8
+[4] Bone 8
+[4] Joints 10
+[3] Skin and fascias 13
+[4] Skin 13
+[4] Fascia 14
+[3] Muscular system 14
+[3] Cardiovascular system 15
+[3] Lymphatic system 16
+[4] Lymphatic vessels 16
+[4] Lymph nodes 16
+[4] Lymphatic trunks and ducts 17
+[3] Nervous system 18
+[4] Central nervous system 18
+[4] Functional subdivisions of the CNS 19
+[3] Other systems 30
+[1] 2 Back
+[2] Regional anatomy 32
+[3] Skeletal framework 32
+[4] Vertebrae 32
+[4] Intervertebral foramina 37
+[4] Posterior spaces between vertebral arches 38
+[4] Curvatures of vertebral column 38
+[3] Joints 40
+[4] Joints between vertebrae in the back 40
+[3] Ligaments 41
+[4] Anterior and posterior longitudinal ligaments 41
+[4] Ligamenta flava 42
+[4] Supraspinous ligament and ligamentum
+[4] nuchae 42
+[4] Interspinous ligaments 42
+[3] Back musculature 43
+[4] Superficial group of back muscles 43
+[4] Intermediate group of back muscles 45
+[4] Deep group of back muscles 46
+[4] Thoracolumbar fascia 48
+[3] Spinal cord 49
+[4] Vasculature 50
+[4] Meninges 52
+[4] Arrangement of structures in the vertebral canal 53
+[4] Spinal nerves 53
+[1] 3 Thorax
+[2] Regional anatomy 58
+[3] Pectoral region 58
+[4] Breast 58
+[4] Muscles of the pectoral region 60
+[3] Thoracic wall 60
+[4] Superior thoracic aperture 61
+[4] Inferior thoracic aperture 62
+[4] Skeletal framework 62
+[4] Intercostal spaces 71
+[3] Diaphragm 75
+[4] Venous drainage 77
+[4] Innervation 77
+[3] Movements of the thoracic wall and diaphragm during breathing 77
+[3] Pleural cavities 78
+[4] Pleura 78
+[4] Lungs 81
+[3] Mediastinum 93
+[4] Middle mediastinum 94
+[4] Superior mediastinum 116
+[4] Posterior mediastinum 123
+[4] Anterior mediastinum 129
+[1] 4 Abdomen
+[2] Regional anatomy 134
+[3] Surface topography 134
+[4] Four-quadrant pattern 134
+[4] Nine-region pattern 134
+[3] Abdominal wall 135
+[4] Superficial fascia 136
+[4] Anterolateral muscles 136
+[4] Extraperitoneal fascia 140
+[4] Peritoneum 141
+[4] Innervation 141
+[4] Arterial supply and venous drainage 142
+[4] Lymphatic drainage 143
+[3] Groin 143
+[4] Inguinal canal 144
+[3] Abdominal viscera 149
+[4] Peritoneum 149
+[4] Peritoneal cavity 150
+[4] Organs 153
+[4] Arterial supply to the gastrointestinal tract 172
+[4] Venous drainage 177
+[4] Lymphatics 180
+[4] Innervation 180
+[3] Posterior abdominal region 185
+[4] Posterior abdominal wall 185
+[4] Viscera 189
+[4] Vasculature 195
+[4] Lymphatic system 199
+[4] Nervous system in the posterior abdominal
+[4] region 200
+[4] Sympathetic trunks and splanchnic nerves 201
+[1] 5 Pelvis and Perineum
+[2] Regional anatomy 208
+[3] Pelvis 208
+[4] Bones 208
+[4] Joints 211
+[4] Orientation 212
+[4] Gender differences 212
+[4] True pelvis 212
+[4] Viscera 220
+[4] Fascia 230
+[4] Peritoneum 230
+[4] Nerves 232
+[4] Blood vessels 239
+[4] Lymphatics 243
+[3] Perineum 244
+[4] Borders and ceiling 244
+[4] Ischio-anal fossae and their anterior recesses 245
+[4] Anal triangle 246
+[4] Urogenital triangle 246
+[4] Somatic nerves 252
+[4] Visceral nerves 253
+[4] Blood vessels 253
+[4] Veins 255
+[4] Lymphatics 255
+[1] 6 Lower Limb
+[2] Regional anatomy 266
+[3] The Hip 267
+[4] Bony pelvis 267
+[4] Proximal femur 270
+[4] Hip joint 272
+[4] Gateways to the lower limb 274
+[4] Nerves 276
+[4] Arteries 276
+[4] Veins 276
+[4] Lymphatics 278
+[4] Deep fascia and the saphenous opening 279
+[4] Femoral triangle 280
+[3] Gluteal region 281
+[4] Muscles 282
+[4] Nerves 283
+[4] Arteries 286
+[4] Veins 287
+[4] Lymphatics 287
+[3] Thigh 287
+[4] Bones 288
+[4] Muscles 291
+[4] Arteries 294
+[4] Veins 298
+[4] Nerves 298
+[4] Knee joint 300
+[4] Tibiofibular joint 305
+[4] Popliteal fossa 306
+[3] Leg 307
+[4] Bones 308
+[4] Joints 309
+[4] Posterior compartment of leg 309
+[4] Lateral compartment of leg 313
+[3] Foot 315
+[4] Bones 316
+[4] Joints 319
+[4] Tarsal tunnel, retinacula, and arrangement of major
+[4] structures at the ankle 326
+[4] Arches of the foot 327
+[4] Plantar aponeurosis 328
+[4] Fibrous sheaths of toes 328
+[4] Extensor hoods 328
+[4] Intrinsic muscles 329
+[4] Arteries 332
+[4] Veins 334
+[4] Nerves 334
+[1] 7 Upper Limb
+[2] Regional anatomy 342
+[3] Shoulder 343
+[4] Bones 344
+[4] Joints 346
+[4] Muscles 351
+[3] Posterior scapular region 351
+[4] Gateways to the posterior scapular region 351
+[4] Nerves 354
+[4] Arteries and veins 354
+[3] Axilla 355
+[4] Axillary inlet 355
+[4] Anterior wall 356
+[4] Medial wall 357
+[4] Lateral wall 358
+[4] Posterior wall 358
+[4] Gateways in the posterior wall 359
+[4] Floor 359
+[4] Contents of the axilla 360
+[3] Arm 370
+[4] Bones 370
+[4] Muscles 373
+[4] Nerves 374
+[4] Arteries and veins 375
+[3] Elbow joint 377
+[3] Cubital fossa 380
+[3] Forearm 382
+[4] Bones 383
+[4] Joints 384
+[3] Anterior compartment of the forearm 385
+[4] Muscles 385
+[4] Arteries and veins 387
+[4] Nerves 388
+[3] Posterior compartment of forearm 390
+[4] Muscles 390
+[4] Arteries and veins 392
+[4] Nerves 392
+[3] Hand 394
+[4] Bones 394
+[4] Joints 397
+[4] Carpal tunnel and structures at the wrist 398
+[4] Palmar aponeurosis 399
+[4] Anatomical snuffbox 400
+[4] Fibrous digital sheaths 400
+[4] Extensor hoods 401
+[4] Muscles 402
+[4] Arteries and veins 403
+[4] Nerves 407
+[1] 8 Head and Neck
+[2] Regional anatomy 415
+[3] Head 416
+[3] Neck 416
+[3] Skull 416
+[4] Anterior view 416
+[4] Lateral view 418
+[4] Posterior view 420
+[4] Superior view 421
+[4] Inferior view 421
+[3] Cranial cavity 424
+[4] Roof 424
+[4] Floor 425
+[3] Meninges 429
+[4] Cranial dura mater 429
+[4] Arachnoid mater 432
+[4] Pia mater 432
+[4] Meningeal spaces 432
+[3] Brain and its blood supply 434
+[4] Brain 434
+[4] Blood supply 435
+[4] Venous drainage 437
+[3] Cranial nerves 440
+[4] Olfactory nerve [I] 440
+[4] Optic nerve [II] 441
+[4] Oculomotor nerve [III] 441
+[4] Trochlear nerve [IV] 442
+[4] Trigeminal nerve [V] 442
+[4] Ophthalmic nerve [V1] 443
+[4] Maxillary nerve [V2] 444
+[4] Mandibular nerve [V3] 444
+[4] Abducent nerve [VI] 444
+[4] Facial nerve [VII] 444
+[4] Vestibulocochlear nerve [VIII] 445
+[4] Glossopharyngeal nerve [IX] 445
+[4] Vagus nerve [X] 446
+[4] Accessory nerve [XI] 446
+[4] Hypoglossal nerve [XII] 446
+[3] Face 446
+[4] Muscles 446
+[4] Parotid gland 451
+[4] Innervation 453
+[4] Vessels 456
+[3] Scalp 459
+[4] Layers 459
+[4] Innervation 460
+[4] Vessels 461
+[4] Lymphatic drainage 462
+[3] Orbit 463
+[4] Bony orbit 463
+[4] Eyelids 464
+[4] Lacrimal apparatus 467
+[4] Sensory innervation 469
+[4] Fissures and foramina 469
+[4] Fascial specializations 471
+[4] Muscles 472
+[4] Vessels 475
+[4] Innervation 476
+[4] Eyeball 479
+[3] Ear 482
+[4] External ear 483
+[4] Middle ear 487
+[4] Internal ear 491
+[3] Temporal and infratemporal fossae 495
+[4] Bony framework 495
+[4] Temporomandibular joints 497
+[4] Masseter muscle 499
+[4] Temporal fossa 500
+[4] Infratemporal fossa 501
+[3] Pterygopalatine fossa 509
+[4] Skeletal framework 510
+[4] Gateways 511
+[4] Contents 511
+[3] Neck 515
+[4] Fascia 516
+[4] Superficial venous drainage 519
+[4] Anterior triangle of the neck 519
+[4] Posterior triangle of the neck 530
+[4] Root of the neck 534
+[3] Pharynx 540
+[4] Skeletal framework 541
+[4] Pharyngeal wall 542
+[4] Fascia 543
+[4] Gaps in the pharyngeal wall and structures passing
+[4] through them 543
+[4] Nasopharynx 544
+[4] Oropharynx 545
+[4] Laryngopharynx 546
+[4] Tonsils 546
+[4] Vessels 546
+[4] Nerves 547
+[3] Larynx 548
+[4] Laryngeal cartilages 549
+[4] Extrinsic ligaments 550
+[4] Intrinsic ligaments 551
+[4] Laryngeal joints 553
+[4] Cavity of the larynx 554
+[4] Intrinsic muscles 555
+[4] Function of the larynx 556
+[4] Vessels 558
+[4] Nerves 559
+[3] Nasal cavities 559
+[4] Lateral wall 560
+[4] Regions 560
+[4] Skeletal framework 561
+[4] External nose 562
+[4] Paranasal sinuses 562
+[4] Walls, floor, and roof 564
+[4] Choanae 566
+[4] Gateways 566
+[4] Vessels 567
+[4] Innervation 568
+[3] Oral cavity 571
+[4] Skeletal framework 571
+[4] Walls: the cheeks 574
+[4] Floor 574
+[4] Tongue 574
+[4] Salivary glands 580
+[4] Roof—palate 583
+[4] Oral fissure and lips 586
+[4] Oropharyngeal isthmus 586
+[4] Teeth and gingivae 587

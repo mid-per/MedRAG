@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.egg-info/
+
+# Conda/venv
+rag_env_gpu/
+venv/
+env/
+
+# FAISS indexes (too large for git)
+app_meta/index/*.faiss
+app_meta/index/*.pkl
+app_base/index/*.faiss
+app_base/index/*.pkl
+
+# Parent summary cache (regenerable)
+app_meta/index/parent_summary_cache.json
+
+# Database (user data)
+app_meta/web/medrag.db
+app_base/web/*.db
+
+# Results files
+app_meta/results/
+app_base/results/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large model files
+*.bin
+*.safetensors

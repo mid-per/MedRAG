@@ -1,0 +1,53 @@
+[0] Preface
+[0] Section 1: Cellular Physiology
+[1] 1 Principles of Cell and Membrane Function, 2
+[1] 2 Homeostasis: Volume and Composition of Body Fluid Compartments, 17
+[1] 3 Signal Transduction, Membrane Receptors, Second Messengers, and Regulation of Gene Expression, 35
+[0] Section 2: The Nervous System
+[1] 4 The Nervous System: Introduction to Cells and Systems, 52
+[1] 5 Generation and Conduction of Action Potentials, 65
+[1] 6 Synaptic Transmission, 84
+[1] 7 The Somatosensory System, 108
+[1] 8 The Special Senses, 127
+[1] 9 Organization of Motor Function, 161
+[1] 10 Integrative Functions of the Nervous System, 208
+[1] 11 The Autonomic Nervous System and Its Central Control, 226
+[0] Section 3: Muscle
+[1] 12 Skeletal Muscle Physiology, 242
+[1] 13 Cardiac Muscle, 268
+[1] 14 Smooth Muscle, 280
+[0] Section 4: The Cardiovascular System
+[1] 15 Overview of Circulation, 301
+[1] 16 Elements of Cardiac Function, 304
+[1] 17 Properties of the Vasculature, 345
+[1] 18 Regulation of the Heart and Vasculature, 386
+[1] 19 Integrated Control of the Cardiovascular System, 410
+[0] Section 5: The Respiratory System
+[1] 20 Introduction to the Respiratory System, 434
+[1] 21 Static Lung and Chest Wall Mechanics, 447
+[1] 22 Dynamic Lung and Chest Wall Mechanics, 456
+[1] 23 Ventilation, Perfusion, and Ventilation/Perfusion Relationships, 466
+[1] 24 Oxygen and Carbon Dioxide Transport, 480
+[1] 25 Control of Respiration, 489
+[1] 26 Nonphysiological Functions of the Lung: Host Defense and Metabolism, 498
+[0] Section 6: Gastrointestinal Physiology
+[1] 27 Functional Anatomy and General Principles of Regulation in the Gastrointestinal Tract, 511
+[1] 28 The Cephalic, Oral, and Esophageal Phases of the Integrated Response to a Meal, 520
+[1] 29 The Gastric Phase of the Integrated Response to a Meal, 529
+[1] 30 The Small Intestinal Phase of the Integrated Response to a Meal, 541
+[1] 31 The Colonic Phase of the Integrated Response to a Meal, 559
+[1] 32 Transport and Metabolic Functions of the Liver, 568
+[0] Section 7: The Renal System
+[1] 33 Elements of Renal Function, 581
+[1] 34 Solute and Water Transport along the Nephron: Tubular Function, 603
+[1] 35 Control of Body Fluid Osmolality and Volume, 623
+[1] 36 Potassium, Calcium, and Phosphate Homeostasis, 647
+[1] 37 Role of the Kidneys in the Regulation of Acid-Base Balance, 670
+[0] Section 8: The Endocrine and Reproductive Systems
+[1] 38 Introduction to the Endocrine System, 686
+[1] 39 Hormonal Regulation of Energy Metabolism, 698
+[1] 40 Hormonal Regulation of Calcium and Phosphate Metabolism, 722
+[1] 41 The Hypothalamus and Pituitary Gland, 733
+[1] 42 The Thyroid Gland, 753
+[1] 43 The Adrenal Gland, 766
+[1] 44 The Male and Female Reproductive Systems, 787

@@ -1,0 +1,4349 @@
+[
+  {
+    "node_id": "1",
+    "parent_id": null,
+    "level": 0,
+    "title": "PART I AN INTRODUCTION TO IMMUNOBIOLOGY AND INNATE IMMUNITY",
+    "start_chunk": 76
+  },
+  {
+    "node_id": "1.1",
+    "parent_id": "1",
+    "level": 1,
+    "title": "Chapter 1 Basic Concepts in Immunology",
+    "start_chunk": 76
+  },
+  {
+    "node_id": "1.1.1",
+    "parent_id": "1.1",
+    "level": 2,
+    "title": "The origins of vertebrate immune cells.",
+    "start_chunk": 89
+  },
+  {
+    "node_id": "1.1.2",
+    "parent_id": "1.1",
+    "level": 2,
+    "title": "Principles of innate immunity.",
+    "start_chunk": 91
+  },
+  {
+    "node_id": "1.1.2.1",
+    "parent_id": "1.1.2",
+    "level": 3,
+    "title": "1-1 Commensal organisms cause little host damage while pathogens damage host tissues by a variety of mechanisms.",
+    "start_chunk": 96
+  },
+  {
+    "node_id": "1.1.2.2",
+    "parent_id": "1.1.2",
+    "level": 3,
+    "title": "1-2 Anatomic and chemical barriers are the first defense against pathogens.",
+    "start_chunk": 103
+  },
+  {
+    "node_id": "1.1.2.3",
+    "parent_id": "1.1.2",
+    "level": 3,
+    "title": "1-3 The immune system is activated by inflammatory inducers that indicate the presence of pathogens or tissue damage.",
+    "start_chunk": 111
+  },
+  {
+    "node_id": "1.1.2.4",
+    "parent_id": "1.1.2",
+    "level": 3,
+    "title": "1-4 The myeloid lineage comprises most of the cells of the innate immune system.",
+    "start_chunk": 118
+  },
+  {
+    "node_id": "1.1.2.5",
+    "parent_id": "1.1.2",
+    "level": 3,
+    "title": "1-5 Sensor cells express pattern recognition receptors that provide an initial discrimination between self and nonself.",
+    "start_chunk": 129
+  },
+  {
+    "node_id": "1.1.2.6",
+    "parent_id": "1.1.2",
+    "level": 3,
+    "title": "1-6 Sensor cells induce an inflammatory response by producing mediators such as chemokines and cytokines.",
+    "start_chunk": 134
+  },
+  {
+    "node_id": "1.1.2.7",
+    "parent_id": "1.1.2",
+    "level": 3,
+    "title": "1-7 Innate lymphocytes and natural killer cells are effector cells that share similarities with lymphoid lineages of the adaptive immune system.",
+    "start_chunk": 146
+  },
+  {
+    "node_id": "1.1.2.8",
+    "parent_id": "1.1.2",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "1.1.3",
+    "parent_id": "1.1",
+    "level": 2,
+    "title": "Principles of adaptive immunity.",
+    "start_chunk": 151
+  },
+  {
+    "node_id": "1.1.3.1",
+    "parent_id": "1.1.3",
+    "level": 3,
+    "title": "1-8 The interaction of antigens with antigen receptors induces lymphocytes to acquire effector and memory activity.",
+    "start_chunk": 157
+  },
+  {
+    "node_id": "1.1.3.2",
+    "parent_id": "1.1.3",
+    "level": 3,
+    "title": "1-9 Antibodies and T-cell receptors are composed of constant and variable regions that provide distinct functions.",
+    "start_chunk": 165
+  },
+  {
+    "node_id": "1.1.3.3",
+    "parent_id": "1.1.3",
+    "level": 3,
+    "title": "1-10 Antibodies and T-cell receptors recognize antigens by fundamentally different mechanisms.",
+    "start_chunk": 172
+  },
+  {
+    "node_id": "1.1.3.4",
+    "parent_id": "1.1.3",
+    "level": 3,
+    "title": "1-11 Antigen-receptor genes are assembled by somatic gene rearrangements of incomplete receptor gene segments.",
+    "start_chunk": 178
+  },
+  {
+    "node_id": "1.1.3.5",
+    "parent_id": "1.1.3",
+    "level": 3,
+    "title": "1-12 Lymphocytes activated by antigen give rise to clones of antigen-specific effector cells that mediate adaptive immunity.",
+    "start_chunk": 181
+  },
+  {
+    "node_id": "1.1.3.6",
+    "parent_id": "1.1.3",
+    "level": 3,
+    "title": "1-13 Lymphocytes with self-reactive receptors are normally eliminated during development or are functionally inactivated.",
+    "start_chunk": 192
+  },
+  {
+    "node_id": "1.1.3.7",
+    "parent_id": "1.1.3",
+    "level": 3,
+    "title": "1-14 Lymphocytes mature in the bone marrow or the thymus and then congregate in lymphoid tissues throughout the body.",
+    "start_chunk": 196
+  },
+  {
+    "node_id": "1.1.3.8",
+    "parent_id": "1.1.3",
+    "level": 3,
+    "title": "1-15 Adaptive immune responses are initiated by antigen and antigen-presenting cells in secondary lymphoid tissues.",
+    "start_chunk": 203
+  },
+  {
+    "node_id": "1.1.3.9",
+    "parent_id": "1.1.3",
+    "level": 3,
+    "title": "1-16 Lymphocytes encounter and respond to antigen in the peripheral lymphoid organs.",
+    "start_chunk": 207
+  },
+  {
+    "node_id": "1.1.3.10",
+    "parent_id": "1.1.3",
+    "level": 3,
+    "title": "1-17 Mucosal surfaces have specialized immune structures that orchestrate responses to environmental microbial encounters.",
+    "start_chunk": 223
+  },
+  {
+    "node_id": "1.1.3.11",
+    "parent_id": "1.1.3",
+    "level": 3,
+    "title": "1-18 Lymphocytes activated by antigen proliferate in the peripheral lymphoid organs, generating effector cells and immunological memory.",
+    "start_chunk": 231
+  },
+  {
+    "node_id": "1.1.3.12",
+    "parent_id": "1.1.3",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "1.1.4",
+    "parent_id": "1.1",
+    "level": 2,
+    "title": "The effector mechanisms of immunity.",
+    "start_chunk": 244
+  },
+  {
+    "node_id": "1.1.4.1",
+    "parent_id": "1.1.4",
+    "level": 3,
+    "title": "1-19 Innate immune responses can select from several effector modules to protect against different types of pathogens.",
+    "start_chunk": 248
+  },
+  {
+    "node_id": "1.1.4.2",
+    "parent_id": "1.1.4",
+    "level": 3,
+    "title": "1-20 Antibodies protect against extracellular pathogens and their toxic products.",
+    "start_chunk": 253
+  },
+  {
+    "node_id": "1.1.4.3",
+    "parent_id": "1.1.4",
+    "level": 3,
+    "title": "1-21 T cells orchestrate cell-mediated immunity and regulate B-cell responses to most antigens.",
+    "start_chunk": 262
+  },
+  {
+    "node_id": "1.1.4.4",
+    "parent_id": "1.1.4",
+    "level": 3,
+    "title": "1-22 Inherited and acquired defects in the immune system result in increased susceptibility to infection.",
+    "start_chunk": 278
+  },
+  {
+    "node_id": "1.1.4.5",
+    "parent_id": "1.1.4",
+    "level": 3,
+    "title": "1-23 Understanding adaptive immune responses is important for the control of allergies, autoimmune disease, and the rejection of transplanted organs.",
+    "start_chunk": 284
+  },
+  {
+    "node_id": "1.1.4.6",
+    "parent_id": "1.1.4",
+    "level": 3,
+    "title": "1-24 Vaccination is the most effective means of controlling infectious diseases.",
+    "start_chunk": 289
+  },
+  {
+    "node_id": "1.1.4.7",
+    "parent_id": "1.1.4",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "1.1.4.8",
+    "parent_id": "1.1.4",
+    "level": 3,
+    "title": "Summary to Chapter 1.",
+    "start_chunk": 298
+  },
+  {
+    "node_id": "1.1.4.9",
+    "parent_id": "1.1.4",
+    "level": 3,
+    "title": "Questions.",
+    "start_chunk": 6323
+  },
+  {
+    "node_id": "1.1.4.10",
+    "parent_id": "1.1.4",
+    "level": 3,
+    "title": "References.",
+    "start_chunk": 6355
+  },
+  {
+    "node_id": "1.2",
+    "parent_id": "1",
+    "level": 1,
+    "title": "Chapter 2 Innate Immunity: The First Lines of Defense",
+    "start_chunk": 380
+  },
+  {
+    "node_id": "1.2.1",
+    "parent_id": "1.2",
+    "level": 2,
+    "title": "Anatomic barriers and initial chemical defenses.",
+    "start_chunk": 384
+  },
+  {
+    "node_id": "1.2.1.1",
+    "parent_id": "1.2.1",
+    "level": 3,
+    "title": "2-1 Infectious diseases are caused by diverse living agents that replicate in their hosts.",
+    "start_chunk": 390
+  },
+  {
+    "node_id": "1.2.1.2",
+    "parent_id": "1.2.1",
+    "level": 3,
+    "title": "2-2 Epithelial surfaces of the body provide the first barrier against infection.",
+    "start_chunk": 405
+  },
+  {
+    "node_id": "1.2.1.3",
+    "parent_id": "1.2.1",
+    "level": 3,
+    "title": "2-3 Infectious agents must overcome innate host defenses to establish a focus of infection.",
+    "start_chunk": 417
+  },
+  {
+    "node_id": "1.2.1.4",
+    "parent_id": "1.2.1",
+    "level": 3,
+    "title": "2-4 Epithelial cells and phagocytes produce several kinds of antimicrobial proteins.",
+    "start_chunk": 425
+  },
+  {
+    "node_id": "1.2.1.5",
+    "parent_id": "1.2.1",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "1.2.2",
+    "parent_id": "1.2",
+    "level": 2,
+    "title": "The complement system and innate immunity.",
+    "start_chunk": 442
+  },
+  {
+    "node_id": "1.2.2.1",
+    "parent_id": "1.2.2",
+    "level": 3,
+    "title": "2-5 The complement system recognizes features of microbial surfaces and marks them for destruction by coating them with C3b.",
+    "start_chunk": 452
+  },
+  {
+    "node_id": "1.2.2.2",
+    "parent_id": "1.2.2",
+    "level": 3,
+    "title": "2-6 The lectin pathway uses soluble receptors that recognize microbial surfaces to activate the complement cascade.",
+    "start_chunk": 465
+  },
+  {
+    "node_id": "1.2.2.3",
+    "parent_id": "1.2.2",
+    "level": 3,
+    "title": "2-7 The classical pathway is initiated by activation of the C1 complex and is homologous to the lectin pathway.",
+    "start_chunk": 480
+  },
+  {
+    "node_id": "1.2.2.4",
+    "parent_id": "1.2.2",
+    "level": 3,
+    "title": "2-8 Complement activation is largely confined to the surface on which it is initiated.",
+    "start_chunk": 487
+  },
+  {
+    "node_id": "1.2.2.5",
+    "parent_id": "1.2.2",
+    "level": 3,
+    "title": "2-9 The alternative pathway is an amplification loop for C3b formation that is accelerated by properdin in the presence of pathogens.",
+    "start_chunk": 492
+  },
+  {
+    "node_id": "1.2.2.6",
+    "parent_id": "1.2.2",
+    "level": 3,
+    "title": "2-10 Membrane and plasma proteins that regulate the formation and stability of C3 convertases determine the extent of complement activation.",
+    "start_chunk": 503
+  },
+  {
+    "node_id": "1.2.2.7",
+    "parent_id": "1.2.2",
+    "level": 3,
+    "title": "2-11 Complement developed early in the evolution of multicellular organisms.",
+    "start_chunk": 510
+  },
+  {
+    "node_id": "1.2.2.8",
+    "parent_id": "1.2.2",
+    "level": 3,
+    "title": "2-12 Surface-bound C3 convertase deposits large numbers of C3b fragments on pathogen surfaces and generates C5 convertase activity.",
+    "start_chunk": 517
+  },
+  {
+    "node_id": "1.2.2.9",
+    "parent_id": "1.2.2",
+    "level": 3,
+    "title": "2-13 Ingestion of complement-tagged pathogens by phagocytes is mediated by receptors for the bound complement proteins.",
+    "start_chunk": 521
+  },
+  {
+    "node_id": "1.2.2.10",
+    "parent_id": "1.2.2",
+    "level": 3,
+    "title": "2-14 The small fragments of some complement proteins initiate a local inflammatory response.",
+    "start_chunk": 531
+  },
+  {
+    "node_id": "1.2.2.11",
+    "parent_id": "1.2.2",
+    "level": 3,
+    "title": "2-15 The terminal complement proteins polymerize to form pores in membranes that can kill certain pathogens.",
+    "start_chunk": 538
+  },
+  {
+    "node_id": "1.2.2.12",
+    "parent_id": "1.2.2",
+    "level": 3,
+    "title": "2-16 Complement control proteins regulate all three pathways of complement activation and protect the host from their destructive effects.",
+    "start_chunk": 544
+  },
+  {
+    "node_id": "1.2.2.13",
+    "parent_id": "1.2.2",
+    "level": 3,
+    "title": "2-17 Pathogens produce several types of proteins that can inhibit complement activation.",
+    "start_chunk": 557
+  },
+  {
+    "node_id": "1.2.2.14",
+    "parent_id": "1.2.2",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "1.2.2.15",
+    "parent_id": "1.2.2",
+    "level": 3,
+    "title": "Summary to Chapter 2.",
+    "start_chunk": 566
+  },
+  {
+    "node_id": "1.2.2.16",
+    "parent_id": "1.2.2",
+    "level": 3,
+    "title": "Questions.",
+    "start_chunk": 6323
+  },
+  {
+    "node_id": "1.2.2.17",
+    "parent_id": "1.2.2",
+    "level": 3,
+    "title": "References.",
+    "start_chunk": 6355
+  },
+  {
+    "node_id": "1.3",
+    "parent_id": "1",
+    "level": 1,
+    "title": "Chapter 3 The Induced Responses of Innate Immunity",
+    "start_chunk": 661
+  },
+  {
+    "node_id": "1.3.1",
+    "parent_id": "1.3",
+    "level": 2,
+    "title": "Pattern recognition by cells of the innate immune system.",
+    "start_chunk": 663
+  },
+  {
+    "node_id": "1.3.1.1",
+    "parent_id": "1.3.1",
+    "level": 3,
+    "title": "3-1 After entering tissues, many microbes are recognized, ingested, and killed by phagocytes.",
+    "start_chunk": 671
+  },
+  {
+    "node_id": "1.3.1.2",
+    "parent_id": "1.3.1",
+    "level": 3,
+    "title": "3-2 G-protein-coupled receptors on phagocytes link microbe recognition with increased efficiency of intracellular killing.",
+    "start_chunk": 688
+  },
+  {
+    "node_id": "1.3.1.3",
+    "parent_id": "1.3.1",
+    "level": 3,
+    "title": "3-3 Microbial recognition and tissue damage initiate an inflammatory response.",
+    "start_chunk": 716
+  },
+  {
+    "node_id": "1.3.1.4",
+    "parent_id": "1.3.1",
+    "level": 3,
+    "title": "3-4 Toll-like receptors represent an ancient pathogen-recognition system.",
+    "start_chunk": 733
+  },
+  {
+    "node_id": "1.3.1.5",
+    "parent_id": "1.3.1",
+    "level": 3,
+    "title": "3-5 Mammalian Toll-like receptors are activated by many different pathogen-associated molecular patterns.",
+    "start_chunk": 739
+  },
+  {
+    "node_id": "1.3.1.6",
+    "parent_id": "1.3.1",
+    "level": 3,
+    "title": "3-6 TLR-4 recognizes bacterial lipopolysaccharide in association with the host accessory proteins MD-2 and CD14.",
+    "start_chunk": 757
+  },
+  {
+    "node_id": "1.3.1.7",
+    "parent_id": "1.3.1",
+    "level": 3,
+    "title": "3-7 TLRs activate NFκB, AP-1, and IRF transcription factors to induce the expression of inflammatory cytokines and type I interferons.",
+    "start_chunk": 761
+  },
+  {
+    "node_id": "1.3.1.8",
+    "parent_id": "1.3.1",
+    "level": 3,
+    "title": "3-8 The NOD-like receptors are intracellular sensors of bacterial infection and cellular damage.",
+    "start_chunk": 781
+  },
+  {
+    "node_id": "1.3.1.9",
+    "parent_id": "1.3.1",
+    "level": 3,
+    "title": "3-9 NLRP proteins react to infection or cellular damage through an inflammasome to induce cell death and inflammation.",
+    "start_chunk": 796
+  },
+  {
+    "node_id": "1.3.1.10",
+    "parent_id": "1.3.1",
+    "level": 3,
+    "title": "3-10 The RIG-I-like receptors detect cytoplasmic viral RNAs and activate MAVS to induce type I interferon production and pro‑inflammatory cytokines.",
+    "start_chunk": 810
+  },
+  {
+    "node_id": "1.3.1.11",
+    "parent_id": "1.3.1",
+    "level": 3,
+    "title": "3-11 Cytosolic DNA sensors signal through STING to induce production of type I interferons.",
+    "start_chunk": 818
+  },
+  {
+    "node_id": "1.3.1.12",
+    "parent_id": "1.3.1",
+    "level": 3,
+    "title": "3-12 Activation of innate sensors in macrophages and dendritic cells triggers changes in gene expression that have far‑reaching effects on the immune response.",
+    "start_chunk": 826
+  },
+  {
+    "node_id": "1.3.1.13",
+    "parent_id": "1.3.1",
+    "level": 3,
+    "title": "3-13 Toll signaling in Drosophila is downstream of a distinct set of pathogen-recognition molecules.",
+    "start_chunk": 829
+  },
+  {
+    "node_id": "1.3.1.14",
+    "parent_id": "1.3.1",
+    "level": 3,
+    "title": "3-14 TLR and NOD genes have undergone extensive diversification in both invertebrates and some primitive chordates.",
+    "start_chunk": 834
+  },
+  {
+    "node_id": "1.3.1.15",
+    "parent_id": "1.3.1",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "1.3.2",
+    "parent_id": "1.3",
+    "level": 2,
+    "title": "Induced innate responses to infection.",
+    "start_chunk": 839
+  },
+  {
+    "node_id": "1.3.2.1",
+    "parent_id": "1.3.2",
+    "level": 3,
+    "title": "3-15 Cytokines and their receptors fall into distinct families of structurally related proteins.",
+    "start_chunk": 841
+  },
+  {
+    "node_id": "1.3.2.2",
+    "parent_id": "1.3.2",
+    "level": 3,
+    "title": "3-16 Cytokine receptors of the hematopoietin family are associated with the JAK family of tyrosine kinases, which activate STAT transcription factors.",
+    "start_chunk": 851
+  },
+  {
+    "node_id": "1.3.2.3",
+    "parent_id": "1.3.2",
+    "level": 3,
+    "title": "3-17 Chemokines released by macrophages and dendritic cells recruit effector cells to sites of infection.",
+    "start_chunk": 868
+  },
+  {
+    "node_id": "1.3.2.4",
+    "parent_id": "1.3.2",
+    "level": 3,
+    "title": "3-18 Cell-adhesion molecules control interactions between leukocytes and endothelial cells during an inflammatory response.",
+    "start_chunk": 878
+  },
+  {
+    "node_id": "1.3.2.5",
+    "parent_id": "1.3.2",
+    "level": 3,
+    "title": "3-19 Neutrophils make up the first wave of cells that cross the blood vessel wall to enter an inflamed tissue.",
+    "start_chunk": 889
+  },
+  {
+    "node_id": "1.3.2.6",
+    "parent_id": "1.3.2",
+    "level": 3,
+    "title": "3-20 TNF-α is an important cytokine that triggers local containment of infection but induces shock when released systemically.",
+    "start_chunk": 901
+  },
+  {
+    "node_id": "1.3.2.7",
+    "parent_id": "1.3.2",
+    "level": 3,
+    "title": "3-21 Cytokines made by macrophages and dendritic cells induce a systemic reaction known as the acute-phase response.",
+    "start_chunk": 905
+  },
+  {
+    "node_id": "1.3.2.8",
+    "parent_id": "1.3.2",
+    "level": 3,
+    "title": "3-22 Interferons induced by viral infection make several contributions to host defense.",
+    "start_chunk": 925
+  },
+  {
+    "node_id": "1.3.2.9",
+    "parent_id": "1.3.2",
+    "level": 3,
+    "title": "3-23 Several types of innate lymphoid cells provide protection in early infection.",
+    "start_chunk": 939
+  },
+  {
+    "node_id": "1.3.2.10",
+    "parent_id": "1.3.2",
+    "level": 3,
+    "title": "3-24 NK cells are activated by type I interferon and macrophage-derived cytokines.",
+    "start_chunk": 944
+  },
+  {
+    "node_id": "1.3.2.11",
+    "parent_id": "1.3.2",
+    "level": 3,
+    "title": "3-25 NK cells express activating and inhibitory receptors to distinguish between healthy and infected cells.",
+    "start_chunk": 950
+  },
+  {
+    "node_id": "1.3.2.12",
+    "parent_id": "1.3.2",
+    "level": 3,
+    "title": "3-26 NK-cell receptors belong to several structural families, the KIRs, KLRs, and NCRs.",
+    "start_chunk": 958
+  },
+  {
+    "node_id": "1.3.2.13",
+    "parent_id": "1.3.2",
+    "level": 3,
+    "title": "3-27 NK cells express activating receptors that recognize ligands induced on infected cells or tumor cells.",
+    "start_chunk": 967
+  },
+  {
+    "node_id": "1.3.2.14",
+    "parent_id": "1.3.2",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "1.3.2.15",
+    "parent_id": "1.3.2",
+    "level": 3,
+    "title": "Summary to Chapter 3.",
+    "start_chunk": 975
+  },
+  {
+    "node_id": "1.3.2.16",
+    "parent_id": "1.3.2",
+    "level": 3,
+    "title": "Questions.",
+    "start_chunk": 6323
+  },
+  {
+    "node_id": "1.3.2.17",
+    "parent_id": "1.3.2",
+    "level": 3,
+    "title": "References.",
+    "start_chunk": 6355
+  },
+  {
+    "node_id": "2",
+    "parent_id": null,
+    "level": 0,
+    "title": "Part II The Recognition of Antigen",
+    "start_chunk": 1214
+  },
+  {
+    "node_id": "2.1",
+    "parent_id": "2",
+    "level": 1,
+    "title": "Chapter 4 Antigen Recognition by B-cell and T-cell Receptors",
+    "start_chunk": 1214
+  },
+  {
+    "node_id": "2.1.1",
+    "parent_id": "2.1",
+    "level": 2,
+    "title": "The structure of a typical antibody molecule.",
+    "start_chunk": 1216
+  },
+  {
+    "node_id": "2.1.1.1",
+    "parent_id": "2.1.1",
+    "level": 3,
+    "title": "4-1 IgG antibodies consist of four polypeptide chains.",
+    "start_chunk": 1229
+  },
+  {
+    "node_id": "2.1.1.2",
+    "parent_id": "2.1.1",
+    "level": 3,
+    "title": "4-2 Immunoglobulin heavy and light chains are composed of constant and variable regions.",
+    "start_chunk": 1236
+  },
+  {
+    "node_id": "2.1.1.3",
+    "parent_id": "2.1.1",
+    "level": 3,
+    "title": "4-3 The domains of an immunoglobulin molecule have similar structures.",
+    "start_chunk": 1239
+  },
+  {
+    "node_id": "2.1.1.4",
+    "parent_id": "2.1.1",
+    "level": 3,
+    "title": "4-4 The antibody molecule can readily be cleaved into functionally distinct fragments.",
+    "start_chunk": 1245
+  },
+  {
+    "node_id": "2.1.1.5",
+    "parent_id": "2.1.1",
+    "level": 3,
+    "title": "4-5 The hinge region of the immunoglobulin molecule allows flexibility in binding to multiple antigens.",
+    "start_chunk": 1251
+  },
+  {
+    "node_id": "2.1.1.6",
+    "parent_id": "2.1.1",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "2.1.2",
+    "parent_id": "2.1",
+    "level": 2,
+    "title": "The interaction of the antibody molecule with specific antigen.",
+    "start_chunk": 1217
+  },
+  {
+    "node_id": "2.1.2.1",
+    "parent_id": "2.1.2",
+    "level": 3,
+    "title": "4-6 Localized regions of hypervariable sequence form the antigen-binding site.",
+    "start_chunk": 1258
+  },
+  {
+    "node_id": "2.1.2.2",
+    "parent_id": "2.1.2",
+    "level": 3,
+    "title": "4-7 Antibodies bind antigens via contacts in CDRs that are complementary to the size and shape of the antigen.",
+    "start_chunk": 1266
+  },
+  {
+    "node_id": "2.1.2.3",
+    "parent_id": "2.1.2",
+    "level": 3,
+    "title": "4-8 Antibodies bind to conformational shapes on the surfaces of antigens using a variety of noncovalent forces.",
+    "start_chunk": 1272
+  },
+  {
+    "node_id": "2.1.2.4",
+    "parent_id": "2.1.2",
+    "level": 3,
+    "title": "4-9 Antibody interaction with intact antigens is influenced by steric constraints.",
+    "start_chunk": 1279
+  },
+  {
+    "node_id": "2.1.2.5",
+    "parent_id": "2.1.2",
+    "level": 3,
+    "title": "4-10 Some species generate antibodies with alternative structures.",
+    "start_chunk": 1285
+  },
+  {
+    "node_id": "2.1.2.6",
+    "parent_id": "2.1.2",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "2.1.3",
+    "parent_id": "2.1",
+    "level": 2,
+    "title": "Antigen recognition by T cells.",
+    "start_chunk": 1218
+  },
+  {
+    "node_id": "2.1.3.1",
+    "parent_id": "2.1.3",
+    "level": 3,
+    "title": "4-11 The TCRα:β heterodimer is very similar to a Fab fragment of immunoglobulin.",
+    "start_chunk": 1297
+  },
+  {
+    "node_id": "2.1.3.2",
+    "parent_id": "2.1.3",
+    "level": 3,
+    "title": "4-12 A T-cell receptor recognizes antigen in the form of a complex of a foreign peptide bound to an MHC molecule.",
+    "start_chunk": 1307
+  },
+  {
+    "node_id": "2.1.3.3",
+    "parent_id": "2.1.3",
+    "level": 3,
+    "title": "4-13 There are two classes of MHC molecules with distinct subunit compositions but similar three-dimensional structures.",
+    "start_chunk": 1310
+  },
+  {
+    "node_id": "2.1.3.4",
+    "parent_id": "2.1.3",
+    "level": 3,
+    "title": "4-14 Peptides are stably bound to MHC molecules, and also serve to stabilize the MHC molecule on the cell surface.",
+    "start_chunk": 1321
+  },
+  {
+    "node_id": "2.1.3.5",
+    "parent_id": "2.1.3",
+    "level": 3,
+    "title": "4-15 MHC class I molecules bind short peptides of 8–10 amino acids by both ends.",
+    "start_chunk": 1324
+  },
+  {
+    "node_id": "2.1.3.6",
+    "parent_id": "2.1.3",
+    "level": 3,
+    "title": "4-16 The length of the peptides bound by MHC class II molecules is not constrained.",
+    "start_chunk": 1333
+  },
+  {
+    "node_id": "2.1.3.7",
+    "parent_id": "2.1.3",
+    "level": 3,
+    "title": "4-17 The crystal structures of several peptide:MHC:T-cell receptor complexes show a similar orientation of the T-cell receptor over the peptide:MHC complex.",
+    "start_chunk": 1338
+  },
+  {
+    "node_id": "2.1.3.8",
+    "parent_id": "2.1.3",
+    "level": 3,
+    "title": "4-18 The CD4 and CD8 cell-surface proteins of T cells directly contact MHC molecules and are required to make an effective response to antigen.",
+    "start_chunk": 1338
+  },
+  {
+    "node_id": "2.1.3.9",
+    "parent_id": "2.1.3",
+    "level": 3,
+    "title": "4-19 The two classes of MHC molecules are expressed differentially on cells.",
+    "start_chunk": 1344
+  },
+  {
+    "node_id": "2.1.3.10",
+    "parent_id": "2.1.3",
+    "level": 3,
+    "title": "4-20 A distinct subset of T cells bears an alternative receptor made up of γ and δ chains.",
+    "start_chunk": 1350
+  },
+  {
+    "node_id": "2.1.3.11",
+    "parent_id": "2.1.3",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "2.1.3.12",
+    "parent_id": "2.1.3",
+    "level": 3,
+    "title": "Summary to Chapter 4.",
+    "start_chunk": 1373
+  },
+  {
+    "node_id": "2.1.3.13",
+    "parent_id": "2.1.3",
+    "level": 3,
+    "title": "Questions.",
+    "start_chunk": 6323
+  },
+  {
+    "node_id": "2.1.3.14",
+    "parent_id": "2.1.3",
+    "level": 3,
+    "title": "References.",
+    "start_chunk": 6355
+  },
+  {
+    "node_id": "2.2",
+    "parent_id": "2",
+    "level": 1,
+    "title": "Chapter 5 The Generation of Lymphocyte Antigen Receptors",
+    "start_chunk": 1525
+  },
+  {
+    "node_id": "2.2.1",
+    "parent_id": "2.2",
+    "level": 2,
+    "title": "Primary immunoglobulin gene rearrangement.",
+    "start_chunk": 1540
+  },
+  {
+    "node_id": "2.2.1.1",
+    "parent_id": "2.2.1",
+    "level": 3,
+    "title": "5-1 Immunoglobulin genes are rearranged in the progenitors of antibody-producing cells.",
+    "start_chunk": 1540
+  },
+  {
+    "node_id": "2.2.1.2",
+    "parent_id": "2.2.1",
+    "level": 3,
+    "title": "5-2 Complete genes that encode a variable region are generated by the somatic recombination of separate gene segments.",
+    "start_chunk": 1546
+  },
+  {
+    "node_id": "2.2.1.3",
+    "parent_id": "2.2.1",
+    "level": 3,
+    "title": "5-3 Multiple contiguous V gene segments are present at each immunoglobulin locus.",
+    "start_chunk": 1550
+  },
+  {
+    "node_id": "2.2.1.4",
+    "parent_id": "2.2.1",
+    "level": 3,
+    "title": "5-4 Rearrangement of V, D, and J gene segments is guided by flanking DNA sequences.",
+    "start_chunk": 1561
+  },
+  {
+    "node_id": "2.2.1.5",
+    "parent_id": "2.2.1",
+    "level": 3,
+    "title": "5-5 The reaction that recombines V, D, and J gene segments involves both lymphocyte-specific and ubiquitous DNA-modifying enzymes.",
+    "start_chunk": 1567
+  },
+  {
+    "node_id": "2.2.1.6",
+    "parent_id": "2.2.1",
+    "level": 3,
+    "title": "5-6 The diversity of the immunoglobulin repertoire is generated by four main processes.",
+    "start_chunk": 1588
+  },
+  {
+    "node_id": "2.2.1.7",
+    "parent_id": "2.2.1",
+    "level": 3,
+    "title": "5-7 The multiple inherited gene segments are used in different combinations.",
+    "start_chunk": 1590
+  },
+  {
+    "node_id": "2.2.1.8",
+    "parent_id": "2.2.1",
+    "level": 3,
+    "title": "5-8 Variable addition and subtraction of nucleotides at the junctions between gene segments contributes to the diversity of the third hypervariable region.",
+    "start_chunk": 1593
+  },
+  {
+    "node_id": "2.2.1.9",
+    "parent_id": "2.2.1",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "2.2.2",
+    "parent_id": "2.2",
+    "level": 2,
+    "title": "T-cell receptor gene rearrangement.",
+    "start_chunk": 1604
+  },
+  {
+    "node_id": "2.2.2.1",
+    "parent_id": "2.2.2",
+    "level": 3,
+    "title": "5-9 The T-cell receptor gene segments are arranged in a similar pattern to immunoglobulin gene segments and are rearranged by the same enzymes.",
+    "start_chunk": 1604
+  },
+  {
+    "node_id": "2.2.2.2",
+    "parent_id": "2.2.2",
+    "level": 3,
+    "title": "5-10 T-cell receptors concentrate diversity in the third hypervariable region.",
+    "start_chunk": 1616
+  },
+  {
+    "node_id": "2.2.2.3",
+    "parent_id": "2.2.2",
+    "level": 3,
+    "title": "5-11 γ:δ T-cell receptors are also generated by gene rearrangement.",
+    "start_chunk": 1622
+  },
+  {
+    "node_id": "2.2.2.4",
+    "parent_id": "2.2.2",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "2.2.3",
+    "parent_id": "2.2",
+    "level": 2,
+    "title": "Structural variation in immunoglobulin constant regions.",
+    "start_chunk": 1633
+  },
+  {
+    "node_id": "2.2.3.1",
+    "parent_id": "2.2.3",
+    "level": 3,
+    "title": "5-12 Different classes of immunoglobulins are distinguished by the structure of their heavy-chain constant regions.",
+    "start_chunk": 1633
+  },
+  {
+    "node_id": "2.2.3.2",
+    "parent_id": "2.2.3",
+    "level": 3,
+    "title": "5-13 The constant region confers functional specialization on the antibody.",
+    "start_chunk": 1641
+  },
+  {
+    "node_id": "2.2.3.3",
+    "parent_id": "2.2.3",
+    "level": 3,
+    "title": "5-14 IgM and IgD are derived from the same pre-mRNA transcript and are both expressed on the surface of mature B cells.",
+    "start_chunk": 1646
+  },
+  {
+    "node_id": "2.2.3.4",
+    "parent_id": "2.2.3",
+    "level": 3,
+    "title": "5-15 Transmembrane and secreted forms of immunoglobulin are generated from alternative heavy-chain mRNA transcripts.",
+    "start_chunk": 1651
+  },
+  {
+    "node_id": "2.2.3.5",
+    "parent_id": "2.2.3",
+    "level": 3,
+    "title": "5-16 IgM and IgA can form polymers by interacting with the J chain.",
+    "start_chunk": 1659
+  },
+  {
+    "node_id": "2.2.3.6",
+    "parent_id": "2.2.3",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "2.2.4",
+    "parent_id": "2.2",
+    "level": 2,
+    "title": "Evolution of the adaptive immune response.",
+    "start_chunk": 1668
+  },
+  {
+    "node_id": "2.2.4.1",
+    "parent_id": "2.2.4",
+    "level": 3,
+    "title": "5-17 Some invertebrates generate extensive diversity in a repertoire of immunoglobulin-like genes.",
+    "start_chunk": 1668
+  },
+  {
+    "node_id": "2.2.4.2",
+    "parent_id": "2.2.4",
+    "level": 3,
+    "title": "5-18 Agnathans possess an adaptive immune system that uses somatic gene rearrangement to diversify receptors built from LRR domains.",
+    "start_chunk": 1680
+  },
+  {
+    "node_id": "2.2.4.3",
+    "parent_id": "2.2.4",
+    "level": 3,
+    "title": "5-19 RAG-dependent adaptive immunity based on a diversified repertoire of immunoglobulin-like genes appeared abruptly in the cartilaginous fishes.",
+    "start_chunk": 1685
+  },
+  {
+    "node_id": "2.2.4.4",
+    "parent_id": "2.2.4",
+    "level": 3,
+    "title": "5-20 Different species generate immunoglobulin diversity in different ways.",
+    "start_chunk": 1698
+  },
+  {
+    "node_id": "2.2.4.5",
+    "parent_id": "2.2.4",
+    "level": 3,
+    "title": "5-21 Both α:β and γ:δ T-cell receptors are present in cartilaginous fishes.",
+    "start_chunk": 1710
+  },
+  {
+    "node_id": "2.2.4.6",
+    "parent_id": "2.2.4",
+    "level": 3,
+    "title": "5-22 MHC class I and class II molecules are also first found in the cartilaginous fishes.",
+    "start_chunk": 1712
+  },
+  {
+    "node_id": "2.2.4.7",
+    "parent_id": "2.2.4",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "2.2.4.8",
+    "parent_id": "2.2.4",
+    "level": 3,
+    "title": "Summary to Chapter 5.",
+    "start_chunk": 1719
+  },
+  {
+    "node_id": "2.2.4.9",
+    "parent_id": "2.2.4",
+    "level": 3,
+    "title": "Questions.",
+    "start_chunk": 6323
+  },
+  {
+    "node_id": "2.2.4.10",
+    "parent_id": "2.2.4",
+    "level": 3,
+    "title": "References.",
+    "start_chunk": 6355
+  },
+  {
+    "node_id": "2.3",
+    "parent_id": "2",
+    "level": 1,
+    "title": "Chapter 6 Antigen Presentation to T Lymphocytes",
+    "start_chunk": 1862
+  },
+  {
+    "node_id": "2.3.1",
+    "parent_id": "2.3",
+    "level": 2,
+    "title": "The generation of α:β T-cell receptor ligands.",
+    "start_chunk": 1867
+  },
+  {
+    "node_id": "2.3.1.1",
+    "parent_id": "2.3.1",
+    "level": 3,
+    "title": "6-1 Antigen presentation functions both in arming effector T cells and in triggering their effector functions to attack pathogen-infected cells.",
+    "start_chunk": 1871
+  },
+  {
+    "node_id": "2.3.1.2",
+    "parent_id": "2.3.1",
+    "level": 3,
+    "title": "6-2 Peptides are generated from ubiquitinated proteins in the cytosol by the proteasome.",
+    "start_chunk": 1884
+  },
+  {
+    "node_id": "2.3.1.3",
+    "parent_id": "2.3.1",
+    "level": 3,
+    "title": "6-3 Peptides from the cytosol are transported by TAP into the endoplasmic reticulum and further processed before binding to MHC class I molecules.",
+    "start_chunk": 1897
+  },
+  {
+    "node_id": "2.3.1.4",
+    "parent_id": "2.3.1",
+    "level": 3,
+    "title": "6-4 Newly synthesized MHC class I molecules are retained in the endoplasmic reticulum until they bind a peptide.",
+    "start_chunk": 1903
+  },
+  {
+    "node_id": "2.3.1.5",
+    "parent_id": "2.3.1",
+    "level": 3,
+    "title": "6-5 Dendritic cells use cross-presentation to present exogenous proteins on MHC class I molecules to prime CD8 T cells.",
+    "start_chunk": 1917
+  },
+  {
+    "node_id": "2.3.1.6",
+    "parent_id": "2.3.1",
+    "level": 3,
+    "title": "6-6 Peptide:MHC class II complexes are generated in acidified endocytic vesicles from proteins obtained through endocytosis, phagocytosis, and autophagy.",
+    "start_chunk": 1922
+  },
+  {
+    "node_id": "2.3.1.7",
+    "parent_id": "2.3.1",
+    "level": 3,
+    "title": "6-7 The invariant chain directs newly synthesized MHC class II molecules to acidified intracellular vesicles.",
+    "start_chunk": 1931
+  },
+  {
+    "node_id": "2.3.1.8",
+    "parent_id": "2.3.1",
+    "level": 3,
+    "title": "6-8 The MHC class II-like molecules HLA-DM and HLA-DO regulate exchange of CLIP for other peptides.",
+    "start_chunk": 1940
+  },
+  {
+    "node_id": "2.3.1.9",
+    "parent_id": "2.3.1",
+    "level": 3,
+    "title": "6-9 Cessation of antigen processing occurs in dendritic cells after their activation through reduced expression of the MARCH-1 E3 ligase.",
+    "start_chunk": 1953
+  },
+  {
+    "node_id": "2.3.1.10",
+    "parent_id": "2.3.1",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "2.3.2",
+    "parent_id": "2.3",
+    "level": 2,
+    "title": "The major histocompatibility complex and its function.",
+    "start_chunk": 1868
+  },
+  {
+    "node_id": "2.3.2.1",
+    "parent_id": "2.3.2",
+    "level": 3,
+    "title": "6-10 Many proteins involved in antigen processing and presentation are encoded by genes within the MHC.",
+    "start_chunk": 1967
+  },
+  {
+    "node_id": "2.3.2.2",
+    "parent_id": "2.3.2",
+    "level": 3,
+    "title": "6-11 The protein products of MHC class I and class II genes are highly polymorphic.",
+    "start_chunk": 1976
+  },
+  {
+    "node_id": "2.3.2.3",
+    "parent_id": "2.3.2",
+    "level": 3,
+    "title": "6-12 MHC polymorphism affects antigen recognition by T cells by influencing both peptide binding and the contacts between T-cell receptor and MHC molecule.",
+    "start_chunk": 1990
+  },
+  {
+    "node_id": "2.3.2.4",
+    "parent_id": "2.3.2",
+    "level": 3,
+    "title": "6-13 Alloreactive T cells recognizing nonself MHC molecules are very abundant.",
+    "start_chunk": 1999
+  },
+  {
+    "node_id": "2.3.2.5",
+    "parent_id": "2.3.2",
+    "level": 3,
+    "title": "6-14 Many T cells respond to superantigens.",
+    "start_chunk": 2006
+  },
+  {
+    "node_id": "2.3.2.6",
+    "parent_id": "2.3.2",
+    "level": 3,
+    "title": "6-15 MHC polymorphism extends the range of antigens to which the immune system can respond.",
+    "start_chunk": 2014
+  },
+  {
+    "node_id": "2.3.2.7",
+    "parent_id": "2.3.2",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "2.3.3",
+    "parent_id": "2.3",
+    "level": 2,
+    "title": "Generation of ligands for unconventional T-cell subsets.",
+    "start_chunk": 1869
+  },
+  {
+    "node_id": "2.3.3.1",
+    "parent_id": "2.3.3",
+    "level": 3,
+    "title": "6-16 A variety of genes with specialized functions in immunity are also encoded in the MHC.",
+    "start_chunk": 2023
+  },
+  {
+    "node_id": "2.3.3.2",
+    "parent_id": "2.3.3",
+    "level": 3,
+    "title": "6-17 Specialized MHC class I molecules act as ligands for the activation and inhibition of NK cells and unconventional T-cell subsets.",
+    "start_chunk": 2031
+  },
+  {
+    "node_id": "2.3.3.3",
+    "parent_id": "2.3.3",
+    "level": 3,
+    "title": "6-18 Members of the CD1 family of MHC class I-like molecules present microbial lipids to invariant NKT cells.",
+    "start_chunk": 2038
+  },
+  {
+    "node_id": "2.3.3.4",
+    "parent_id": "2.3.3",
+    "level": 3,
+    "title": "6-19 The nonclassical MHC class I molecule MR1 presents microbial folate metabolites to MAIT cells.",
+    "start_chunk": 2050
+  },
+  {
+    "node_id": "2.3.3.5",
+    "parent_id": "2.3.3",
+    "level": 3,
+    "title": "6-20 γ:δ T cells can recognize a variety of diverse ligands.",
+    "start_chunk": 2053
+  },
+  {
+    "node_id": "2.3.3.6",
+    "parent_id": "2.3.3",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "2.3.3.7",
+    "parent_id": "2.3.3",
+    "level": 3,
+    "title": "Summary to Chapter 6.",
+    "start_chunk": 2059
+  },
+  {
+    "node_id": "2.3.3.8",
+    "parent_id": "2.3.3",
+    "level": 3,
+    "title": "Questions.",
+    "start_chunk": 6323
+  },
+  {
+    "node_id": "2.3.3.9",
+    "parent_id": "2.3.3",
+    "level": 3,
+    "title": "References.",
+    "start_chunk": 6355
+  },
+  {
+    "node_id": "3",
+    "parent_id": null,
+    "level": 0,
+    "title": "PART III The development of mature lymphocyte receptor repertoires",
+    "start_chunk": 2254
+  },
+  {
+    "node_id": "3.1",
+    "parent_id": "3",
+    "level": 1,
+    "title": "Chapter 7 Lymphocyte Receptor Signaling",
+    "start_chunk": 2254
+  },
+  {
+    "node_id": "3.1.1",
+    "parent_id": "3.1",
+    "level": 2,
+    "title": "General principles of signal transduction and propagation.",
+    "start_chunk": 2256
+  },
+  {
+    "node_id": "3.1.1.1",
+    "parent_id": "3.1.1",
+    "level": 3,
+    "title": "7-1 Transmembrane receptors convert extracellular signals into intracellular biochemical events.",
+    "start_chunk": 2261
+  },
+  {
+    "node_id": "3.1.1.2",
+    "parent_id": "3.1.1",
+    "level": 3,
+    "title": "7-2 Intracellular signal propagation is mediated by large multiprotein signaling complexes.",
+    "start_chunk": 2272
+  },
+  {
+    "node_id": "3.1.1.3",
+    "parent_id": "3.1.1",
+    "level": 3,
+    "title": "7-3 Small G proteins act as molecular switches in many different signaling pathways.",
+    "start_chunk": 2281
+  },
+  {
+    "node_id": "3.1.1.4",
+    "parent_id": "3.1.1",
+    "level": 3,
+    "title": "7-4 Signaling proteins are recruited to the membrane by a variety of mechanisms.",
+    "start_chunk": 2286
+  },
+  {
+    "node_id": "3.1.1.5",
+    "parent_id": "3.1.1",
+    "level": 3,
+    "title": "7-5 Post-translational modifications of proteins can both activate and inhibit signaling responses.",
+    "start_chunk": 2289
+  },
+  {
+    "node_id": "3.1.1.6",
+    "parent_id": "3.1.1",
+    "level": 3,
+    "title": "7-6 The activation of some receptors generates small-molecule second messengers.",
+    "start_chunk": 2297
+  },
+  {
+    "node_id": "3.1.1.7",
+    "parent_id": "3.1.1",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "3.1.2",
+    "parent_id": "3.1",
+    "level": 2,
+    "title": "Antigen receptor signaling and lymphocyte activation.",
+    "start_chunk": 2259
+  },
+  {
+    "node_id": "3.1.2.1",
+    "parent_id": "3.1.2",
+    "level": 3,
+    "title": "7-7 Antigen receptors consist of variable antigen-binding chains associated with invariant chains that carry out the signaling function of the receptor.",
+    "start_chunk": 2306
+  },
+  {
+    "node_id": "3.1.2.2",
+    "parent_id": "3.1.2",
+    "level": 3,
+    "title": "7-8 Antigen recognition by the T-cell receptor and its co-receptors transduces a signal across the plasma membrane to initiate signaling.",
+    "start_chunk": 2312
+  },
+  {
+    "node_id": "3.1.2.3",
+    "parent_id": "3.1.2",
+    "level": 3,
+    "title": "7-9 Antigen recognition by the T-cell receptor and its co-receptors leads to phosphorylation of ITAMs by Src-family kinases, generating the first intracellular signal in a signaling cascade.",
+    "start_chunk": 2321
+  },
+  {
+    "node_id": "3.1.2.4",
+    "parent_id": "3.1.2",
+    "level": 3,
+    "title": "7-10 Phosphorylated ITAMs recruit and activate the tyrosine kinase ZAP-70.",
+    "start_chunk": 2327
+  },
+  {
+    "node_id": "3.1.2.5",
+    "parent_id": "3.1.2",
+    "level": 3,
+    "title": "7-11 ITAMs are also found in other receptors on leukocytes that signal for cell activation.",
+    "start_chunk": 2329
+  },
+  {
+    "node_id": "3.1.2.6",
+    "parent_id": "3.1.2",
+    "level": 3,
+    "title": "7-12 Activated ZAP-70 phosphorylates scaffold proteins and promotes PI 3-kinase activation.",
+    "start_chunk": 2334
+  },
+  {
+    "node_id": "3.1.2.7",
+    "parent_id": "3.1.2",
+    "level": 3,
+    "title": "7-13 Activated PLC-γ generates the second messengers diacylglycerol and inositol trisphosphate that lead to transcription factor activation.",
+    "start_chunk": 2342
+  },
+  {
+    "node_id": "3.1.2.8",
+    "parent_id": "3.1.2",
+    "level": 3,
+    "title": "7-14 Ca2+ entry activates the transcription factor NFAT.",
+    "start_chunk": 2347
+  },
+  {
+    "node_id": "3.1.2.9",
+    "parent_id": "3.1.2",
+    "level": 3,
+    "title": "7-15 Ras activation stimulates the mitogen-activated protein kinase (MAPK) relay and induces expression of the transcription factor AP-1.",
+    "start_chunk": 2355
+  },
+  {
+    "node_id": "3.1.2.10",
+    "parent_id": "3.1.2",
+    "level": 3,
+    "title": "7-16 Protein kinase C activates the transcription factors NFκB and AP-1.",
+    "start_chunk": 2364
+  },
+  {
+    "node_id": "3.1.2.11",
+    "parent_id": "3.1.2",
+    "level": 3,
+    "title": "7-17 PI 3-kinase activation upregulates cellular metabolic pathways via the serine/threonine kinase Akt.",
+    "start_chunk": 2372
+  },
+  {
+    "node_id": "3.1.2.12",
+    "parent_id": "3.1.2",
+    "level": 3,
+    "title": "7-18 T-cell receptor signaling leads to enhanced integrin-mediated cell adhesion.",
+    "start_chunk": 2379
+  },
+  {
+    "node_id": "3.1.2.13",
+    "parent_id": "3.1.2",
+    "level": 3,
+    "title": "7-19 T-cell receptor signaling induces cytoskeletal reorganization by activating the small GTPase Cdc42.",
+    "start_chunk": 2381
+  },
+  {
+    "node_id": "3.1.2.14",
+    "parent_id": "3.1.2",
+    "level": 3,
+    "title": "7-20 The logic of B-cell receptor signaling is similar to that of T-cell receptor signaling, but some of the signaling components are specific to B cells.",
+    "start_chunk": 2383
+  },
+  {
+    "node_id": "3.1.2.15",
+    "parent_id": "3.1.2",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "3.1.3",
+    "parent_id": "3.1",
+    "level": 2,
+    "title": "Co-stimulatory and inhibitory receptors modulate antigen receptor signaling in T and B lymphocytes.",
+    "start_chunk": 2260
+  },
+  {
+    "node_id": "3.1.3.1",
+    "parent_id": "3.1.3",
+    "level": 3,
+    "title": "7-21 The cell-surface protein CD28 is a required co-stimulatory signaling receptor for naive T-cell activation.",
+    "start_chunk": 2402
+  },
+  {
+    "node_id": "3.1.3.2",
+    "parent_id": "3.1.3",
+    "level": 3,
+    "title": "7-22 Maximal activation of PLC-γ, which is important for transcription factor activation, requires a co-stimulatory signal induced by CD28.",
+    "start_chunk": 2409
+  },
+  {
+    "node_id": "3.1.3.3",
+    "parent_id": "3.1.3",
+    "level": 3,
+    "title": "7-23 TNF receptor superfamily members augment T-cell and B-cell activation.",
+    "start_chunk": 2412
+  },
+  {
+    "node_id": "3.1.3.4",
+    "parent_id": "3.1.3",
+    "level": 3,
+    "title": "7-24 Inhibitory receptors on lymphocytes downregulate immune responses by interfering with co-stimulatory signaling pathways.",
+    "start_chunk": 2420
+  },
+  {
+    "node_id": "3.1.3.5",
+    "parent_id": "3.1.3",
+    "level": 3,
+    "title": "7-25 Inhibitory receptors on lymphocytes downregulate immune responses by recruiting protein or lipid phosphatases.",
+    "start_chunk": 2427
+  },
+  {
+    "node_id": "3.1.3.6",
+    "parent_id": "3.1.3",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "3.1.3.7",
+    "parent_id": "3.1.3",
+    "level": 3,
+    "title": "Summary to Chapter 7.",
+    "start_chunk": 2442
+  },
+  {
+    "node_id": "3.1.3.8",
+    "parent_id": "3.1.3",
+    "level": 3,
+    "title": "Questions.",
+    "start_chunk": 6323
+  },
+  {
+    "node_id": "3.1.3.9",
+    "parent_id": "3.1.3",
+    "level": 3,
+    "title": "References.",
+    "start_chunk": 6355
+  },
+  {
+    "node_id": "3.2",
+    "parent_id": "3",
+    "level": 1,
+    "title": "Chapter 8 The Development of B and T Lymphocytes",
+    "start_chunk": 2573
+  },
+  {
+    "node_id": "3.2.1",
+    "parent_id": "3.2",
+    "level": 2,
+    "title": "Development of B lymphocytes.",
+    "start_chunk": 2587
+  },
+  {
+    "node_id": "3.2.1.1",
+    "parent_id": "3.2.1",
+    "level": 3,
+    "title": "8-1 Lymphocytes derive from hematopoietic stem cells in the bone marrow.",
+    "start_chunk": 2587
+  },
+  {
+    "node_id": "3.2.1.2",
+    "parent_id": "3.2.1",
+    "level": 3,
+    "title": "8-2 B-cell development begins by rearrangement of the heavy-chain locus.",
+    "start_chunk": 2599
+  },
+  {
+    "node_id": "3.2.1.3",
+    "parent_id": "3.2.1",
+    "level": 3,
+    "title": "8-3 The pre-B-cell receptor tests for successful production of a complete heavy chain and signals for the transition from the pro-B cell to the pre-B cell stage.",
+    "start_chunk": 2608
+  },
+  {
+    "node_id": "3.2.1.4",
+    "parent_id": "3.2.1",
+    "level": 3,
+    "title": "8-4 Pre-B-cell receptor signaling inhibits further heavy-chain locus rearrangement and enforces allelic exclusion.",
+    "start_chunk": 2613
+  },
+  {
+    "node_id": "3.2.1.5",
+    "parent_id": "3.2.1",
+    "level": 3,
+    "title": "8-5 Pre-B cells rearrange the light-chain locus and express cell-surface immunoglobulin.",
+    "start_chunk": 2619
+  },
+  {
+    "node_id": "3.2.1.6",
+    "parent_id": "3.2.1",
+    "level": 3,
+    "title": "8-6 Immature B cells are tested for autoreactivity before they leave the bone marrow.",
+    "start_chunk": 2624
+  },
+  {
+    "node_id": "3.2.1.7",
+    "parent_id": "3.2.1",
+    "level": 3,
+    "title": "8-7 Lymphocytes that encounter sufficient quantities of self antigens for the first time in the periphery are eliminated or inactivated.",
+    "start_chunk": 2640
+  },
+  {
+    "node_id": "3.2.1.8",
+    "parent_id": "3.2.1",
+    "level": 3,
+    "title": "8-8 Immature B cells arriving in the spleen turn over rapidly and require cytokines and positive signals through the B-cell receptor for maturation and long-term survival.",
+    "start_chunk": 2644
+  },
+  {
+    "node_id": "3.2.1.9",
+    "parent_id": "3.2.1",
+    "level": 3,
+    "title": "8-9 B-1 B cells are an innate lymphocyte subset that arises early in development.",
+    "start_chunk": 2655
+  },
+  {
+    "node_id": "3.2.1.10",
+    "parent_id": "3.2.1",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "3.2.2",
+    "parent_id": "3.2",
+    "level": 2,
+    "title": "Development of T lymphocytes.",
+    "start_chunk": 2668
+  },
+  {
+    "node_id": "3.2.2.1",
+    "parent_id": "3.2.2",
+    "level": 3,
+    "title": "8-10 T-cell progenitors originate in the bone marrow, but all the important events in their development occur in the thymus.",
+    "start_chunk": 2668
+  },
+  {
+    "node_id": "3.2.2.2",
+    "parent_id": "3.2.2",
+    "level": 3,
+    "title": "8-11 Commitment to the T-cell lineage occurs in the thymus following Notch signaling.",
+    "start_chunk": 2678
+  },
+  {
+    "node_id": "3.2.2.3",
+    "parent_id": "3.2.2",
+    "level": 3,
+    "title": "8-12 T-cell precursors proliferate extensively in the thymus, but most die there.",
+    "start_chunk": 2681
+  },
+  {
+    "node_id": "3.2.2.4",
+    "parent_id": "3.2.2",
+    "level": 3,
+    "title": "8-13 Successive stages in the development of thymocytes are marked by changes in cell-surface molecules.",
+    "start_chunk": 2688
+  },
+  {
+    "node_id": "3.2.2.5",
+    "parent_id": "3.2.2",
+    "level": 3,
+    "title": "8-14 Thymocytes at different developmental stages are found in distinct parts of the thymus.",
+    "start_chunk": 2694
+  },
+  {
+    "node_id": "3.2.2.6",
+    "parent_id": "3.2.2",
+    "level": 3,
+    "title": "8-15 T cells with α:β or γ:δ receptors arise from a common progenitor.",
+    "start_chunk": 2699
+  },
+  {
+    "node_id": "3.2.2.7",
+    "parent_id": "3.2.2",
+    "level": 3,
+    "title": "8-16 T cells expressing γ:δ T-cell receptors arise in two distinct phases during development.",
+    "start_chunk": 2701
+  },
+  {
+    "node_id": "3.2.2.8",
+    "parent_id": "3.2.2",
+    "level": 3,
+    "title": "8-17 Successful synthesis of a rearranged β chain allows the production of a pre-T-cell receptor that triggers cell proliferation and blocks further β-chain gene rearrangement.",
+    "start_chunk": 2712
+  },
+  {
+    "node_id": "3.2.2.9",
+    "parent_id": "3.2.2",
+    "level": 3,
+    "title": "8-18 T-cell α-chain genes undergo successive rearrangements until positive selection or cell death intervenes.",
+    "start_chunk": 2722
+  },
+  {
+    "node_id": "3.2.2.10",
+    "parent_id": "3.2.2",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "3.2.3",
+    "parent_id": "3.2",
+    "level": 2,
+    "title": "Positive and negative selection of T cells.",
+    "start_chunk": 2733
+  },
+  {
+    "node_id": "3.2.3.1",
+    "parent_id": "3.2.3",
+    "level": 3,
+    "title": "8-19 Only thymocytes whose receptors interact with self peptide:self MHC complexes can survive and mature.",
+    "start_chunk": 2733
+  },
+  {
+    "node_id": "3.2.3.2",
+    "parent_id": "3.2.3",
+    "level": 3,
+    "title": "8-20 Positive selection acts on a repertoire of T-cell receptors with inherent specificity for MHC molecules.",
+    "start_chunk": 2737
+  },
+  {
+    "node_id": "3.2.3.3",
+    "parent_id": "3.2.3",
+    "level": 3,
+    "title": "8-21 Positive selection coordinates the expression of CD4 or CD8 with the specificity of the T-cell receptor and the potential effector functions of the T cell.",
+    "start_chunk": 2743
+  },
+  {
+    "node_id": "3.2.3.4",
+    "parent_id": "3.2.3",
+    "level": 3,
+    "title": "8-22 Thymic cortical epithelial cells mediate positive selection of developing thymocytes.",
+    "start_chunk": 2750
+  },
+  {
+    "node_id": "3.2.3.5",
+    "parent_id": "3.2.3",
+    "level": 3,
+    "title": "8-23 T cells that react strongly with ubiquitous self antigens are deleted in the thymus.",
+    "start_chunk": 2755
+  },
+  {
+    "node_id": "3.2.3.6",
+    "parent_id": "3.2.3",
+    "level": 3,
+    "title": "8-24 Negative selection is driven most efficiently by bone marrow-derived antigen-presenting cells.",
+    "start_chunk": 2766
+  },
+  {
+    "node_id": "3.2.3.7",
+    "parent_id": "3.2.3",
+    "level": 3,
+    "title": "8-25 The specificity and/or the strength of signals for negative and positive selection must differ.",
+    "start_chunk": 2769
+  },
+  {
+    "node_id": "3.2.3.8",
+    "parent_id": "3.2.3",
+    "level": 3,
+    "title": "8-26 Self-recognizing regulatory T cells and innate T cells develop in the thymus.",
+    "start_chunk": 2774
+  },
+  {
+    "node_id": "3.2.3.9",
+    "parent_id": "3.2.3",
+    "level": 3,
+    "title": "8-27 The final stage of T-cell maturation occurs in the thymic medulla.",
+    "start_chunk": 2781
+  },
+  {
+    "node_id": "3.2.3.10",
+    "parent_id": "3.2.3",
+    "level": 3,
+    "title": "8-28 T cells that encounter sufficient quantities of self antigens for the first time in the periphery are eliminated or inactivated.",
+    "start_chunk": 2783
+  },
+  {
+    "node_id": "3.2.3.11",
+    "parent_id": "3.2.3",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "3.2.3.12",
+    "parent_id": "3.2.3",
+    "level": 3,
+    "title": "Summary to Chapter 8.",
+    "start_chunk": 2788
+  },
+  {
+    "node_id": "3.2.3.13",
+    "parent_id": "3.2.3",
+    "level": 3,
+    "title": "Questions.",
+    "start_chunk": 6323
+  },
+  {
+    "node_id": "3.2.3.14",
+    "parent_id": "3.2.3",
+    "level": 3,
+    "title": "References.",
+    "start_chunk": 6355
+  },
+  {
+    "node_id": "4",
+    "parent_id": null,
+    "level": 0,
+    "title": "Part IV The Adaptive Immune Response",
+    "start_chunk": 3202
+  },
+  {
+    "node_id": "4.1",
+    "parent_id": "4",
+    "level": 1,
+    "title": "Chapter 9 T-cell-Mediated Immunity",
+    "start_chunk": 3202
+  },
+  {
+    "node_id": "4.1.1",
+    "parent_id": "4.1",
+    "level": 2,
+    "title": "Development and function of secondary lymphoid organs—sites for the initiation of adaptive immune responses.",
+    "start_chunk": 3308
+  },
+  {
+    "node_id": "4.1.1.1",
+    "parent_id": "4.1.1",
+    "level": 3,
+    "title": "9-1 T and B lymphocytes are found in distinct locations in secondary lymphoid tissues.",
+    "start_chunk": 3308
+  },
+  {
+    "node_id": "4.1.1.2",
+    "parent_id": "4.1.1",
+    "level": 3,
+    "title": "9-2 The development of secondary lymphoid tissues is controlled by lymphoid tissue inducer cells and proteins of the tumor necrosis factor family.",
+    "start_chunk": 3312
+  },
+  {
+    "node_id": "4.1.1.3",
+    "parent_id": "4.1.1",
+    "level": 3,
+    "title": "9-3 T and B cells are partitioned into distinct regions of secondary lymphoid tissues by the actions of chemokines.",
+    "start_chunk": 3320
+  },
+  {
+    "node_id": "4.1.1.4",
+    "parent_id": "4.1.1",
+    "level": 3,
+    "title": "9-4 Naive T cells migrate through secondary lymphoid tissues, sampling peptide:MHC complexes on dendritic cells.",
+    "start_chunk": 3326
+  },
+  {
+    "node_id": "4.1.1.5",
+    "parent_id": "4.1.1",
+    "level": 3,
+    "title": "9-5 Lymphocyte entry into lymphoid tissues depends on chemokines and adhesion molecules.",
+    "start_chunk": 3333
+  },
+  {
+    "node_id": "4.1.1.6",
+    "parent_id": "4.1.1",
+    "level": 3,
+    "title": "9-6 Activation of integrins by chemokines is responsible for the entry of naive T cells into lymph nodes.",
+    "start_chunk": 3340
+  },
+  {
+    "node_id": "4.1.1.7",
+    "parent_id": "4.1.1",
+    "level": 3,
+    "title": "9-7 The exit of T cells from lymph nodes is controlled by a chemotactic lipid.",
+    "start_chunk": 3346
+  },
+  {
+    "node_id": "4.1.1.8",
+    "parent_id": "4.1.1",
+    "level": 3,
+    "title": "9-8 T-cell responses are initiated in secondary lymphoid organs by activated dendritic cells.",
+    "start_chunk": 3348
+  },
+  {
+    "node_id": "4.1.1.9",
+    "parent_id": "4.1.1",
+    "level": 3,
+    "title": "9-9 Dendritic cells process antigens from a wide array of pathogens.",
+    "start_chunk": 3353
+  },
+  {
+    "node_id": "4.1.1.10",
+    "parent_id": "4.1.1",
+    "level": 3,
+    "title": "9-10 Microbe-induced TLR signaling in tissue-resident dendritic cells induces their migration to lymphoid organs and enhances antigen processing.",
+    "start_chunk": 3362
+  },
+  {
+    "node_id": "4.1.1.11",
+    "parent_id": "4.1.1",
+    "level": 3,
+    "title": "9-11 Plasmacytoid dendritic cells produce abundant type I interferons and may act as helper cells for antigen presentation by conventional dendritic cells.",
+    "start_chunk": 3368
+  },
+  {
+    "node_id": "4.1.1.12",
+    "parent_id": "4.1.1",
+    "level": 3,
+    "title": "9-12 Macrophages are scavenger cells that can be induced by pathogens to present foreign antigens to naive T cells.",
+    "start_chunk": 3371
+  },
+  {
+    "node_id": "4.1.1.13",
+    "parent_id": "4.1.1",
+    "level": 3,
+    "title": "9-13 B cells are highly efficient at presenting antigens that bind to their surface immunoglobulin.",
+    "start_chunk": 3375
+  },
+  {
+    "node_id": "4.1.1.14",
+    "parent_id": "4.1.1",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "4.1.2",
+    "parent_id": "4.1",
+    "level": 2,
+    "title": "Priming of naive T cells by pathogen-activated dendritic cells.",
+    "start_chunk": 3379
+  },
+  {
+    "node_id": "4.1.2.1",
+    "parent_id": "4.1.2",
+    "level": 3,
+    "title": "9-14 Cell-adhesion molecules mediate the initial interaction of naive T cells with antigen-presenting cells.",
+    "start_chunk": 3379
+  },
+  {
+    "node_id": "4.1.2.2",
+    "parent_id": "4.1.2",
+    "level": 3,
+    "title": "9-15 Antigen-presenting cells deliver multiple signals for the clonal expansion and differentiation of naive T cells.",
+    "start_chunk": 3385
+  },
+  {
+    "node_id": "4.1.2.3",
+    "parent_id": "4.1.2",
+    "level": 3,
+    "title": "9-16 CD28-dependent co-stimulation of activated T cells induces expression of interleukin-2 and the high-affinity IL-2 receptor.",
+    "start_chunk": 3392
+  },
+  {
+    "node_id": "4.1.2.4",
+    "parent_id": "4.1.2",
+    "level": 3,
+    "title": "9-17 Additional co-stimulatory pathways are involved in T-cell activation.",
+    "start_chunk": 3397
+  },
+  {
+    "node_id": "4.1.2.5",
+    "parent_id": "4.1.2",
+    "level": 3,
+    "title": "9-18 Proliferating T cells differentiate into effector T cells that do not require co-stimulation to act.",
+    "start_chunk": 3401
+  },
+  {
+    "node_id": "4.1.2.6",
+    "parent_id": "4.1.2",
+    "level": 3,
+    "title": "9-19 CD8 T cells can be activated in different ways to become cytotoxic effector cells.",
+    "start_chunk": 3405
+  },
+  {
+    "node_id": "4.1.2.7",
+    "parent_id": "4.1.2",
+    "level": 3,
+    "title": "9-20 CD4 T cells differentiate into several subsets of functionally different effector cells.",
+    "start_chunk": 3411
+  },
+  {
+    "node_id": "4.1.2.8",
+    "parent_id": "4.1.2",
+    "level": 3,
+    "title": "9-21 Cytokines induce the differentiation of naive CD4 T cells down distinct effector pathways.",
+    "start_chunk": 3419
+  },
+  {
+    "node_id": "4.1.2.9",
+    "parent_id": "4.1.2",
+    "level": 3,
+    "title": "9-22 CD4 T-cell subsets can cross-regulate each other’s differentiation through the cytokines they produce.",
+    "start_chunk": 3425
+  },
+  {
+    "node_id": "4.1.2.10",
+    "parent_id": "4.1.2",
+    "level": 3,
+    "title": "9-23 Regulatory CD4 T cells are involved in controlling adaptive immune responses.",
+    "start_chunk": 3433
+  },
+  {
+    "node_id": "4.1.2.11",
+    "parent_id": "4.1.2",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "4.1.3",
+    "parent_id": "4.1",
+    "level": 2,
+    "title": "General properties of effector T cells and their cytokines.",
+    "start_chunk": 3439
+  },
+  {
+    "node_id": "4.1.3.1",
+    "parent_id": "4.1.3",
+    "level": 3,
+    "title": "9-24 Effector T-cell interactions with target cells are initiated by antigen-nonspecific cell-adhesion molecules.",
+    "start_chunk": 3439
+  },
+  {
+    "node_id": "4.1.3.2",
+    "parent_id": "4.1.3",
+    "level": 3,
+    "title": "9-25 An immunological synapse forms between effector T cells and their targets to regulate signaling and to direct the release of effector molecules.",
+    "start_chunk": 3446
+  },
+  {
+    "node_id": "4.1.3.3",
+    "parent_id": "4.1.3",
+    "level": 3,
+    "title": "9-26 The effector functions of T cells are determined by the array of effector molecules that they produce.",
+    "start_chunk": 3446
+  },
+  {
+    "node_id": "4.1.3.4",
+    "parent_id": "4.1.3",
+    "level": 3,
+    "title": "9-27 Cytokines can act locally or at a distance.",
+    "start_chunk": 3452
+  },
+  {
+    "node_id": "4.1.3.5",
+    "parent_id": "4.1.3",
+    "level": 3,
+    "title": "9-28 T cells express several TNF-family cytokines as trimeric proteins that are usually associated with the cell surface.",
+    "start_chunk": 3452
+  },
+  {
+    "node_id": "4.1.3.6",
+    "parent_id": "4.1.3",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "4.1.4",
+    "parent_id": "4.1",
+    "level": 2,
+    "title": "T-cell-mediated cytotoxicity.",
+    "start_chunk": 3456
+  },
+  {
+    "node_id": "4.1.4.1",
+    "parent_id": "4.1.4",
+    "level": 3,
+    "title": "9-29 Cytotoxic T cells induce target cells to undergo programmed cell death via extrinsic and intrinsic pathways of apoptosis.",
+    "start_chunk": 3456
+  },
+  {
+    "node_id": "4.1.4.2",
+    "parent_id": "4.1.4",
+    "level": 3,
+    "title": "9-30 The intrinsic pathway of apoptosis is mediated by the release of cytochrome c from mitochondria.",
+    "start_chunk": 3464
+  },
+  {
+    "node_id": "4.1.4.3",
+    "parent_id": "4.1.4",
+    "level": 3,
+    "title": "9-31 Cytotoxic effector proteins that trigger apoptosis are contained in the granules of CD8 cytotoxic T cells.",
+    "start_chunk": 3470
+  },
+  {
+    "node_id": "4.1.4.4",
+    "parent_id": "4.1.4",
+    "level": 3,
+    "title": "9-32 Cytotoxic T cells are selective serial killers of targets expressing a specific antigen.",
+    "start_chunk": 3476
+  },
+  {
+    "node_id": "4.1.4.5",
+    "parent_id": "4.1.4",
+    "level": 3,
+    "title": "9-33 Cytotoxic T cells also act by releasing cytokines.",
+    "start_chunk": 3479
+  },
+  {
+    "node_id": "4.1.4.6",
+    "parent_id": "4.1.4",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "4.1.4.7",
+    "parent_id": "4.1.4",
+    "level": 3,
+    "title": "Summary to Chapter 9.",
+    "start_chunk": 3609
+  },
+  {
+    "node_id": "4.1.4.8",
+    "parent_id": "4.1.4",
+    "level": 3,
+    "title": "Questions.",
+    "start_chunk": 6323
+  },
+  {
+    "node_id": "4.1.4.9",
+    "parent_id": "4.1.4",
+    "level": 3,
+    "title": "References.",
+    "start_chunk": 6355
+  },
+  {
+    "node_id": "4.2",
+    "parent_id": "4",
+    "level": 1,
+    "title": "Chapter 10 The Humoral Immune Response",
+    "start_chunk": 3487
+  },
+  {
+    "node_id": "4.2.1",
+    "parent_id": "4.2",
+    "level": 2,
+    "title": "B-cell activation by antigen and helper T cells.",
+    "start_chunk": 3487
+  },
+  {
+    "node_id": "4.2.1.1",
+    "parent_id": "4.2.1",
+    "level": 3,
+    "title": "10-1 Activation of B cells by antigen involves signals from the B-cell receptor and either TFH cells or microbial antigens.",
+    "start_chunk": 3493
+  },
+  {
+    "node_id": "4.2.1.2",
+    "parent_id": "4.2.1",
+    "level": 3,
+    "title": "10-2 Linked recognition of antigen by T cells and B cells promotes robust antibody responses.",
+    "start_chunk": 3504
+  },
+  {
+    "node_id": "4.2.1.3",
+    "parent_id": "4.2.1",
+    "level": 3,
+    "title": "10-3 B cells that encounter their antigens migrate toward the boundaries between B-cell and T-cell areas in secondary lymphoid tissues.",
+    "start_chunk": 3504
+  },
+  {
+    "node_id": "4.2.1.4",
+    "parent_id": "4.2.1",
+    "level": 3,
+    "title": "10-4 T cells express surface molecules and cytokines that activate B cells, which in turn promote TFH-cell development.",
+    "start_chunk": 3519
+  },
+  {
+    "node_id": "4.2.1.5",
+    "parent_id": "4.2.1",
+    "level": 3,
+    "title": "10-5 Activated B cells differentiate into antibody-secreting plasmablasts and plasma cells.",
+    "start_chunk": 3523
+  },
+  {
+    "node_id": "4.2.1.6",
+    "parent_id": "4.2.1",
+    "level": 3,
+    "title": "10-6 The second phase of a primary B-cell immune response occurs when activated B cells migrate into follicles and proliferate to form germinal centers.",
+    "start_chunk": 3531
+  },
+  {
+    "node_id": "4.2.1.7",
+    "parent_id": "4.2.1",
+    "level": 3,
+    "title": "10-7 Germinal center B cells undergo V-region somatic hypermutation, and cells with mutations that improve affinity for antigen are selected.",
+    "start_chunk": 3554
+  },
+  {
+    "node_id": "4.2.1.8",
+    "parent_id": "4.2.1",
+    "level": 3,
+    "title": "10-8 Positive selection of germinal center B cells involves contact with TFH cells and CD40 signaling.",
+    "start_chunk": 3554
+  },
+  {
+    "node_id": "4.2.1.9",
+    "parent_id": "4.2.1",
+    "level": 3,
+    "title": "10-9 Activation-induced cytidine deaminase (AID) introduces mutations into genes transcribed in B cells.",
+    "start_chunk": 3559
+  },
+  {
+    "node_id": "4.2.1.10",
+    "parent_id": "4.2.1",
+    "level": 3,
+    "title": "10-10 Mismatch and base-excision repair pathways contribute to somatic hypermutation following initiation by AID.",
+    "start_chunk": 3567
+  },
+  {
+    "node_id": "4.2.1.11",
+    "parent_id": "4.2.1",
+    "level": 3,
+    "title": "10-11 AID initiates class switching to allow the same assembled VH exon to be associated with different CH genes in the course of an immune response.",
+    "start_chunk": 3574
+  },
+  {
+    "node_id": "4.2.1.12",
+    "parent_id": "4.2.1",
+    "level": 3,
+    "title": "10-12 Cytokines made by TFH cells direct the choice of isotype for class switching in T-dependent antibody responses.",
+    "start_chunk": 3587
+  },
+  {
+    "node_id": "4.2.1.13",
+    "parent_id": "4.2.1",
+    "level": 3,
+    "title": "10-13 B cells that survive the germinal center reaction eventually differentiate into either plasma cells or memory cells.",
+    "start_chunk": 3593
+  },
+  {
+    "node_id": "4.2.1.14",
+    "parent_id": "4.2.1",
+    "level": 3,
+    "title": "10-14 Some antigens do not require T-cell help to induce B-cell responses.",
+    "start_chunk": 3597
+  },
+  {
+    "node_id": "4.2.1.15",
+    "parent_id": "4.2.1",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "4.2.2",
+    "parent_id": "4.2",
+    "level": 2,
+    "title": "The distributions and functions of immunoglobulin classes.",
+    "start_chunk": 3613
+  },
+  {
+    "node_id": "4.2.2.1",
+    "parent_id": "4.2.2",
+    "level": 3,
+    "title": "10-15 Antibodies of different classes operate in distinct places and have distinct effector functions.",
+    "start_chunk": 3615
+  },
+  {
+    "node_id": "4.2.2.2",
+    "parent_id": "4.2.2",
+    "level": 3,
+    "title": "10-16 Polymeric immunoglobulin receptor binds to the Fc regions of IgA and IgM and transports them across epithelial barriers.",
+    "start_chunk": 3624
+  },
+  {
+    "node_id": "4.2.2.3",
+    "parent_id": "4.2.2",
+    "level": 3,
+    "title": "10-17 The neonatal Fc receptor carries IgG across the placenta and prevents IgG excretion from the body.",
+    "start_chunk": 3630
+  },
+  {
+    "node_id": "4.2.2.4",
+    "parent_id": "4.2.2",
+    "level": 3,
+    "title": "10-18 High-affinity IgG and IgA antibodies can neutralize toxins and block the infectivity of viruses and bacteria.",
+    "start_chunk": 3633
+  },
+  {
+    "node_id": "4.2.2.5",
+    "parent_id": "4.2.2",
+    "level": 3,
+    "title": "10-19 Antibody:antigen complexes activate the classical pathway of complement by binding to C1q.",
+    "start_chunk": 3646
+  },
+  {
+    "node_id": "4.2.2.6",
+    "parent_id": "4.2.2",
+    "level": 3,
+    "title": "10-20 Complement receptors and Fc receptors both contribute to removal of immune complexes from the circulation.",
+    "start_chunk": 3655
+  },
+  {
+    "node_id": "4.2.2.7",
+    "parent_id": "4.2.2",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "4.2.3",
+    "parent_id": "4.2",
+    "level": 2,
+    "title": "The destruction of antibody-coated pathogens via Fc receptors.",
+    "start_chunk": 3668
+  },
+  {
+    "node_id": "4.2.3.1",
+    "parent_id": "4.2.3",
+    "level": 3,
+    "title": "10-21 The Fc receptors of accessory cells are signaling receptors specific for immunoglobulins of different classes.",
+    "start_chunk": 3668
+  },
+  {
+    "node_id": "4.2.3.2",
+    "parent_id": "4.2.3",
+    "level": 3,
+    "title": "10-22 Fc receptors on phagocytes are activated by antibodies bound to the surface of pathogens and enable the phagocytes to ingest and destroy pathogens.",
+    "start_chunk": 3674
+  },
+  {
+    "node_id": "4.2.3.3",
+    "parent_id": "4.2.3",
+    "level": 3,
+    "title": "10-23 Fc receptors activate NK cells to destroy antibody-coated targets.",
+    "start_chunk": 3683
+  },
+  {
+    "node_id": "4.2.3.4",
+    "parent_id": "4.2.3",
+    "level": 3,
+    "title": "10-24 Mast cells and basophils bind IgE antibody via the high‑affinity Fcε receptor.",
+    "start_chunk": 3689
+  },
+  {
+    "node_id": "4.2.3.5",
+    "parent_id": "4.2.3",
+    "level": 3,
+    "title": "10-25 IgE-mediated activation of accessory cells has an important role in resistance to parasite infection.",
+    "start_chunk": 3697
+  },
+  {
+    "node_id": "4.2.3.6",
+    "parent_id": "4.2.3",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "4.2.3.7",
+    "parent_id": "4.2.3",
+    "level": 3,
+    "title": "Summary to Chapter 10.",
+    "start_chunk": 3704
+  },
+  {
+    "node_id": "4.2.3.8",
+    "parent_id": "4.2.3",
+    "level": 3,
+    "title": "Questions.",
+    "start_chunk": 6323
+  },
+  {
+    "node_id": "4.2.3.9",
+    "parent_id": "4.2.3",
+    "level": 3,
+    "title": "References.",
+    "start_chunk": 6355
+  },
+  {
+    "node_id": "4.3",
+    "parent_id": "4",
+    "level": 1,
+    "title": "Chapter 11 Integrated Dynamics of Innate and Adaptive Immunity",
+    "start_chunk": 3909
+  },
+  {
+    "node_id": "4.3.1",
+    "parent_id": "4.3",
+    "level": 2,
+    "title": "Integration of innate and adaptive immunity in response to specific types of pathogens.",
+    "start_chunk": 3923
+  },
+  {
+    "node_id": "4.3.1.1",
+    "parent_id": "4.3.1",
+    "level": 3,
+    "title": "11-1 The course of an infection can be divided into several distinct phases.",
+    "start_chunk": 3923
+  },
+  {
+    "node_id": "4.3.1.2",
+    "parent_id": "4.3.1",
+    "level": 3,
+    "title": "11-2 The effector mechanisms that are recruited to clear an infection depend on the infectious agent.",
+    "start_chunk": 3937
+  },
+  {
+    "node_id": "4.3.1.3",
+    "parent_id": "4.3.1",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "4.3.2",
+    "parent_id": "4.3",
+    "level": 2,
+    "title": "Effector T cells augment the effector functions of innate immune cells.",
+    "start_chunk": 3954
+  },
+  {
+    "node_id": "4.3.2.1",
+    "parent_id": "4.3.2",
+    "level": 3,
+    "title": "11-3 Effector T cells are guided to specific tissues and sites of infection by changes in their expression of adhesion molecules and chemokine receptors.",
+    "start_chunk": 3954
+  },
+  {
+    "node_id": "4.3.2.2",
+    "parent_id": "4.3.2",
+    "level": 3,
+    "title": "11-4 Pathogen-specific effector T cells are enriched at sites of infection as adaptive immunity progresses.",
+    "start_chunk": 3969
+  },
+  {
+    "node_id": "4.3.2.3",
+    "parent_id": "4.3.2",
+    "level": 3,
+    "title": "11-5 TH1 cells coordinate and amplify the host response to intracellular pathogens through classical activation of macrophages.",
+    "start_chunk": 3976
+  },
+  {
+    "node_id": "4.3.2.4",
+    "parent_id": "4.3.2",
+    "level": 3,
+    "title": "11-6 Activation of macrophages by TH1 cells must be tightly regulated to avoid tissue damage.",
+    "start_chunk": 3982
+  },
+  {
+    "node_id": "4.3.2.5",
+    "parent_id": "4.3.2",
+    "level": 3,
+    "title": "11-7 Chronic activation of macrophages by TH1 cells mediates the formation of granulomas to contain intracellular pathogens that cannot be cleared.",
+    "start_chunk": 3989
+  },
+  {
+    "node_id": "4.3.2.6",
+    "parent_id": "4.3.2",
+    "level": 3,
+    "title": "11-8 Defects in type 1 immunity reveal its important role in the elimination of intracellular pathogens.",
+    "start_chunk": 3991
+  },
+  {
+    "node_id": "4.3.2.7",
+    "parent_id": "4.3.2",
+    "level": 3,
+    "title": "11-9 TH2 cells coordinate type 2 responses to expel intestinal helminths and repair tissue injury.",
+    "start_chunk": 3998
+  },
+  {
+    "node_id": "4.3.2.8",
+    "parent_id": "4.3.2",
+    "level": 3,
+    "title": "11-10 TH17 cells coordinate type 3 responses to enhance the clearance of extracellular bacteria and fungi.",
+    "start_chunk": 4007
+  },
+  {
+    "node_id": "4.3.2.9",
+    "parent_id": "4.3.2",
+    "level": 3,
+    "title": "11-11 Differentiated effector T cells continue to respond to signals as they carry out their effector functions.",
+    "start_chunk": 4019
+  },
+  {
+    "node_id": "4.3.2.10",
+    "parent_id": "4.3.2",
+    "level": 3,
+    "title": "11-12 Effector T cells can be activated to release cytokines independently of antigen recognition.",
+    "start_chunk": 4026
+  },
+  {
+    "node_id": "4.3.2.11",
+    "parent_id": "4.3.2",
+    "level": 3,
+    "title": "11-13 Effector T cells demonstrate plasticity and cooperativity that enable adaptation during anti-pathogen responses.",
+    "start_chunk": 4033
+  },
+  {
+    "node_id": "4.3.2.12",
+    "parent_id": "4.3.2",
+    "level": 3,
+    "title": "11-14 Integration of cell- and antibody-mediated immunity is critical for protection against many types of pathogens.",
+    "start_chunk": 4038
+  },
+  {
+    "node_id": "4.3.2.13",
+    "parent_id": "4.3.2",
+    "level": 3,
+    "title": "11-15 Primary CD8 T-cell responses to pathogens can occur in the absence of CD4 T-cell help.",
+    "start_chunk": 4043
+  },
+  {
+    "node_id": "4.3.2.14",
+    "parent_id": "4.3.2",
+    "level": 3,
+    "title": "11-16 Resolution of an infection is accompanied by the death of most of the effector cells and the generation of memory cells.",
+    "start_chunk": 4050
+  },
+  {
+    "node_id": "4.3.2.15",
+    "parent_id": "4.3.2",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "4.3.3",
+    "parent_id": "4.3",
+    "level": 2,
+    "title": "Immunological memory.",
+    "start_chunk": 4060
+  },
+  {
+    "node_id": "4.3.3.1",
+    "parent_id": "4.3.3",
+    "level": 3,
+    "title": "11-17 Immunological memory is long lived after infection or vaccination.",
+    "start_chunk": 4060
+  },
+  {
+    "node_id": "4.3.3.2",
+    "parent_id": "4.3.3",
+    "level": 3,
+    "title": "11-18 Memory B-cell responses are more rapid and have higher affinity for antigen compared with responses of naive B cells.",
+    "start_chunk": 4069
+  },
+  {
+    "node_id": "4.3.3.3",
+    "parent_id": "4.3.3",
+    "level": 3,
+    "title": "11-19 Memory B cells can reenter germinal centers and undergo additional somatic hypermutation and affinity maturation during secondary immune responses.",
+    "start_chunk": 4079
+  },
+  {
+    "node_id": "4.3.3.4",
+    "parent_id": "4.3.3",
+    "level": 3,
+    "title": "11-20 MHC tetramers identify memory T cells that persist at an increased frequency relative to their frequency as naive T cells.",
+    "start_chunk": 4088
+  },
+  {
+    "node_id": "4.3.3.5",
+    "parent_id": "4.3.3",
+    "level": 3,
+    "title": "11-21 Memory T cells arise from effector T cells that maintain sensitivity to IL-7 or IL-15.",
+    "start_chunk": 4088
+  },
+  {
+    "node_id": "4.3.3.6",
+    "parent_id": "4.3.3",
+    "level": 3,
+    "title": "11-22 Memory T cells are heterogeneous and include central memory, effector memory, and tissue-resident subsets.",
+    "start_chunk": 4097
+  },
+  {
+    "node_id": "4.3.3.7",
+    "parent_id": "4.3.3",
+    "level": 3,
+    "title": "11-23 CD4 T-cell help is required for CD8 T-cell memory and involves CD40 and IL-2 signaling.",
+    "start_chunk": 4108
+  },
+  {
+    "node_id": "4.3.3.8",
+    "parent_id": "4.3.3",
+    "level": 3,
+    "title": "11-24 In immune individuals, secondary and subsequent responses are mainly attributable to memory lymphocytes.",
+    "start_chunk": 4118
+  },
+  {
+    "node_id": "4.3.3.9",
+    "parent_id": "4.3.3",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "4.3.3.10",
+    "parent_id": "4.3.3",
+    "level": 3,
+    "title": "Summary to Chapter 11.",
+    "start_chunk": 4126
+  },
+  {
+    "node_id": "4.3.3.11",
+    "parent_id": "4.3.3",
+    "level": 3,
+    "title": "Questions.",
+    "start_chunk": 6323
+  },
+  {
+    "node_id": "4.3.3.12",
+    "parent_id": "4.3.3",
+    "level": 3,
+    "title": "References.",
+    "start_chunk": 6355
+  },
+  {
+    "node_id": "4.4",
+    "parent_id": "4",
+    "level": 1,
+    "title": "Chapter 12 The Mucosal Immune System",
+    "start_chunk": 4302
+  },
+  {
+    "node_id": "4.4.1",
+    "parent_id": "4.4",
+    "level": 2,
+    "title": "The nature and structure of the mucosal immune system.",
+    "start_chunk": 4305
+  },
+  {
+    "node_id": "4.4.1.1",
+    "parent_id": "4.4.1",
+    "level": 3,
+    "title": "12-1 The mucosal immune system protects the internal surfaces of the body.",
+    "start_chunk": 4307
+  },
+  {
+    "node_id": "4.4.1.2",
+    "parent_id": "4.4.1",
+    "level": 3,
+    "title": "12-2 Cells of the mucosal immune system are located both in anatomically defined compartments and scattered throughout mucosal tissues.",
+    "start_chunk": 4324
+  },
+  {
+    "node_id": "4.4.1.3",
+    "parent_id": "4.4.1",
+    "level": 3,
+    "title": "12-3 The intestine has distinctive routes and mechanisms of antigen uptake.",
+    "start_chunk": 4339
+  },
+  {
+    "node_id": "4.4.1.4",
+    "parent_id": "4.4.1",
+    "level": 3,
+    "title": "12-4 The mucosal immune system contains large numbers of effector lymphocytes even in the absence of disease.",
+    "start_chunk": 4342
+  },
+  {
+    "node_id": "4.4.1.5",
+    "parent_id": "4.4.1",
+    "level": 3,
+    "title": "12-5 The circulation of lymphocytes within the mucosal immune system is controlled by tissue-specific adhesion molecules and chemokine receptors.",
+    "start_chunk": 4350
+  },
+  {
+    "node_id": "4.4.1.6",
+    "parent_id": "4.4.1",
+    "level": 3,
+    "title": "12-6 Priming of lymphocytes in one mucosal tissue may induce protective immunity at other mucosal surfaces.",
+    "start_chunk": 4356
+  },
+  {
+    "node_id": "4.4.1.7",
+    "parent_id": "4.4.1",
+    "level": 3,
+    "title": "12-7 Distinct populations of dendritic cells control mucosal immune responses.",
+    "start_chunk": 4358
+  },
+  {
+    "node_id": "4.4.1.8",
+    "parent_id": "4.4.1",
+    "level": 3,
+    "title": "12-8 Macrophages and dendritic cells have different roles in mucosal immune responses.",
+    "start_chunk": 4364
+  },
+  {
+    "node_id": "4.4.1.9",
+    "parent_id": "4.4.1",
+    "level": 3,
+    "title": "12-9 Antigen-presenting cells in the intestinal mucosa acquire antigen by a variety of routes.",
+    "start_chunk": 4367
+  },
+  {
+    "node_id": "4.4.1.10",
+    "parent_id": "4.4.1",
+    "level": 3,
+    "title": "12-10 Secretory IgA is the class of antibody associated with the mucosal immune system.",
+    "start_chunk": 4370
+  },
+  {
+    "node_id": "4.4.1.11",
+    "parent_id": "4.4.1",
+    "level": 3,
+    "title": "12-11 T-independent processes can contribute to IgA production in some species.",
+    "start_chunk": 4381
+  },
+  {
+    "node_id": "4.4.1.12",
+    "parent_id": "4.4.1",
+    "level": 3,
+    "title": "12-12 IgA deficiency is relatively common in humans but may be compensated for by secretory IgM.",
+    "start_chunk": 4385
+  },
+  {
+    "node_id": "4.4.1.13",
+    "parent_id": "4.4.1",
+    "level": 3,
+    "title": "12-13 The intestinal lamina propria contains antigen-experienced T cells and populations of unusual innate lymphoid cells.",
+    "start_chunk": 4385
+  },
+  {
+    "node_id": "4.4.1.14",
+    "parent_id": "4.4.1",
+    "level": 3,
+    "title": "12-14 The intestinal epithelium is a unique compartment of the immune system.",
+    "start_chunk": 4391
+  },
+  {
+    "node_id": "4.4.1.15",
+    "parent_id": "4.4.1",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "4.4.2",
+    "parent_id": "4.4",
+    "level": 2,
+    "title": "The mucosal response to infection and regulation of mucosal immune responses.",
+    "start_chunk": 4407
+  },
+  {
+    "node_id": "4.4.2.1",
+    "parent_id": "4.4.2",
+    "level": 3,
+    "title": "12-15 Enteric pathogens cause a local inflammatory response and the development of protective immunity.",
+    "start_chunk": 4407
+  },
+  {
+    "node_id": "4.4.2.2",
+    "parent_id": "4.4.2",
+    "level": 3,
+    "title": "12-16 Pathogens induce adaptive immune responses when innate defenses have been breached.",
+    "start_chunk": 4424
+  },
+  {
+    "node_id": "4.4.2.3",
+    "parent_id": "4.4.2",
+    "level": 3,
+    "title": "12-17 Effector T-cell responses in the intestine protect the function of the epithelium.",
+    "start_chunk": 4427
+  },
+  {
+    "node_id": "4.4.2.4",
+    "parent_id": "4.4.2",
+    "level": 3,
+    "title": "12-18 The mucosal immune system must maintain tolerance to harmless foreign antigens.",
+    "start_chunk": 4429
+  },
+  {
+    "node_id": "4.4.2.5",
+    "parent_id": "4.4.2",
+    "level": 3,
+    "title": "12-19 The normal intestine contains large quantities of bacteria that are required for health.",
+    "start_chunk": 4437
+  },
+  {
+    "node_id": "4.4.2.6",
+    "parent_id": "4.4.2",
+    "level": 3,
+    "title": "12-20 Innate and adaptive immune systems control microbiota while preventing inflammation without compromising the ability to react to invaders.",
+    "start_chunk": 4441
+  },
+  {
+    "node_id": "4.4.2.7",
+    "parent_id": "4.4.2",
+    "level": 3,
+    "title": "12-21 The intestinal microbiota plays a major role in shaping intestinal and systemic immune function.",
+    "start_chunk": 4449
+  },
+  {
+    "node_id": "4.4.2.8",
+    "parent_id": "4.4.2",
+    "level": 3,
+    "title": "12-22 Full immune responses to commensal bacteria provoke intestinal disease.",
+    "start_chunk": 4457
+  },
+  {
+    "node_id": "4.4.2.9",
+    "parent_id": "4.4.2",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "4.4.2.10",
+    "parent_id": "4.4.2",
+    "level": 3,
+    "title": "Summary to Chapter 12.",
+    "start_chunk": 4464
+  },
+  {
+    "node_id": "4.4.2.11",
+    "parent_id": "4.4.2",
+    "level": 3,
+    "title": "Questions.",
+    "start_chunk": 6323
+  },
+  {
+    "node_id": "4.4.2.12",
+    "parent_id": "4.4.2",
+    "level": 3,
+    "title": "References.",
+    "start_chunk": 6355
+  },
+  {
+    "node_id": "5",
+    "parent_id": null,
+    "level": 0,
+    "title": "PART V the immune System in Health and Disease",
+    "start_chunk": 4653
+  },
+  {
+    "node_id": "5.1",
+    "parent_id": "5",
+    "level": 1,
+    "title": "Chapter 13 Failures of Host Defense Mechanisms",
+    "start_chunk": 4653
+  },
+  {
+    "node_id": "5.1.1",
+    "parent_id": "5.1",
+    "level": 2,
+    "title": "Immunodeficiency diseases.",
+    "start_chunk": 4656
+  },
+  {
+    "node_id": "5.1.1.1",
+    "parent_id": "5.1.1",
+    "level": 3,
+    "title": "13-1 A history of repeated infections suggests a diagnosis of immunodeficiency.",
+    "start_chunk": 4662
+  },
+  {
+    "node_id": "5.1.1.2",
+    "parent_id": "5.1.1",
+    "level": 3,
+    "title": "13-2 Primary immunodeficiency diseases are caused by inherited gene defects.",
+    "start_chunk": 4664
+  },
+  {
+    "node_id": "5.1.1.3",
+    "parent_id": "5.1.1",
+    "level": 3,
+    "title": "13-3 Defects in T-cell development can result in severe combined immunodeficiencies.",
+    "start_chunk": 4670
+  },
+  {
+    "node_id": "5.1.1.4",
+    "parent_id": "5.1.1",
+    "level": 3,
+    "title": "13-4 SCID can also be due to defects in the purine salvage pathway.",
+    "start_chunk": 4679
+  },
+  {
+    "node_id": "5.1.1.5",
+    "parent_id": "5.1.1",
+    "level": 3,
+    "title": "13-5 Defects in antigen receptor gene rearrangement can result in SCID.",
+    "start_chunk": 4681
+  },
+  {
+    "node_id": "5.1.1.6",
+    "parent_id": "5.1.1",
+    "level": 3,
+    "title": "13-6 Defects in signaling from T-cell antigen receptors can cause severe immunodeficiency.",
+    "start_chunk": 4684
+  },
+  {
+    "node_id": "5.1.1.7",
+    "parent_id": "5.1.1",
+    "level": 3,
+    "title": "13-7 Genetic defects in thymic function that block T-cell development result in severe immunodeficiencies.",
+    "start_chunk": 4687
+  },
+  {
+    "node_id": "5.1.1.8",
+    "parent_id": "5.1.1",
+    "level": 3,
+    "title": "13-8 Defects in B-cell development result in deficiencies in antibody production that cause an inability to clear extracellular bacteria and some viruses.",
+    "start_chunk": 4693
+  },
+  {
+    "node_id": "5.1.1.9",
+    "parent_id": "5.1.1",
+    "level": 3,
+    "title": "13-9 Immune deficiencies can be caused by defects in B-cell or T-cell activation and function that lead to abnormal antibody responses.",
+    "start_chunk": 4702
+  },
+  {
+    "node_id": "5.1.1.10",
+    "parent_id": "5.1.1",
+    "level": 3,
+    "title": "13-10 Normal pathways for host defense against different infectious agents are pinpointed by genetic deficiencies of cytokine pathways central to type 1/TH1 and type 3/TH17 responses.",
+    "start_chunk": 4710
+  },
+  {
+    "node_id": "5.1.1.11",
+    "parent_id": "5.1.1",
+    "level": 3,
+    "title": "13-11 Inherited defects in the cytolytic pathway of lymphocytes can cause uncontrolled lymphoproliferation and inflammatory responses to viral infections.",
+    "start_chunk": 4725
+  },
+  {
+    "node_id": "5.1.1.12",
+    "parent_id": "5.1.1",
+    "level": 3,
+    "title": "13-12 X-linked lymphoproliferative syndrome is associated with fatal infection by Epstein–Barr virus and with the development of lymphomas.",
+    "start_chunk": 4731
+  },
+  {
+    "node_id": "5.1.1.13",
+    "parent_id": "5.1.1",
+    "level": 3,
+    "title": "13-13 Immunodeficiency is caused by inherited defects in the development of dendritic cells.",
+    "start_chunk": 4737
+  },
+  {
+    "node_id": "5.1.1.14",
+    "parent_id": "5.1.1",
+    "level": 3,
+    "title": "13-14 Defects in complement components and complement-regulatory proteins cause defective humoral immune function and tissue damage.",
+    "start_chunk": 4743
+  },
+  {
+    "node_id": "5.1.1.15",
+    "parent_id": "5.1.1",
+    "level": 3,
+    "title": "13-15 Defects in phagocytic cells permit widespread bacterial infections.",
+    "start_chunk": 4750
+  },
+  {
+    "node_id": "5.1.1.16",
+    "parent_id": "5.1.1",
+    "level": 3,
+    "title": "13-16 Mutations in the molecular regulators of inflammation can cause uncontrolled inflammatory responses that result in ‘autoinflammatory disease.’",
+    "start_chunk": 4763
+  },
+  {
+    "node_id": "5.1.1.17",
+    "parent_id": "5.1.1",
+    "level": 3,
+    "title": "13-17 Hematopoietic stem cell transplantation or gene therapy can be useful to correct genetic defects.",
+    "start_chunk": 4766
+  },
+  {
+    "node_id": "5.1.1.18",
+    "parent_id": "5.1.1",
+    "level": 3,
+    "title": "13-18 Noninherited, secondary immunodeficiencies are major predisposing causes of infection and death.",
+    "start_chunk": 4775
+  },
+  {
+    "node_id": "5.1.1.19",
+    "parent_id": "5.1.1",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "5.1.2",
+    "parent_id": "5.1",
+    "level": 2,
+    "title": "Evasion and subversion of immune defenses.",
+    "start_chunk": 4783
+  },
+  {
+    "node_id": "5.1.2.1",
+    "parent_id": "5.1.2",
+    "level": 3,
+    "title": "13-19 Extracellular bacterial pathogens have evolved different strategies to avoid detection by pattern recognition receptors and destruction by antibody, complement, and antimicrobial peptides.",
+    "start_chunk": 4786
+  },
+  {
+    "node_id": "5.1.2.2",
+    "parent_id": "5.1.2",
+    "level": 3,
+    "title": "13-20 Intracellular bacterial pathogens can evade the immune system by seeking shelter within phagocytes.",
+    "start_chunk": 4794
+  },
+  {
+    "node_id": "5.1.2.3",
+    "parent_id": "5.1.2",
+    "level": 3,
+    "title": "13-21 Immune evasion is also practiced by protozoan parasites.",
+    "start_chunk": 4803
+  },
+  {
+    "node_id": "5.1.2.4",
+    "parent_id": "5.1.2",
+    "level": 3,
+    "title": "13-22 RNA viruses use different mechanisms of antigenic variation to keep a step ahead of the adaptive immune system.",
+    "start_chunk": 4810
+  },
+  {
+    "node_id": "5.1.2.5",
+    "parent_id": "5.1.2",
+    "level": 3,
+    "title": "13-23 DNA viruses use multiple mechanisms to subvert NK-cell and CTL responses.",
+    "start_chunk": 4818
+  },
+  {
+    "node_id": "5.1.2.6",
+    "parent_id": "5.1.2",
+    "level": 3,
+    "title": "13-24 Some latent viruses persist in vivo by ceasing to replicate until immunity wanes.",
+    "start_chunk": 4828
+  },
+  {
+    "node_id": "5.1.2.7",
+    "parent_id": "5.1.2",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "5.1.3",
+    "parent_id": "5.1",
+    "level": 2,
+    "title": "Acquired immune deficiency syndrome.",
+    "start_chunk": 4658
+  },
+  {
+    "node_id": "5.1.3.1",
+    "parent_id": "5.1.3",
+    "level": 3,
+    "title": "13-25 HIV is a retrovirus that establishes a chronic infection that slowly progresses to AIDS.",
+    "start_chunk": 4845
+  },
+  {
+    "node_id": "5.1.3.2",
+    "parent_id": "5.1.3",
+    "level": 3,
+    "title": "13-26 HIV infects and replicates within cells of the immune system.",
+    "start_chunk": 4851
+  },
+  {
+    "node_id": "5.1.3.3",
+    "parent_id": "5.1.3",
+    "level": 3,
+    "title": "13-27 Activated CD4 T cells are the major source of HIV replication.",
+    "start_chunk": 4860
+  },
+  {
+    "node_id": "5.1.3.4",
+    "parent_id": "5.1.3",
+    "level": 3,
+    "title": "13-28 There are several routes by which HIV is transmitted and establishes infection.",
+    "start_chunk": 4865
+  },
+  {
+    "node_id": "5.1.3.5",
+    "parent_id": "5.1.3",
+    "level": 3,
+    "title": "13-29 HIV variants with tropism for different co-receptors play different roles in transmission and progression of disease.",
+    "start_chunk": 4869
+  },
+  {
+    "node_id": "5.1.3.6",
+    "parent_id": "5.1.3",
+    "level": 3,
+    "title": "13-30 A genetic deficiency of the co-receptor CCR5 confers resistance to HIV infection.",
+    "start_chunk": 4881
+  },
+  {
+    "node_id": "5.1.3.7",
+    "parent_id": "5.1.3",
+    "level": 3,
+    "title": "13-31 An immune response controls but does not eliminate HIV.",
+    "start_chunk": 4883
+  },
+  {
+    "node_id": "5.1.3.8",
+    "parent_id": "5.1.3",
+    "level": 3,
+    "title": "13-32 Lymphoid tissue is the major reservoir of HIV infection.",
+    "start_chunk": 4893
+  },
+  {
+    "node_id": "5.1.3.9",
+    "parent_id": "5.1.3",
+    "level": 3,
+    "title": "13-33 Genetic variation in the host can alter the rate of disease progression.",
+    "start_chunk": 4896
+  },
+  {
+    "node_id": "5.1.3.10",
+    "parent_id": "5.1.3",
+    "level": 3,
+    "title": "13-34 The destruction of immune function as a result of HIV infection leads to increased susceptibility to opportunistic infection and eventually to death.",
+    "start_chunk": 4901
+  },
+  {
+    "node_id": "5.1.3.11",
+    "parent_id": "5.1.3",
+    "level": 3,
+    "title": "13-35 Drugs that block HIV replication lead to a rapid decrease in titer of infectious virus and an increase in CD4 T cells.",
+    "start_chunk": 4904
+  },
+  {
+    "node_id": "5.1.3.12",
+    "parent_id": "5.1.3",
+    "level": 3,
+    "title": "13-36 In the course of infection HIV accumulates many mutations, which can result in the outgrowth of drug-resistant variants.",
+    "start_chunk": 4918
+  },
+  {
+    "node_id": "5.1.3.13",
+    "parent_id": "5.1.3",
+    "level": 3,
+    "title": "13-37 Vaccination against HIV is an attractive solution but poses many difficulties.",
+    "start_chunk": 4923
+  },
+  {
+    "node_id": "5.1.3.14",
+    "parent_id": "5.1.3",
+    "level": 3,
+    "title": "13-38 Prevention and education are important in controlling the spread of HIV and AIDS.",
+    "start_chunk": 4929
+  },
+  {
+    "node_id": "5.1.3.15",
+    "parent_id": "5.1.3",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "5.1.3.16",
+    "parent_id": "5.1.3",
+    "level": 3,
+    "title": "Summary to Chapter 13.",
+    "start_chunk": 4934
+  },
+  {
+    "node_id": "5.1.3.17",
+    "parent_id": "5.1.3",
+    "level": 3,
+    "title": "Questions.",
+    "start_chunk": 6323
+  },
+  {
+    "node_id": "5.1.3.18",
+    "parent_id": "5.1.3",
+    "level": 3,
+    "title": "References.",
+    "start_chunk": 6355
+  },
+  {
+    "node_id": "5.2",
+    "parent_id": "5",
+    "level": 1,
+    "title": "Chapter 14 Allergy and Allergic Diseases",
+    "start_chunk": 5209
+  },
+  {
+    "node_id": "5.2.1",
+    "parent_id": "5.2",
+    "level": 2,
+    "title": "IgE and IgE-mediated allergic diseases.",
+    "start_chunk": 5212
+  },
+  {
+    "node_id": "5.2.1.1",
+    "parent_id": "5.2.1",
+    "level": 3,
+    "title": "14-1 Sensitization involves class switching to IgE production on first contact with an allergen.",
+    "start_chunk": 5223
+  },
+  {
+    "node_id": "5.2.1.2",
+    "parent_id": "5.2.1",
+    "level": 3,
+    "title": "14-2 Although many types of antigens can cause allergic sensitization, proteases are common sensitizing agents.",
+    "start_chunk": 5231
+  },
+  {
+    "node_id": "5.2.1.3",
+    "parent_id": "5.2.1",
+    "level": 3,
+    "title": "14-3 Genetic factors contribute to the development of IgE‑mediated allergic disease.",
+    "start_chunk": 5242
+  },
+  {
+    "node_id": "5.2.1.4",
+    "parent_id": "5.2.1",
+    "level": 3,
+    "title": "14-4 Environmental factors may interact with genetic susceptibility to cause allergic disease.",
+    "start_chunk": 5252
+  },
+  {
+    "node_id": "5.2.1.5",
+    "parent_id": "5.2.1",
+    "level": 3,
+    "title": "14-5 Regulatory T cells can control allergic responses.",
+    "start_chunk": 5264
+  },
+  {
+    "node_id": "5.2.1.6",
+    "parent_id": "5.2.1",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "5.2.2",
+    "parent_id": "5.2",
+    "level": 2,
+    "title": "Effector mechanisms in IgE-mediated allergic reactions.",
+    "start_chunk": 5213
+  },
+  {
+    "node_id": "5.2.2.1",
+    "parent_id": "5.2.2",
+    "level": 3,
+    "title": "14-6 Most IgE is cell-bound and engages effector mechanisms of the immune system by pathways different from those of other antibody isotypes.",
+    "start_chunk": 5271
+  },
+  {
+    "node_id": "5.2.2.2",
+    "parent_id": "5.2.2",
+    "level": 3,
+    "title": "14-7 Mast cells reside in tissues and orchestrate allergic reactions.",
+    "start_chunk": 5275
+  },
+  {
+    "node_id": "5.2.2.3",
+    "parent_id": "5.2.2",
+    "level": 3,
+    "title": "14-8 Eosinophils and basophils cause inflammation and tissue damage in allergic reactions.",
+    "start_chunk": 5288
+  },
+  {
+    "node_id": "5.2.2.4",
+    "parent_id": "5.2.2",
+    "level": 3,
+    "title": "14-9 IgE-mediated allergic reactions have a rapid onset but can also lead to chronic responses.",
+    "start_chunk": 5296
+  },
+  {
+    "node_id": "5.2.2.5",
+    "parent_id": "5.2.2",
+    "level": 3,
+    "title": "14-10 Allergen introduced into the bloodstream can cause anaphylaxis.",
+    "start_chunk": 5305
+  },
+  {
+    "node_id": "5.2.2.6",
+    "parent_id": "5.2.2",
+    "level": 3,
+    "title": "14-11 Allergen inhalation is associated with the development of rhinitis and asthma.",
+    "start_chunk": 5318
+  },
+  {
+    "node_id": "5.2.2.7",
+    "parent_id": "5.2.2",
+    "level": 3,
+    "title": "14-12 Allergy to particular foods causes systemic reactions as well as symptoms limited to the gut.",
+    "start_chunk": 5332
+  },
+  {
+    "node_id": "5.2.2.8",
+    "parent_id": "5.2.2",
+    "level": 3,
+    "title": "14-13 IgE-mediated allergic disease can be treated by inhibiting the effector pathways that lead to symptoms or by desensitization techniques that aim at restoring biological tolerance to the allergen.",
+    "start_chunk": 5336
+  },
+  {
+    "node_id": "5.2.2.9",
+    "parent_id": "5.2.2",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "5.2.3",
+    "parent_id": "5.2",
+    "level": 2,
+    "title": "Non-IgE-mediated allergic diseases.",
+    "start_chunk": 5214
+  },
+  {
+    "node_id": "5.2.3.1",
+    "parent_id": "5.2.3",
+    "level": 3,
+    "title": "14-14 Non-IgE dependent drug-induced hypersensitivity reactions in susceptible individuals occur by binding of the drug to the surface of circulating blood cells.",
+    "start_chunk": 5350
+  },
+  {
+    "node_id": "5.2.3.2",
+    "parent_id": "5.2.3",
+    "level": 3,
+    "title": "14-15 Systemic disease caused by immune-complex formation can follow the administration of large quantities of poorly catabolized antigens.",
+    "start_chunk": 5357
+  },
+  {
+    "node_id": "5.2.3.3",
+    "parent_id": "5.2.3",
+    "level": 3,
+    "title": "14-16 Hypersensitivity reactions can be mediated by TH1 cells and CD8 cytotoxic T cells.",
+    "start_chunk": 5366
+  },
+  {
+    "node_id": "5.2.3.4",
+    "parent_id": "5.2.3",
+    "level": 3,
+    "title": "14-17 Celiac disease has features of both an allergic response and autoimmunity.",
+    "start_chunk": 5388
+  },
+  {
+    "node_id": "5.2.3.5",
+    "parent_id": "5.2.3",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "5.2.3.6",
+    "parent_id": "5.2.3",
+    "level": 3,
+    "title": "Summary to Chapter 14.",
+    "start_chunk": 5402
+  },
+  {
+    "node_id": "5.2.3.7",
+    "parent_id": "5.2.3",
+    "level": 3,
+    "title": "Questions.",
+    "start_chunk": 6323
+  },
+  {
+    "node_id": "5.2.3.8",
+    "parent_id": "5.2.3",
+    "level": 3,
+    "title": "References.",
+    "start_chunk": 6355
+  },
+  {
+    "node_id": "5.3",
+    "parent_id": "5",
+    "level": 1,
+    "title": "Chapter 15 Autoimmunity and Transplantation",
+    "start_chunk": 5583
+  },
+  {
+    "node_id": "5.3.1",
+    "parent_id": "5.3",
+    "level": 2,
+    "title": "The making and breaking of self-tolerance.",
+    "start_chunk": 5585
+  },
+  {
+    "node_id": "5.3.1.1",
+    "parent_id": "5.3.1",
+    "level": 3,
+    "title": "15-1 A critical function of the immune system is to discriminate self from nonself.",
+    "start_chunk": 5587
+  },
+  {
+    "node_id": "5.3.1.2",
+    "parent_id": "5.3.1",
+    "level": 3,
+    "title": "15-2 Multiple tolerance mechanisms normally prevent autoimmunity.",
+    "start_chunk": 5600
+  },
+  {
+    "node_id": "5.3.1.3",
+    "parent_id": "5.3.1",
+    "level": 3,
+    "title": "15-3 Central deletion or inactivation of newly formed lymphocytes is the first checkpoint of self-tolerance.",
+    "start_chunk": 5606
+  },
+  {
+    "node_id": "5.3.1.4",
+    "parent_id": "5.3.1",
+    "level": 3,
+    "title": "15-4 Lymphocytes that bind self antigens with relatively low affinity usually ignore them but in some circumstances become activated.",
+    "start_chunk": 5612
+  },
+  {
+    "node_id": "5.3.1.5",
+    "parent_id": "5.3.1",
+    "level": 3,
+    "title": "15-5 Antigens in immunologically privileged sites do not induce immune attack but can serve as targets.",
+    "start_chunk": 5618
+  },
+  {
+    "node_id": "5.3.1.6",
+    "parent_id": "5.3.1",
+    "level": 3,
+    "title": "15-6 Autoreactive T cells that express particular cytokines may be nonpathogenic or may suppress pathogenic lymphocytes.",
+    "start_chunk": 5625
+  },
+  {
+    "node_id": "5.3.1.7",
+    "parent_id": "5.3.1",
+    "level": 3,
+    "title": "15-7 Autoimmune responses can be controlled at various stages by regulatory T cells.",
+    "start_chunk": 5630
+  },
+  {
+    "node_id": "5.3.1.8",
+    "parent_id": "5.3.1",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "5.3.2",
+    "parent_id": "5.3",
+    "level": 2,
+    "title": "Autoimmune diseases and pathogenic mechanisms.",
+    "start_chunk": 5590
+  },
+  {
+    "node_id": "5.3.2.1",
+    "parent_id": "5.3.2",
+    "level": 3,
+    "title": "15-8 Specific adaptive immune responses to self antigens can cause autoimmune disease.",
+    "start_chunk": 5645
+  },
+  {
+    "node_id": "5.3.2.2",
+    "parent_id": "5.3.2",
+    "level": 3,
+    "title": "15-9 Autoimmunity can be classified into either organ-specific or systemic disease.",
+    "start_chunk": 5648
+  },
+  {
+    "node_id": "5.3.2.3",
+    "parent_id": "5.3.2",
+    "level": 3,
+    "title": "15-10 Multiple components of the immune system are typically recruited in autoimmune disease.",
+    "start_chunk": 5656
+  },
+  {
+    "node_id": "5.3.2.4",
+    "parent_id": "5.3.2",
+    "level": 3,
+    "title": "15-11 Chronic autoimmune disease develops through positive feedback from inflammation, inability to clear the self antigen, and a broadening of the autoimmune response.",
+    "start_chunk": 5672
+  },
+  {
+    "node_id": "5.3.2.5",
+    "parent_id": "5.3.2",
+    "level": 3,
+    "title": "15-12 Both antibody and effector T cells can cause tissue damage in autoimmune disease.",
+    "start_chunk": 5684
+  },
+  {
+    "node_id": "5.3.2.6",
+    "parent_id": "5.3.2",
+    "level": 3,
+    "title": "15-13 Autoantibodies against blood cells promote their destruction.",
+    "start_chunk": 5693
+  },
+  {
+    "node_id": "5.3.2.7",
+    "parent_id": "5.3.2",
+    "level": 3,
+    "title": "15-14 The fixation of sublytic doses of complement to cells in tissues stimulates a powerful inflammatory response.",
+    "start_chunk": 5696
+  },
+  {
+    "node_id": "5.3.2.8",
+    "parent_id": "5.3.2",
+    "level": 3,
+    "title": "15-15 Autoantibodies against receptors cause disease by stimulating or blocking receptor function.",
+    "start_chunk": 5702
+  },
+  {
+    "node_id": "5.3.2.9",
+    "parent_id": "5.3.2",
+    "level": 3,
+    "title": "15-16 Autoantibodies against extracellular antigens cause inflammatory injury.",
+    "start_chunk": 5708
+  },
+  {
+    "node_id": "5.3.2.10",
+    "parent_id": "5.3.2",
+    "level": 3,
+    "title": "15-17 T cells specific for self antigens can cause direct tissue injury and sustain autoantibody responses.",
+    "start_chunk": 5720
+  },
+  {
+    "node_id": "5.3.2.11",
+    "parent_id": "5.3.2",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "5.3.3",
+    "parent_id": "5.3",
+    "level": 2,
+    "title": "The genetic and environmental basis of autoimmunity.",
+    "start_chunk": 5591
+  },
+  {
+    "node_id": "5.3.3.1",
+    "parent_id": "5.3.3",
+    "level": 3,
+    "title": "15-18 Autoimmune diseases have a strong genetic component.",
+    "start_chunk": 5741
+  },
+  {
+    "node_id": "5.3.3.2",
+    "parent_id": "5.3.3",
+    "level": 3,
+    "title": "15-19 Genomics-based approaches are providing new insight into the immunogenetic basis of autoimmunity.",
+    "start_chunk": 5750
+  },
+  {
+    "node_id": "5.3.3.3",
+    "parent_id": "5.3.3",
+    "level": 3,
+    "title": "15-20 Many genes that predispose to autoimmunity fall into categories that affect one or more tolerance mechanisms.",
+    "start_chunk": 5765
+  },
+  {
+    "node_id": "5.3.3.4",
+    "parent_id": "5.3.3",
+    "level": 3,
+    "title": "15-21 Monogenic defects of immune tolerance.",
+    "start_chunk": 5769
+  },
+  {
+    "node_id": "5.3.3.5",
+    "parent_id": "5.3.3",
+    "level": 3,
+    "title": "15-22 MHC genes have an important role in controlling susceptibility to autoimmune disease.",
+    "start_chunk": 5779
+  },
+  {
+    "node_id": "5.3.3.6",
+    "parent_id": "5.3.3",
+    "level": 3,
+    "title": "15-23 Genetic variants that impair innate immune responses can predispose to T-cell-mediated chronic inflammatory disease.",
+    "start_chunk": 5790
+  },
+  {
+    "node_id": "5.3.3.7",
+    "parent_id": "5.3.3",
+    "level": 3,
+    "title": "15-24 External events can initiate autoimmunity.",
+    "start_chunk": 5796
+  },
+  {
+    "node_id": "5.3.3.8",
+    "parent_id": "5.3.3",
+    "level": 3,
+    "title": "15-25 Infection can lead to autoimmune disease by providing an environment that promotes lymphocyte activation.",
+    "start_chunk": 5801
+  },
+  {
+    "node_id": "5.3.3.9",
+    "parent_id": "5.3.3",
+    "level": 3,
+    "title": "15-26 Cross-reactivity between foreign molecules on pathogens and self molecules can lead to antiself responses and autoimmune disease.",
+    "start_chunk": 5808
+  },
+  {
+    "node_id": "5.3.3.10",
+    "parent_id": "5.3.3",
+    "level": 3,
+    "title": "15-27 Drugs and toxins can cause autoimmune syndromes.",
+    "start_chunk": 5816
+  },
+  {
+    "node_id": "5.3.3.11",
+    "parent_id": "5.3.3",
+    "level": 3,
+    "title": "15-28 Random events may be required for the initiation of autoimmunity.",
+    "start_chunk": 5819
+  },
+  {
+    "node_id": "5.3.3.12",
+    "parent_id": "5.3.3",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "5.3.4",
+    "parent_id": "5.3",
+    "level": 2,
+    "title": "Responses to alloantigens and transplant rejection.",
+    "start_chunk": 5592
+  },
+  {
+    "node_id": "5.3.4.1",
+    "parent_id": "5.3.4",
+    "level": 3,
+    "title": "15-29 Graft rejection is an immunological response mediated primarily by T cells.",
+    "start_chunk": 5827
+  },
+  {
+    "node_id": "5.3.4.2",
+    "parent_id": "5.3.4",
+    "level": 3,
+    "title": "15-30 Transplant rejection is caused primarily by the strong immune response to nonself MHC molecules.",
+    "start_chunk": 5833
+  },
+  {
+    "node_id": "5.3.4.3",
+    "parent_id": "5.3.4",
+    "level": 3,
+    "title": "15-31 In MHC-identical grafts, rejection is caused by peptides from other alloantigens bound to graft MHC molecules.",
+    "start_chunk": 5837
+  },
+  {
+    "node_id": "5.3.4.4",
+    "parent_id": "5.3.4",
+    "level": 3,
+    "title": "15-32 There are two ways of presenting alloantigens on the transplanted donor organ to the recipient’s T lymphocytes.",
+    "start_chunk": 5844
+  },
+  {
+    "node_id": "5.3.4.5",
+    "parent_id": "5.3.4",
+    "level": 3,
+    "title": "15-33 Antibodies that react with endothelium cause hyperacute graft rejection.",
+    "start_chunk": 5853
+  },
+  {
+    "node_id": "5.3.4.6",
+    "parent_id": "5.3.4",
+    "level": 3,
+    "title": "15-34 Late failure of transplanted organs is caused by chronic injury to the graft.",
+    "start_chunk": 5857
+  },
+  {
+    "node_id": "5.3.4.7",
+    "parent_id": "5.3.4",
+    "level": 3,
+    "title": "15-35 A variety of organs are transplanted routinely in clinical medicine.",
+    "start_chunk": 5862
+  },
+  {
+    "node_id": "5.3.4.8",
+    "parent_id": "5.3.4",
+    "level": 3,
+    "title": "15-36 The converse of graft rejection is graft-versus-host disease.",
+    "start_chunk": 5866
+  },
+  {
+    "node_id": "5.3.4.9",
+    "parent_id": "5.3.4",
+    "level": 3,
+    "title": "15-37 Regulatory T cells are involved in alloreactive immune responses.",
+    "start_chunk": 5875
+  },
+  {
+    "node_id": "5.3.4.10",
+    "parent_id": "5.3.4",
+    "level": 3,
+    "title": "15-38 The fetus is an allograft that is tolerated repeatedly.",
+    "start_chunk": 5878
+  },
+  {
+    "node_id": "5.3.4.11",
+    "parent_id": "5.3.4",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "5.3.4.12",
+    "parent_id": "5.3.4",
+    "level": 3,
+    "title": "Summary to Chapter 15.",
+    "start_chunk": 5887
+  },
+  {
+    "node_id": "5.3.4.13",
+    "parent_id": "5.3.4",
+    "level": 3,
+    "title": "Questions.",
+    "start_chunk": 6323
+  },
+  {
+    "node_id": "5.3.4.14",
+    "parent_id": "5.3.4",
+    "level": 3,
+    "title": "References.",
+    "start_chunk": 6355
+  },
+  {
+    "node_id": "5.4",
+    "parent_id": "5",
+    "level": 1,
+    "title": "Chapter 16 Manipulation of the Immune Response",
+    "start_chunk": 6094
+  },
+  {
+    "node_id": "5.4.1",
+    "parent_id": "5.4",
+    "level": 2,
+    "title": "Treatment of unwanted immune responses.",
+    "start_chunk": 6096
+  },
+  {
+    "node_id": "5.4.1.1",
+    "parent_id": "5.4.1",
+    "level": 3,
+    "title": "16-1 Corticosteroids are powerful anti-inflammatory drugs that alter the transcription of many genes.",
+    "start_chunk": 6103
+  },
+  {
+    "node_id": "5.4.1.2",
+    "parent_id": "5.4.1",
+    "level": 3,
+    "title": "16-2 Cytotoxic drugs cause immunosuppression by killing dividing cells and have serious side-effects.",
+    "start_chunk": 6109
+  },
+  {
+    "node_id": "5.4.1.3",
+    "parent_id": "5.4.1",
+    "level": 3,
+    "title": "16-3 Cyclosporin A, tacrolimus, rapamycin, and JAK inhibitors are effective immunosuppressive agents that interfere with various T-cell signaling pathways.",
+    "start_chunk": 6115
+  },
+  {
+    "node_id": "5.4.1.4",
+    "parent_id": "5.4.1",
+    "level": 3,
+    "title": "16-4 Antibodies against cell-surface molecules can be used to eliminate lymphocyte subsets or to inhibit lymphocyte function.",
+    "start_chunk": 6122
+  },
+  {
+    "node_id": "5.4.1.5",
+    "parent_id": "5.4.1",
+    "level": 3,
+    "title": "16-5 Antibodies can be engineered to reduce their immunogenicity in humans.",
+    "start_chunk": 6133
+  },
+  {
+    "node_id": "5.4.1.6",
+    "parent_id": "5.4.1",
+    "level": 3,
+    "title": "16-6 Monoclonal antibodies can be used to prevent allograft rejection.",
+    "start_chunk": 6139
+  },
+  {
+    "node_id": "5.4.1.7",
+    "parent_id": "5.4.1",
+    "level": 3,
+    "title": "16-7 Depletion of autoreactive lymphocytes can treat autoimmune disease.",
+    "start_chunk": 6149
+  },
+  {
+    "node_id": "5.4.1.8",
+    "parent_id": "5.4.1",
+    "level": 3,
+    "title": "16-8 Biologics that block TNF-α, IL-1, or IL-6 can alleviate autoimmune diseases.",
+    "start_chunk": 6154
+  },
+  {
+    "node_id": "5.4.1.9",
+    "parent_id": "5.4.1",
+    "level": 3,
+    "title": "16-9 Biologic agents can block cell migration to sites of inflammation and reduce immune responses.",
+    "start_chunk": 6161
+  },
+  {
+    "node_id": "5.4.1.10",
+    "parent_id": "5.4.1",
+    "level": 3,
+    "title": "16-10 Blockade of co-stimulatory pathways that activate lymphocytes can be used to treat autoimmune disease.",
+    "start_chunk": 6164
+  },
+  {
+    "node_id": "5.4.1.11",
+    "parent_id": "5.4.1",
+    "level": 3,
+    "title": "16-11 Some commonly used drugs have immunomodulatory properties.",
+    "start_chunk": 6167
+  },
+  {
+    "node_id": "5.4.1.12",
+    "parent_id": "5.4.1",
+    "level": 3,
+    "title": "16-12 Controlled administration of antigen can be used to manipulate the nature of an antigen-specific response.",
+    "start_chunk": 6173
+  },
+  {
+    "node_id": "5.4.1.13",
+    "parent_id": "5.4.1",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "5.4.2",
+    "parent_id": "5.4",
+    "level": 2,
+    "title": "Using the immune response to attack tumors.",
+    "start_chunk": 6182
+  },
+  {
+    "node_id": "5.4.2.1",
+    "parent_id": "5.4.2",
+    "level": 3,
+    "title": "16-13 The development of transplantable tumors in mice led to the discovery of protective immune responses to tumors.",
+    "start_chunk": 6184
+  },
+  {
+    "node_id": "5.4.2.2",
+    "parent_id": "5.4.2",
+    "level": 3,
+    "title": "16-14 Tumors are ‘edited’ by the immune system as they evolve and can escape rejection in many ways.",
+    "start_chunk": 6188
+  },
+  {
+    "node_id": "5.4.2.3",
+    "parent_id": "5.4.2",
+    "level": 3,
+    "title": "16-15 Tumor rejection antigens can be recognized by T cells and form the basis of immunotherapies.",
+    "start_chunk": 6205
+  },
+  {
+    "node_id": "5.4.2.4",
+    "parent_id": "5.4.2",
+    "level": 3,
+    "title": "16-16 T cells expressing chimeric antigen receptors are an effective treatment in some leukemias.",
+    "start_chunk": 6217
+  },
+  {
+    "node_id": "5.4.2.5",
+    "parent_id": "5.4.2",
+    "level": 3,
+    "title": "16-17 Monoclonal antibodies against tumor antigens, alone or linked to toxins, can control tumor growth.",
+    "start_chunk": 6220
+  },
+  {
+    "node_id": "5.4.2.6",
+    "parent_id": "5.4.2",
+    "level": 3,
+    "title": "16-18 Enhancing the immune response to tumors by vaccination holds promise for cancer prevention and therapy.",
+    "start_chunk": 6230
+  },
+  {
+    "node_id": "5.4.2.7",
+    "parent_id": "5.4.2",
+    "level": 3,
+    "title": "16-19 Checkpoint blockade can augment immune responses to existing tumors.",
+    "start_chunk": 6236
+  },
+  {
+    "node_id": "5.4.2.8",
+    "parent_id": "5.4.2",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "5.4.3",
+    "parent_id": "5.4",
+    "level": 2,
+    "title": "Fighting infectious diseases with vaccination.",
+    "start_chunk": 6245
+  },
+  {
+    "node_id": "5.4.3.1",
+    "parent_id": "5.4.3",
+    "level": 3,
+    "title": "16-20 Vaccines can be based on attenuated pathogens or material from killed organisms.",
+    "start_chunk": 6252
+  },
+  {
+    "node_id": "5.4.3.2",
+    "parent_id": "5.4.3",
+    "level": 3,
+    "title": "16-21 Most effective vaccines generate antibodies that prevent the damage caused by toxins or that neutralize the pathogen and stop infection.",
+    "start_chunk": 6258
+  },
+  {
+    "node_id": "5.4.3.3",
+    "parent_id": "5.4.3",
+    "level": 3,
+    "title": "16-22 Effective vaccines must induce long-lasting protection while being safe and inexpensive.",
+    "start_chunk": 6263
+  },
+  {
+    "node_id": "5.4.3.4",
+    "parent_id": "5.4.3",
+    "level": 3,
+    "title": "16-23 Live-attenuated viral vaccines are usually more potent than ‘killed’ vaccines and can be made safer by the use of recombinant DNA technology.",
+    "start_chunk": 6266
+  },
+  {
+    "node_id": "5.4.3.5",
+    "parent_id": "5.4.3",
+    "level": 3,
+    "title": "16-24 Live-attenuated vaccines can be developed by selecting nonpathogenic or disabled bacteria or by creating genetically attenuated parasites (GAPs).",
+    "start_chunk": 6273
+  },
+  {
+    "node_id": "5.4.3.6",
+    "parent_id": "5.4.3",
+    "level": 3,
+    "title": "16-25 The route of vaccination is an important determinant of success.",
+    "start_chunk": 6281
+  },
+  {
+    "node_id": "5.4.3.7",
+    "parent_id": "5.4.3",
+    "level": 3,
+    "title": "16-26 Bordetella pertussis vaccination illustrates the importance of the perceived safety of a vaccine.",
+    "start_chunk": 6288
+  },
+  {
+    "node_id": "5.4.3.8",
+    "parent_id": "5.4.3",
+    "level": 3,
+    "title": "16-27 Conjugate vaccines have been developed as a result of linked recognition between T and B cells.",
+    "start_chunk": 6293
+  },
+  {
+    "node_id": "5.4.3.9",
+    "parent_id": "5.4.3",
+    "level": 3,
+    "title": "16-28 Peptide-based vaccines can elicit protective immunity, but they require adjuvants and must be targeted to the appropriate cells and cell compartment to be effective.",
+    "start_chunk": 6301
+  },
+  {
+    "node_id": "5.4.3.10",
+    "parent_id": "5.4.3",
+    "level": 3,
+    "title": "16-29 Adjuvants are important for enhancing the immunogenicity of vaccines, but few are approved for use in humans.",
+    "start_chunk": 6305
+  },
+  {
+    "node_id": "5.4.3.11",
+    "parent_id": "5.4.3",
+    "level": 3,
+    "title": "16-30 Protective immunity can be induced by DNA-based vaccination.",
+    "start_chunk": 6310
+  },
+  {
+    "node_id": "5.4.3.12",
+    "parent_id": "5.4.3",
+    "level": 3,
+    "title": "16-31 Vaccination and checkpoint blockade may be useful in controlling existing chronic infections.",
+    "start_chunk": 6312
+  },
+  {
+    "node_id": "5.4.3.13",
+    "parent_id": "5.4.3",
+    "level": 3,
+    "title": "Summary.",
+    "start_chunk": 6319
+  },
+  {
+    "node_id": "5.4.3.14",
+    "parent_id": "5.4.3",
+    "level": 3,
+    "title": "Summary to Chapter 16.",
+    "start_chunk": 6321
+  },
+  {
+    "node_id": "5.4.3.15",
+    "parent_id": "5.4.3",
+    "level": 3,
+    "title": "Questions.",
+    "start_chunk": 6323
+  },
+  {
+    "node_id": "5.4.3.16",
+    "parent_id": "5.4.3",
+    "level": 3,
+    "title": "References.",
+    "start_chunk": 6355
+  },
+  {
+    "node_id": "6",
+    "parent_id": null,
+    "level": 0,
+    "title": "APPENDICES",
+    "start_chunk": 6563
+  },
+  {
+    "node_id": "6.1",
+    "parent_id": "6",
+    "level": 1,
+    "title": "Appendix I The Immunologist's Toolbox",
+    "start_chunk": 6563
+  },
+  {
+    "node_id": "6.1.1",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-1. Immunization.",
+    "start_chunk": 6564
+  },
+  {
+    "node_id": "6.1.2",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-2 Antibody responses.",
+    "start_chunk": 6580
+  },
+  {
+    "node_id": "6.1.3",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-3 Affinity chromatography.",
+    "start_chunk": 6583
+  },
+  {
+    "node_id": "6.1.4",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-4 Radioimmunoassay (RIA), enzyme-linked immunosorbent assay (ELISA), and competitive inhibition assay.",
+    "start_chunk": 6585
+  },
+  {
+    "node_id": "6.1.5",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-5 Hemagglutination and blood typing.",
+    "start_chunk": 6601
+  },
+  {
+    "node_id": "6.1.6",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-6 Coombs tests and the detection of rhesus incompatibility.",
+    "start_chunk": 6605
+  },
+  {
+    "node_id": "6.1.7",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-7 Monoclonal antibodies.",
+    "start_chunk": 6608
+  },
+  {
+    "node_id": "6.1.8",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-8 Phage display libraries for antibody V-region production.",
+    "start_chunk": 6616
+  },
+  {
+    "node_id": "6.1.9",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-9 Generation of human monoclonal antibodies from vaccinated individuals.",
+    "start_chunk": 6622
+  },
+  {
+    "node_id": "6.1.10",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-10 Microscopy and imaging using fluorescent dyes.",
+    "start_chunk": 6624
+  },
+  {
+    "node_id": "6.1.11",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-11 Immunoelectron microscopy.",
+    "start_chunk": 6632
+  },
+  {
+    "node_id": "6.1.12",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-12 Immunohistochemistry.",
+    "start_chunk": 6634
+  },
+  {
+    "node_id": "6.1.13",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-13 Immunoprecipitation and co-immunoprecipitation.",
+    "start_chunk": 6636
+  },
+  {
+    "node_id": "6.1.14",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-14 Immunoblotting (Western blotting).",
+    "start_chunk": 6644
+  },
+  {
+    "node_id": "6.1.15",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-15 Use of antibodies in the isolation and characterization of multiprotein complexes by mass spectrometry.",
+    "start_chunk": 6646
+  },
+  {
+    "node_id": "6.1.16",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-16 Isolation of peripheral blood lymphocytes by density-gradient fractionation.",
+    "start_chunk": 6654
+  },
+  {
+    "node_id": "6.1.17",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-17 Isolation of lymphocytes from tissues other than blood.",
+    "start_chunk": 6657
+  },
+  {
+    "node_id": "6.1.18",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-18 Flow cytometry and FACS analysis.",
+    "start_chunk": 6665
+  },
+  {
+    "node_id": "6.1.19",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-19 Lymphocyte isolation using antibody-coated magnetic beads.",
+    "start_chunk": 6676
+  },
+  {
+    "node_id": "6.1.20",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-20 Isolation of homogeneous T-cell lines.",
+    "start_chunk": 6678
+  },
+  {
+    "node_id": "6.1.21",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-21 Limiting-dilution culture.",
+    "start_chunk": 6686
+  },
+  {
+    "node_id": "6.1.22",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-22 ELISPOT assay.",
+    "start_chunk": 6694
+  },
+  {
+    "node_id": "6.1.23",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-23 Identification of functional subsets of T cells based on cytokine production or transcription factor expression.",
+    "start_chunk": 6696
+  },
+  {
+    "node_id": "6.1.24",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-24 Identification of T-cell receptor specificity using peptide:MHC tetramers.",
+    "start_chunk": 6711
+  },
+  {
+    "node_id": "6.1.25",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-25 Biosensor assays for measuring the rates of association and dissociation of antigen receptors for their ligands.",
+    "start_chunk": 6717
+  },
+  {
+    "node_id": "6.1.26",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-26 Assays of lymphocyte proliferation.",
+    "start_chunk": 6725
+  },
+  {
+    "node_id": "6.1.27",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-27 Measurements of apoptosis.",
+    "start_chunk": 6730
+  },
+  {
+    "node_id": "6.1.28",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-28 Assays for cytotoxic T cells.",
+    "start_chunk": 6736
+  },
+  {
+    "node_id": "6.1.29",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-29 Assays for CD4 T cells.",
+    "start_chunk": 6742
+  },
+  {
+    "node_id": "6.1.30",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-30 Transfer of protective immunity.",
+    "start_chunk": 6747
+  },
+  {
+    "node_id": "6.1.31",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-31 Adoptive transfer of lymphocytes.",
+    "start_chunk": 6752
+  },
+  {
+    "node_id": "6.1.32",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-32 Hematopoietic stem-cell transfers.",
+    "start_chunk": 6758
+  },
+  {
+    "node_id": "6.1.33",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-33 In vivo administration of antibodies.",
+    "start_chunk": 6760
+  },
+  {
+    "node_id": "6.1.34",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-34 Transgenic mice.",
+    "start_chunk": 6768
+  },
+  {
+    "node_id": "6.1.35",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-35 Gene knockout by targeted disruption.",
+    "start_chunk": 6771
+  },
+  {
+    "node_id": "6.1.36",
+    "parent_id": "6.1",
+    "level": 2,
+    "title": "A-36 Knockdown of gene expression by RNA interference (RNAi).",
+    "start_chunk": 6788
+  },
+  {
+    "node_id": "6.2",
+    "parent_id": "6",
+    "level": 1,
+    "title": "Appendix II CD antigens",
+    "start_chunk": 6850
+  },
+  {
+    "node_id": "6.3",
+    "parent_id": "6",
+    "level": 1,
+    "title": "Appendix III Cytokines and their Receptors",
+    "start_chunk": 7100
+  },
+  {
+    "node_id": "6.4",
+    "parent_id": "6",
+    "level": 1,
+    "title": "Appendix IV Chemokines and their Receptors",
+    "start_chunk": 7195
+  },
+  {
+    "node_id": "6.5",
+    "parent_id": "6",
+    "level": 1,
+    "title": "Biographies",
+    "start_chunk": 7209
+  },
+  {
+    "node_id": "6.6",
+    "parent_id": "6",
+    "level": 1,
+    "title": "Photograph Acknowledgments",
+    "start_chunk": 7220
+  },
+  {
+    "node_id": "6.7",
+    "parent_id": "6",
+    "level": 1,
+    "title": "Glossary",
+    "start_chunk": 7552
+  }
+]

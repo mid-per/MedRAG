@@ -1,0 +1,569 @@
+[
+  {
+    "node_id": "1",
+    "parent_id": null,
+    "level": 0,
+    "title": "Section 1: Overview",
+    "start_chunk": 9
+  },
+  {
+    "node_id": "1.1",
+    "parent_id": "1",
+    "level": 1,
+    "title": "1. Overview of Obstetrics",
+    "start_chunk": 9
+  },
+  {
+    "node_id": "2",
+    "parent_id": null,
+    "level": 0,
+    "title": "Section 2: Maternal Anatomy and Physiology",
+    "start_chunk": 191
+  },
+  {
+    "node_id": "2.1",
+    "parent_id": "2",
+    "level": 1,
+    "title": "2. Maternal Anatomy",
+    "start_chunk": 191
+  },
+  {
+    "node_id": "2.2",
+    "parent_id": "2",
+    "level": 1,
+    "title": "3. Congenital Genitourinary Abnormalities",
+    "start_chunk": 475
+  },
+  {
+    "node_id": "2.3",
+    "parent_id": "2",
+    "level": 1,
+    "title": "4. Maternal Physiology",
+    "start_chunk": 752
+  },
+  {
+    "node_id": "3",
+    "parent_id": null,
+    "level": 0,
+    "title": "Section 3: Placentation, Embryogenesis, and Fetal Development",
+    "start_chunk": 1289
+  },
+  {
+    "node_id": "3.1",
+    "parent_id": "3",
+    "level": 1,
+    "title": "5. Implantation and Placental Development",
+    "start_chunk": 1289
+  },
+  {
+    "node_id": "3.2",
+    "parent_id": "3",
+    "level": 1,
+    "title": "6. Placental Abnormalities",
+    "start_chunk": 1793
+  },
+  {
+    "node_id": "3.3",
+    "parent_id": "3",
+    "level": 1,
+    "title": "7. Embryogenesis and Fetal Development",
+    "start_chunk": 2051
+  },
+  {
+    "node_id": "4",
+    "parent_id": null,
+    "level": 0,
+    "title": "Section 4: Preconceptional and Prenatal Care",
+    "start_chunk": 2377
+  },
+  {
+    "node_id": "4.1",
+    "parent_id": "4",
+    "level": 1,
+    "title": "8. Preconceptional Care",
+    "start_chunk": 2377
+  },
+  {
+    "node_id": "4.2",
+    "parent_id": "4",
+    "level": 1,
+    "title": "9. Prenatal Care",
+    "start_chunk": 2599
+  },
+  {
+    "node_id": "5",
+    "parent_id": null,
+    "level": 0,
+    "title": "Section 5: The Fetal Patient",
+    "start_chunk": 3004
+  },
+  {
+    "node_id": "5.1",
+    "parent_id": "5",
+    "level": 1,
+    "title": "10. Fetal Imaging",
+    "start_chunk": 3004
+  },
+  {
+    "node_id": "5.2",
+    "parent_id": "5",
+    "level": 1,
+    "title": "11. Amnionic Fluid",
+    "start_chunk": 3606
+  },
+  {
+    "node_id": "5.3",
+    "parent_id": "5",
+    "level": 1,
+    "title": "12. Teratology, Teratogens, and Fetotoxic Agents",
+    "start_chunk": 3725
+  },
+  {
+    "node_id": "5.4",
+    "parent_id": "5",
+    "level": 1,
+    "title": "13. Genetics",
+    "start_chunk": 4100
+  },
+  {
+    "node_id": "5.5",
+    "parent_id": "5",
+    "level": 1,
+    "title": "14. Prenatal Diagnosis",
+    "start_chunk": 4416
+  },
+  {
+    "node_id": "5.6",
+    "parent_id": "5",
+    "level": 1,
+    "title": "15. Fetal Disorders",
+    "start_chunk": 4766
+  },
+  {
+    "node_id": "5.7",
+    "parent_id": "5",
+    "level": 1,
+    "title": "16. Fetal Therapy",
+    "start_chunk": 5003
+  },
+  {
+    "node_id": "5.8",
+    "parent_id": "5",
+    "level": 1,
+    "title": "17. Fetal Assessment",
+    "start_chunk": 5211
+  },
+  {
+    "node_id": "6",
+    "parent_id": null,
+    "level": 0,
+    "title": "Section 6: Early Pregnancy Complications",
+    "start_chunk": 5403
+  },
+  {
+    "node_id": "6.1",
+    "parent_id": "6",
+    "level": 1,
+    "title": "18. Abortion",
+    "start_chunk": 5403
+  },
+  {
+    "node_id": "6.2",
+    "parent_id": "6",
+    "level": 1,
+    "title": "19. Ectopic Pregnancy",
+    "start_chunk": 5896
+  },
+  {
+    "node_id": "6.3",
+    "parent_id": "6",
+    "level": 1,
+    "title": "20. Gestational Trophoblastic Disease",
+    "start_chunk": 6165
+  },
+  {
+    "node_id": "7",
+    "parent_id": null,
+    "level": 0,
+    "title": "Section 7: Labor",
+    "start_chunk": 6329
+  },
+  {
+    "node_id": "7.1",
+    "parent_id": "7",
+    "level": 1,
+    "title": "21. Physiology of Labor",
+    "start_chunk": 6329
+  },
+  {
+    "node_id": "7.2",
+    "parent_id": "7",
+    "level": 1,
+    "title": "22. Normal Labor",
+    "start_chunk": 6654
+  },
+  {
+    "node_id": "7.3",
+    "parent_id": "7",
+    "level": 1,
+    "title": "23. Abnormal Labor",
+    "start_chunk": 6882
+  },
+  {
+    "node_id": "7.4",
+    "parent_id": "7",
+    "level": 1,
+    "title": "24. Intrapartum Assessment",
+    "start_chunk": 7128
+  },
+  {
+    "node_id": "7.5",
+    "parent_id": "7",
+    "level": 1,
+    "title": "25. Obstetrical Analgesia and Anesthesia",
+    "start_chunk": 7558
+  },
+  {
+    "node_id": "7.6",
+    "parent_id": "7",
+    "level": 1,
+    "title": "26. Induction and Augmentation of Labor",
+    "start_chunk": 7860
+  },
+  {
+    "node_id": "8",
+    "parent_id": null,
+    "level": 0,
+    "title": "Section 8: Delivery",
+    "start_chunk": 8072
+  },
+  {
+    "node_id": "8.1",
+    "parent_id": "8",
+    "level": 1,
+    "title": "27. Vaginal Delivery",
+    "start_chunk": 8072
+  },
+  {
+    "node_id": "8.2",
+    "parent_id": "8",
+    "level": 1,
+    "title": "28. Breech Delivery",
+    "start_chunk": 8487
+  },
+  {
+    "node_id": "8.3",
+    "parent_id": "8",
+    "level": 1,
+    "title": "29. Operative Vaginal Delivery",
+    "start_chunk": 8680
+  },
+  {
+    "node_id": "8.4",
+    "parent_id": "8",
+    "level": 1,
+    "title": "30. Cesarean Delivery and Peripartum Hysterectomy",
+    "start_chunk": 8887
+  },
+  {
+    "node_id": "8.5",
+    "parent_id": "8",
+    "level": 1,
+    "title": "31. Prior Cesarean Delivery",
+    "start_chunk": 9290
+  },
+  {
+    "node_id": "9",
+    "parent_id": null,
+    "level": 0,
+    "title": "Section 9: The Newborn",
+    "start_chunk": 9501
+  },
+  {
+    "node_id": "9.1",
+    "parent_id": "9",
+    "level": 1,
+    "title": "32. The Newborn",
+    "start_chunk": 9501
+  },
+  {
+    "node_id": "9.2",
+    "parent_id": "9",
+    "level": 1,
+    "title": "33. Diseases and Injuries of the Term Newborn",
+    "start_chunk": 9734
+  },
+  {
+    "node_id": "9.3",
+    "parent_id": "9",
+    "level": 1,
+    "title": "34. The Preterm Newborn",
+    "start_chunk": 10083
+  },
+  {
+    "node_id": "9.4",
+    "parent_id": "9",
+    "level": 1,
+    "title": "35. Stillbirth",
+    "start_chunk": 10263
+  },
+  {
+    "node_id": "10",
+    "parent_id": null,
+    "level": 0,
+    "title": "Section 10: The Puerperium",
+    "start_chunk": 10371
+  },
+  {
+    "node_id": "10.1",
+    "parent_id": "10",
+    "level": 1,
+    "title": "36. The Puerperium",
+    "start_chunk": 10371
+  },
+  {
+    "node_id": "10.2",
+    "parent_id": "10",
+    "level": 1,
+    "title": "37. Puerperal Complications",
+    "start_chunk": 10624
+  },
+  {
+    "node_id": "10.3",
+    "parent_id": "10",
+    "level": 1,
+    "title": "38. Contraception",
+    "start_chunk": 10891
+  },
+  {
+    "node_id": "10.4",
+    "parent_id": "10",
+    "level": 1,
+    "title": "39. Sterilization",
+    "start_chunk": 11303
+  },
+  {
+    "node_id": "11",
+    "parent_id": null,
+    "level": 0,
+    "title": "Section 11: Obstetrical Complications",
+    "start_chunk": 11426
+  },
+  {
+    "node_id": "11.1",
+    "parent_id": "11",
+    "level": 1,
+    "title": "40. Hypertensive Disorders",
+    "start_chunk": 11426
+  },
+  {
+    "node_id": "11.2",
+    "parent_id": "11",
+    "level": 1,
+    "title": "41. Obstetrical Hemorrhage",
+    "start_chunk": 12263
+  },
+  {
+    "node_id": "11.3",
+    "parent_id": "11",
+    "level": 1,
+    "title": "42. Preterm Birth",
+    "start_chunk": 13107
+  },
+  {
+    "node_id": "11.4",
+    "parent_id": "11",
+    "level": 1,
+    "title": "43. Postterm Pregnancy",
+    "start_chunk": 13727
+  },
+  {
+    "node_id": "11.5",
+    "parent_id": "11",
+    "level": 1,
+    "title": "44. Fetal-Growth Disorders",
+    "start_chunk": 13872
+  },
+  {
+    "node_id": "11.6",
+    "parent_id": "11",
+    "level": 1,
+    "title": "45. Multifetal Pregnancy",
+    "start_chunk": 14202
+  },
+  {
+    "node_id": "12",
+    "parent_id": null,
+    "level": 0,
+    "title": "Section 12: Medical and Surgical Complications",
+    "start_chunk": 14760
+  },
+  {
+    "node_id": "12.1",
+    "parent_id": "12",
+    "level": 1,
+    "title": "46. General Considerations and Maternal Evaluation",
+    "start_chunk": 14760
+  },
+  {
+    "node_id": "12.2",
+    "parent_id": "12",
+    "level": 1,
+    "title": "47. Critical Care and Trauma",
+    "start_chunk": 14975
+  },
+  {
+    "node_id": "12.3",
+    "parent_id": "12",
+    "level": 1,
+    "title": "48. Obesity",
+    "start_chunk": 15366
+  },
+  {
+    "node_id": "12.4",
+    "parent_id": "12",
+    "level": 1,
+    "title": "49. Cardiovascular Disorders",
+    "start_chunk": 15595
+  },
+  {
+    "node_id": "12.5",
+    "parent_id": "12",
+    "level": 1,
+    "title": "50. Chronic Hypertension",
+    "start_chunk": 16113
+  },
+  {
+    "node_id": "12.6",
+    "parent_id": "12",
+    "level": 1,
+    "title": "51. Pulmonary Disorders",
+    "start_chunk": 16341
+  },
+  {
+    "node_id": "12.7",
+    "parent_id": "12",
+    "level": 1,
+    "title": "52. Thromboembolic Disorders",
+    "start_chunk": 16731
+  },
+  {
+    "node_id": "12.8",
+    "parent_id": "12",
+    "level": 1,
+    "title": "53. Renal and Urinary Tract Disorders",
+    "start_chunk": 17065
+  },
+  {
+    "node_id": "12.9",
+    "parent_id": "12",
+    "level": 1,
+    "title": "54. Gastrointestinal Disorders",
+    "start_chunk": 17430
+  },
+  {
+    "node_id": "12.10",
+    "parent_id": "12",
+    "level": 1,
+    "title": "55. Hepatic, Biliary, and Pancreatic Disorders",
+    "start_chunk": 17783
+  },
+  {
+    "node_id": "12.11",
+    "parent_id": "12",
+    "level": 1,
+    "title": "56. Hematological Disorders",
+    "start_chunk": 18095
+  },
+  {
+    "node_id": "12.12",
+    "parent_id": "12",
+    "level": 1,
+    "title": "57. Diabetes Mellitus",
+    "start_chunk": 18533
+  },
+  {
+    "node_id": "12.13",
+    "parent_id": "12",
+    "level": 1,
+    "title": "58. Endocrine Disorders",
+    "start_chunk": 18924
+  },
+  {
+    "node_id": "12.14",
+    "parent_id": "12",
+    "level": 1,
+    "title": "59. Connective Tissue Disorders",
+    "start_chunk": 19290
+  },
+  {
+    "node_id": "12.15",
+    "parent_id": "12",
+    "level": 1,
+    "title": "60. Neurological Disorders",
+    "start_chunk": 19664
+  },
+  {
+    "node_id": "12.16",
+    "parent_id": "12",
+    "level": 1,
+    "title": "61. Psychiatric Disorders",
+    "start_chunk": 20013
+  },
+  {
+    "node_id": "12.17",
+    "parent_id": "12",
+    "level": 1,
+    "title": "62. Dermatological Disorders",
+    "start_chunk": 20229
+  },
+  {
+    "node_id": "12.18",
+    "parent_id": "12",
+    "level": 1,
+    "title": "63. Neoplastic Disorders",
+    "start_chunk": 20344
+  },
+  {
+    "node_id": "12.19",
+    "parent_id": "12",
+    "level": 1,
+    "title": "64. Infectious Diseases",
+    "start_chunk": 20760
+  },
+  {
+    "node_id": "12.20",
+    "parent_id": "12",
+    "level": 1,
+    "title": "65. Sexually Transmitted Infections",
+    "start_chunk": 21263
+  },
+  {
+    "node_id": "13",
+    "parent_id": null,
+    "level": 0,
+    "title": "Appendix",
+    "start_chunk": 21647
+  },
+  {
+    "node_id": "13.1",
+    "parent_id": "13",
+    "level": 1,
+    "title": "Serum and Blood Constituents",
+    "start_chunk": 21650
+  },
+  {
+    "node_id": "13.2",
+    "parent_id": "13",
+    "level": 1,
+    "title": "Maternal Echocardiographic Measurements",
+    "start_chunk": 21699
+  },
+  {
+    "node_id": "13.3",
+    "parent_id": "13",
+    "level": 1,
+    "title": "Fetal Sonographic Measurements",
+    "start_chunk": 21711
+  }
+]

@@ -1,0 +1,338 @@
+[
+  {
+    "node_id": "1",
+    "parent_id": null,
+    "level": 1,
+    "title": "Section I Principles of Practice",
+    "start_chunk": 0
+  },
+  {
+    "node_id": "1.1",
+    "parent_id": "1",
+    "level": 2,
+    "title": "Chapter 1: Initial Assessment and Communication",
+    "start_chunk": 0
+  },
+  {
+    "node_id": "1.2",
+    "parent_id": "1",
+    "level": 2,
+    "title": "Chapter 2: Principles of Patient Care",
+    "start_chunk": 388
+  },
+  {
+    "node_id": "1.3",
+    "parent_id": "1",
+    "level": 2,
+    "title": "Chapter 3: Safety and Quality",
+    "start_chunk": 578
+  },
+  {
+    "node_id": "1.4",
+    "parent_id": "1",
+    "level": 2,
+    "title": "Chapter 4: Clinical Research",
+    "start_chunk": 785
+  },
+  {
+    "node_id": "2",
+    "parent_id": null,
+    "level": 1,
+    "title": "Section II Basic Principles",
+    "start_chunk": 894
+  },
+  {
+    "node_id": "2.1",
+    "parent_id": "2",
+    "level": 2,
+    "title": "Chapter 5: Anatomy and Embryology",
+    "start_chunk": 894
+  },
+  {
+    "node_id": "2.2",
+    "parent_id": "2",
+    "level": 2,
+    "title": "Chapter 6: Molecular Biology and Genetics",
+    "start_chunk": 1395
+  },
+  {
+    "node_id": "2.3",
+    "parent_id": "2",
+    "level": 2,
+    "title": "Chapter 7: Reproductive Physiology",
+    "start_chunk": 1746
+  },
+  {
+    "node_id": "3",
+    "parent_id": null,
+    "level": 1,
+    "title": "Section III Preventive and Primary Care",
+    "start_chunk": 2087
+  },
+  {
+    "node_id": "3.1",
+    "parent_id": "3",
+    "level": 2,
+    "title": "Chapter 8: Preventive Health Care and Screening",
+    "start_chunk": 2087
+  },
+  {
+    "node_id": "3.2",
+    "parent_id": "3",
+    "level": 2,
+    "title": "Chapter 9: Primary Care",
+    "start_chunk": 2344
+  },
+  {
+    "node_id": "3.3",
+    "parent_id": "3",
+    "level": 2,
+    "title": "Chapter 10: Family Planning",
+    "start_chunk": 2748
+  },
+  {
+    "node_id": "3.4",
+    "parent_id": "3",
+    "level": 2,
+    "title": "Chapter 11: Sexuality, Sexual Dysfunction, and Sexual Assault",
+    "start_chunk": 3846
+  },
+  {
+    "node_id": "3.5",
+    "parent_id": "3",
+    "level": 2,
+    "title": "Chapter 12: Common Psychiatric Problems",
+    "start_chunk": 4464
+  },
+  {
+    "node_id": "3.6",
+    "parent_id": "3",
+    "level": 2,
+    "title": "Chapter 13: Complementary Therapy",
+    "start_chunk": 5020
+  },
+  {
+    "node_id": "4",
+    "parent_id": null,
+    "level": 1,
+    "title": "Section IV General Gynecology",
+    "start_chunk": 5556
+  },
+  {
+    "node_id": "4.1",
+    "parent_id": "4",
+    "level": 2,
+    "title": "Chapter 14: Benign Diseases of the Female Reproductive Tract",
+    "start_chunk": 5556
+  },
+  {
+    "node_id": "4.2",
+    "parent_id": "4",
+    "level": 2,
+    "title": "Chapter 15: Uterine Fibroids",
+    "start_chunk": 6460
+  },
+  {
+    "node_id": "4.3",
+    "parent_id": "4",
+    "level": 2,
+    "title": "Chapter 16: Pelvic Pain and Dysmenorrhea",
+    "start_chunk": 6995
+  },
+  {
+    "node_id": "4.4",
+    "parent_id": "4",
+    "level": 2,
+    "title": "Chapter 17: Endometriosis",
+    "start_chunk": 7547
+  },
+  {
+    "node_id": "4.5",
+    "parent_id": "4",
+    "level": 2,
+    "title": "Chapter 18: Genitourinary Infections and Sexually Transmitted Diseases",
+    "start_chunk": 8728
+  },
+  {
+    "node_id": "4.6",
+    "parent_id": "4",
+    "level": 2,
+    "title": "Chapter 19: Intraepithelial Disease of the Cervix, Vagina, and Vulva",
+    "start_chunk": 9025
+  },
+  {
+    "node_id": "4.7",
+    "parent_id": "4",
+    "level": 2,
+    "title": "Chapter 20: Early Pregnancy Loss and Ectopic Pregnancy",
+    "start_chunk": 9642
+  },
+  {
+    "node_id": "4.8",
+    "parent_id": "4",
+    "level": 2,
+    "title": "Chapter 21: Benign Breast Disease",
+    "start_chunk": 10436
+  },
+  {
+    "node_id": "5",
+    "parent_id": null,
+    "level": 1,
+    "title": "Section V Operative Gynecology",
+    "start_chunk": 10983
+  },
+  {
+    "node_id": "5.1",
+    "parent_id": "5",
+    "level": 2,
+    "title": "Chapter 22: Preoperative Evaluation and Postoperative Management",
+    "start_chunk": 10983
+  },
+  {
+    "node_id": "5.2",
+    "parent_id": "5",
+    "level": 2,
+    "title": "Chapter 23: Gynecologic Endoscopy",
+    "start_chunk": 12047
+  },
+  {
+    "node_id": "5.3",
+    "parent_id": "5",
+    "level": 2,
+    "title": "Chapter 24: Hysterectomy",
+    "start_chunk": 12794
+  },
+  {
+    "node_id": "5.4",
+    "parent_id": "5",
+    "level": 2,
+    "title": "Chapter 25: Robotic Operations",
+    "start_chunk": 13168
+  },
+  {
+    "node_id": "6",
+    "parent_id": null,
+    "level": 1,
+    "title": "Section VI Urogynecology and Pelvic Reconstructive Surgery",
+    "start_chunk": 13416
+  },
+  {
+    "node_id": "6.1",
+    "parent_id": "6",
+    "level": 2,
+    "title": "Chapter 26: Lower Urinary Tract Disorders",
+    "start_chunk": 13416
+  },
+  {
+    "node_id": "6.2",
+    "parent_id": "6",
+    "level": 2,
+    "title": "Chapter 27: Pelvic Organ Prolapse",
+    "start_chunk": 14006
+  },
+  {
+    "node_id": "6.3",
+    "parent_id": "6",
+    "level": 2,
+    "title": "Chapter 28: Anorectal Dysfunction",
+    "start_chunk": 14463
+  },
+  {
+    "node_id": "7",
+    "parent_id": null,
+    "level": 1,
+    "title": "Section VII Reproductive Endocrinology",
+    "start_chunk": 15177
+  },
+  {
+    "node_id": "7.1",
+    "parent_id": "7",
+    "level": 2,
+    "title": "Chapter 29: Puberty",
+    "start_chunk": 15177
+  },
+  {
+    "node_id": "7.2",
+    "parent_id": "7",
+    "level": 2,
+    "title": "Chapter 30: Amenorrhea",
+    "start_chunk": 15722
+  },
+  {
+    "node_id": "7.3",
+    "parent_id": "7",
+    "level": 2,
+    "title": "Chapter 31: Endocrine Disorders",
+    "start_chunk": 16271
+  },
+  {
+    "node_id": "7.4",
+    "parent_id": "7",
+    "level": 2,
+    "title": "Chapter 32: Infertility and Assisted Reproductive Technology",
+    "start_chunk": 17545
+  },
+  {
+    "node_id": "7.5",
+    "parent_id": "7",
+    "level": 2,
+    "title": "Chapter 33: Recurrent Pregnancy Loss",
+    "start_chunk": 18680
+  },
+  {
+    "node_id": "7.6",
+    "parent_id": "7",
+    "level": 2,
+    "title": "Chapter 34: Menopause",
+    "start_chunk": 19873
+  },
+  {
+    "node_id": "8",
+    "parent_id": null,
+    "level": 1,
+    "title": "Section VIII Gynecologic Oncology",
+    "start_chunk": 20129
+  },
+  {
+    "node_id": "8.1",
+    "parent_id": "8",
+    "level": 2,
+    "title": "Chapter 35: Uterine Cancer",
+    "start_chunk": 20129
+  },
+  {
+    "node_id": "8.2",
+    "parent_id": "8",
+    "level": 2,
+    "title": "Chapter 36: Cervical and Vaginal Cancer",
+    "start_chunk": 21298
+  },
+  {
+    "node_id": "8.3",
+    "parent_id": "8",
+    "level": 2,
+    "title": "Chapter 37: Ovarian, Fallopian Tube, and Peritoneal Cancer",
+    "start_chunk": 22065
+  },
+  {
+    "node_id": "8.4",
+    "parent_id": "8",
+    "level": 2,
+    "title": "Chapter 38: Vulvar Cancer",
+    "start_chunk": 23560
+  },
+  {
+    "node_id": "8.5",
+    "parent_id": "8",
+    "level": 2,
+    "title": "Chapter 39: Gestational Trophoblastic Disease",
+    "start_chunk": 24254
+  },
+  {
+    "node_id": "8.6",
+    "parent_id": "8",
+    "level": 2,
+    "title": "Chapter 40: Breast Cancer",
+    "start_chunk": 24590
+  }
+]

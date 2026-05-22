@@ -1,0 +1,443 @@
+[
+  {
+    "node_id": "1",
+    "parent_id": null,
+    "level": 0,
+    "title": "Preface",
+    "start_chunk": 0
+  },
+  {
+    "node_id": "2",
+    "parent_id": null,
+    "level": 1,
+    "title": "PART 1: THE CLINICAL METHOD OF NEUROLOGY",
+    "start_chunk": 14
+  },
+  {
+    "node_id": "2.1",
+    "parent_id": "2",
+    "level": 1,
+    "title": "Approach to the Patient With Neurologic Disease",
+    "start_chunk": 14
+  },
+  {
+    "node_id": "2.2",
+    "parent_id": "2",
+    "level": 1,
+    "title": "Diagnostic Testing in Neurologic Disease",
+    "start_chunk": 138
+  },
+  {
+    "node_id": "3",
+    "parent_id": null,
+    "level": 0,
+    "title": "PART 2: CARDINAL MANIFESTATIONS OF NEUROLOGIC DISEASE",
+    "start_chunk": 401
+  },
+  {
+    "node_id": "3.1",
+    "parent_id": "3",
+    "level": 2,
+    "title": "SECTION 1 Disorders of Motility",
+    "start_chunk": 402
+  },
+  {
+    "node_id": "3.1.1",
+    "parent_id": "3.1",
+    "level": 3,
+    "title": "Paralysis and Weakness",
+    "start_chunk": 410
+  },
+  {
+    "node_id": "3.1.2",
+    "parent_id": "3.1",
+    "level": 3,
+    "title": "Disorders of Movement and Posture",
+    "start_chunk": 403
+  },
+  {
+    "node_id": "3.1.3",
+    "parent_id": "3.1",
+    "level": 3,
+    "title": "Ataxia and Disorders of Cerebellar Function",
+    "start_chunk": 404
+  },
+  {
+    "node_id": "3.1.4",
+    "parent_id": "3.1",
+    "level": 3,
+    "title": "Disorders of Stance and Gait",
+    "start_chunk": 405
+  },
+  {
+    "node_id": "3.2",
+    "parent_id": "3",
+    "level": 2,
+    "title": "SECTION 2 Pain and Disorders of Somatic Sensation",
+    "start_chunk": 1239
+  },
+  {
+    "node_id": "3.2.1",
+    "parent_id": "3.2",
+    "level": 3,
+    "title": "Pain",
+    "start_chunk": 1240
+  },
+  {
+    "node_id": "3.2.2",
+    "parent_id": "3.2",
+    "level": 3,
+    "title": "Disorders of Non-Painful Somatic Sensation",
+    "start_chunk": 1237
+  },
+  {
+    "node_id": "3.2.3",
+    "parent_id": "3.2",
+    "level": 3,
+    "title": "Headache and Other Craniofacial Pains",
+    "start_chunk": 1802
+  },
+  {
+    "node_id": "3.2.4",
+    "parent_id": "3.2",
+    "level": 3,
+    "title": "Pain in the Back, Neck, and Extremities",
+    "start_chunk": 1238
+  },
+  {
+    "node_id": "3.3",
+    "parent_id": "3",
+    "level": 2,
+    "title": "SECTION 3 Disorders of the Special Senses",
+    "start_chunk": 2234
+  },
+  {
+    "node_id": "3.3.1",
+    "parent_id": "3.3",
+    "level": 3,
+    "title": "Disorders of Smell and Taste",
+    "start_chunk": 2240
+  },
+  {
+    "node_id": "3.3.2",
+    "parent_id": "3.3",
+    "level": 3,
+    "title": "Disturbances of Vision",
+    "start_chunk": 2236
+  },
+  {
+    "node_id": "3.3.3",
+    "parent_id": "3.3",
+    "level": 3,
+    "title": "Disorders of Ocular Movement and Pupillary Function",
+    "start_chunk": 2237
+  },
+  {
+    "node_id": "3.3.4",
+    "parent_id": "3.3",
+    "level": 3,
+    "title": "Deafness, Dizziness, and Disorders of Equilibrium",
+    "start_chunk": 2238
+  },
+  {
+    "node_id": "3.4",
+    "parent_id": "3",
+    "level": 2,
+    "title": "SECTION 4 Epilepsy and Disorders of Consciousness",
+    "start_chunk": 3083
+  },
+  {
+    "node_id": "3.4.1",
+    "parent_id": "3.4",
+    "level": 3,
+    "title": "Epilepsy and Other Seizure Disorders",
+    "start_chunk": 3084
+  },
+  {
+    "node_id": "3.4.2",
+    "parent_id": "3.4",
+    "level": 3,
+    "title": "Coma and Related Disorders of Consciousness",
+    "start_chunk": 3083
+  },
+  {
+    "node_id": "3.4.3",
+    "parent_id": "3.4",
+    "level": 3,
+    "title": "Faintness and Syncope",
+    "start_chunk": 3793
+  },
+  {
+    "node_id": "3.4.4",
+    "parent_id": "3.4",
+    "level": 3,
+    "title": "Sleep and Its Abnormalities",
+    "start_chunk": 3942
+  },
+  {
+    "node_id": "3.5",
+    "parent_id": "3",
+    "level": 2,
+    "title": "SECTION 5 Derangements of Intellect, Behavior, and Language Caused by Diffuse and Focal Cerebral Disease",
+    "start_chunk": 4207
+  },
+  {
+    "node_id": "3.5.1",
+    "parent_id": "3.5",
+    "level": 3,
+    "title": "Delirium and Other Acute Confusional States",
+    "start_chunk": 4224
+  },
+  {
+    "node_id": "3.5.2",
+    "parent_id": "3.5",
+    "level": 3,
+    "title": "Dementia, the Amnesic Syndrome, and the Neurology of Intelligence and Memory",
+    "start_chunk": 4209
+  },
+  {
+    "node_id": "3.5.3",
+    "parent_id": "3.5",
+    "level": 3,
+    "title": "Neurologic Disorders Caused by Lesions in Specific Parts of the Cerebrum",
+    "start_chunk": 4210
+  },
+  {
+    "node_id": "3.5.4",
+    "parent_id": "3.5",
+    "level": 3,
+    "title": "Disorders of Speech and Language",
+    "start_chunk": 4211
+  },
+  {
+    "node_id": "3.6",
+    "parent_id": "3",
+    "level": 2,
+    "title": "SECTION 6 Disorders of Energy, Mood, and Autonomic and Endocrine Functions",
+    "start_chunk": 5247
+  },
+  {
+    "node_id": "3.6.1",
+    "parent_id": "3.6",
+    "level": 3,
+    "title": "Fatigue, Asthenia, Anxiety, and Depression",
+    "start_chunk": 5249
+  },
+  {
+    "node_id": "3.6.2",
+    "parent_id": "3.6",
+    "level": 3,
+    "title": "The Limbic Lobes and the Neurology of Emotion",
+    "start_chunk": 5250
+  },
+  {
+    "node_id": "3.6.3",
+    "parent_id": "3.6",
+    "level": 3,
+    "title": "Disorders of the Autonomic Nervous System, Respiration, and Swallowing",
+    "start_chunk": 5251
+  },
+  {
+    "node_id": "3.6.4",
+    "parent_id": "3.6",
+    "level": 3,
+    "title": "The Hypothalamus and Neuroendocrine Disorders",
+    "start_chunk": 5252
+  },
+  {
+    "node_id": "4",
+    "parent_id": null,
+    "level": 0,
+    "title": "PART 3: GROWTH AND DEVELOPMENT OF THE NERVOUS SYSTEM AND THE NEUROLOGY OF AGING",
+    "start_chunk": 6323
+  },
+  {
+    "node_id": "4.1",
+    "parent_id": "4",
+    "level": 1,
+    "title": "Normal Development and Deviations in Development of the Nervous System",
+    "start_chunk": 6323
+  },
+  {
+    "node_id": "4.2",
+    "parent_id": "4",
+    "level": 1,
+    "title": "The Neurology of Aging",
+    "start_chunk": 6324
+  },
+  {
+    "node_id": "5",
+    "parent_id": null,
+    "level": 0,
+    "title": "PART 4: MAJOR CATEGORIES OF NEUROLOGIC DISEASE",
+    "start_chunk": 6600
+  },
+  {
+    "node_id": "5.1",
+    "parent_id": "5",
+    "level": 1,
+    "title": "Disturbances of Cerebrospinal Fluid, Including Hydrocephalus, Pseudotumor Cerebri, and Low-Pressure Syndromes",
+    "start_chunk": 6650
+  },
+  {
+    "node_id": "5.2",
+    "parent_id": "5",
+    "level": 1,
+    "title": "Intracranial Neoplasms and Paraneoplastic Disorders",
+    "start_chunk": 6900
+  },
+  {
+    "node_id": "5.3",
+    "parent_id": "5",
+    "level": 1,
+    "title": "Bacterial, Fungal, Spirochetal, and Parasitic Infections of the Nervous System",
+    "start_chunk": 7375
+  },
+  {
+    "node_id": "5.4",
+    "parent_id": "5",
+    "level": 1,
+    "title": "Viral Infections of the Nervous System and Prion Diseases",
+    "start_chunk": 8250
+  },
+  {
+    "node_id": "5.5",
+    "parent_id": "5",
+    "level": 1,
+    "title": "Stroke and Cerebrovascular Diseases",
+    "start_chunk": 8600
+  },
+  {
+    "node_id": "5.6",
+    "parent_id": "5",
+    "level": 1,
+    "title": "Craniocerebral Trauma",
+    "start_chunk": 9200
+  },
+  {
+    "node_id": "5.7",
+    "parent_id": "5",
+    "level": 1,
+    "title": "Multiple Sclerosis and Other Inflammatory Demyelinating Diseases",
+    "start_chunk": 9600
+  },
+  {
+    "node_id": "5.8",
+    "parent_id": "5",
+    "level": 1,
+    "title": "Inherited Metabolic Diseases of the Nervous System",
+    "start_chunk": 10004
+  },
+  {
+    "node_id": "5.9",
+    "parent_id": "5",
+    "level": 1,
+    "title": "Developmental Diseases of the Nervous System",
+    "start_chunk": 10600
+  },
+  {
+    "node_id": "5.10",
+    "parent_id": "5",
+    "level": 1,
+    "title": "Degenerative Diseases of the Nervous System",
+    "start_chunk": 11320
+  },
+  {
+    "node_id": "5.11",
+    "parent_id": "5",
+    "level": 1,
+    "title": "The Acquired Metabolic Disorders of the Nervous System",
+    "start_chunk": 12241
+  },
+  {
+    "node_id": "5.12",
+    "parent_id": "5",
+    "level": 1,
+    "title": "Diseases of the Nervous System Caused by Nutritional Deficiency",
+    "start_chunk": 12867
+  },
+  {
+    "node_id": "5.13",
+    "parent_id": "5",
+    "level": 1,
+    "title": "Disorders of the Nervous System Caused by Alcohol, Drugs, Toxins, and Chemical Agents",
+    "start_chunk": 13200
+  },
+  {
+    "node_id": "6",
+    "parent_id": null,
+    "level": 0,
+    "title": "PART 5: DISEASES OF SPINAL CORD, PERIPHERAL NERVE, AND MUSCLE",
+    "start_chunk": 13600
+  },
+  {
+    "node_id": "6.1",
+    "parent_id": "6",
+    "level": 1,
+    "title": "Diseases of the Spinal Cord",
+    "start_chunk": 13700
+  },
+  {
+    "node_id": "6.2",
+    "parent_id": "6",
+    "level": 1,
+    "title": "Diseases of the Peripheral Nerves",
+    "start_chunk": 14200
+  },
+  {
+    "node_id": "6.3",
+    "parent_id": "6",
+    "level": 1,
+    "title": "Diseases of the Cranial Nerves",
+    "start_chunk": 15200
+  },
+  {
+    "node_id": "6.4",
+    "parent_id": "6",
+    "level": 1,
+    "title": "Diseases of Muscle",
+    "start_chunk": 15500
+  },
+  {
+    "node_id": "6.5",
+    "parent_id": "6",
+    "level": 1,
+    "title": "Disorders of the Neuromuscular Junction, Myotonias, and Persistent Muscle Fiber Activity",
+    "start_chunk": 16274
+  },
+  {
+    "node_id": "7",
+    "parent_id": null,
+    "level": 0,
+    "title": "PART 6: PSYCHIATRIC DISORDERS",
+    "start_chunk": 16420
+  },
+  {
+    "node_id": "7.1",
+    "parent_id": "7",
+    "level": 1,
+    "title": "Anxiety Disorders, Hysteria, and Personality Disorders",
+    "start_chunk": 16495
+  },
+  {
+    "node_id": "7.2",
+    "parent_id": "7",
+    "level": 1,
+    "title": "Depression and Bipolar Disease",
+    "start_chunk": 16600
+  },
+  {
+    "node_id": "7.3",
+    "parent_id": "7",
+    "level": 1,
+    "title": "Schizophrenia, Delusional, and Paranoid States",
+    "start_chunk": 16803
+  },
+  {
+    "node_id": "8",
+    "parent_id": null,
+    "level": 0,
+    "title": "Index",
+    "start_chunk": 16803
+  }
+]

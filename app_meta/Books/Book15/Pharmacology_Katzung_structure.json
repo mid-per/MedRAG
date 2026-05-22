@@ -1,0 +1,548 @@
+[
+  {
+    "node_id": "0.1",
+    "parent_id": null,
+    "level": 0,
+    "title": "Schedule of Controlled Drugs",
+    "start_chunk": 0
+  },
+  {
+    "node_id": "0.2",
+    "parent_id": null,
+    "level": 0,
+    "title": "Section I Basic Principles",
+    "start_chunk": 19
+  },
+  {
+    "node_id": "1",
+    "parent_id": "0.2",
+    "level": 1,
+    "title": "1. Introduction: The Nature of Drugs & Drug Development & Regulation",
+    "start_chunk": 19
+  },
+  {
+    "node_id": "2",
+    "parent_id": "0.2",
+    "level": 1,
+    "title": "2. Drug Receptors & Pharmacodynamics",
+    "start_chunk": 219
+  },
+  {
+    "node_id": "3",
+    "parent_id": "0.2",
+    "level": 1,
+    "title": "3. Pharmacokinetics & Pharmacodynamics: Rational Dosing & the Time Course of Drug Action",
+    "start_chunk": 417
+  },
+  {
+    "node_id": "4",
+    "parent_id": "0.2",
+    "level": 1,
+    "title": "4. Drug Biotransformation",
+    "start_chunk": 585
+  },
+  {
+    "node_id": "5",
+    "parent_id": "0.2",
+    "level": 1,
+    "title": "5. Pharmacogenomics",
+    "start_chunk": 731
+  },
+  {
+    "node_id": "0.3",
+    "parent_id": null,
+    "level": 0,
+    "title": "Section II Autonomic Drugs",
+    "start_chunk": 839
+  },
+  {
+    "node_id": "6",
+    "parent_id": "0.3",
+    "level": 1,
+    "title": "6. Introduction to Autonomic Pharmacology",
+    "start_chunk": 839
+  },
+  {
+    "node_id": "7",
+    "parent_id": "0.3",
+    "level": 1,
+    "title": "7. Cholinoceptor-Activating & Cholinesterase-Inhibiting Drugs",
+    "start_chunk": 955
+  },
+  {
+    "node_id": "8",
+    "parent_id": "0.3",
+    "level": 1,
+    "title": "8. Cholinoceptor-Blocking Drugs",
+    "start_chunk": 1152
+  },
+  {
+    "node_id": "9",
+    "parent_id": "0.3",
+    "level": 1,
+    "title": "9. Adrenoceptor Agonists & Sympathomimetic Drugs",
+    "start_chunk": 1342
+  },
+  {
+    "node_id": "10",
+    "parent_id": "0.3",
+    "level": 1,
+    "title": "10. Adrenoceptor Antagonist Drugs",
+    "start_chunk": 1514
+  },
+  {
+    "node_id": "0.4",
+    "parent_id": null,
+    "level": 0,
+    "title": "Section III Cardiovascular-Renal Drugs",
+    "start_chunk": 1670
+  },
+  {
+    "node_id": "11",
+    "parent_id": "0.4",
+    "level": 1,
+    "title": "11. Antihypertensive Agents",
+    "start_chunk": 1670
+  },
+  {
+    "node_id": "12",
+    "parent_id": "0.4",
+    "level": 1,
+    "title": "12. Vasodilators & the Treatment of Angina Pectoris",
+    "start_chunk": 1920
+  },
+  {
+    "node_id": "13",
+    "parent_id": "0.4",
+    "level": 1,
+    "title": "13. Drugs Used in Heart Failure",
+    "start_chunk": 2139
+  },
+  {
+    "node_id": "14",
+    "parent_id": "0.4",
+    "level": 1,
+    "title": "14. Agents Used in Cardiac Arrhythmias",
+    "start_chunk": 2318
+  },
+  {
+    "node_id": "15",
+    "parent_id": "0.4",
+    "level": 1,
+    "title": "15. Diuretic Agents",
+    "start_chunk": 2550
+  },
+  {
+    "node_id": "0.5",
+    "parent_id": null,
+    "level": 0,
+    "title": "Section IV Drugs with Important Actions on Smooth Muscle",
+    "start_chunk": 2840
+  },
+  {
+    "node_id": "16",
+    "parent_id": "0.5",
+    "level": 1,
+    "title": "16. Histamine, Serotonin, & the Ergot Alkaloids",
+    "start_chunk": 2840
+  },
+  {
+    "node_id": "17",
+    "parent_id": "0.5",
+    "level": 1,
+    "title": "17. Vasoactive Peptides",
+    "start_chunk": 3141
+  },
+  {
+    "node_id": "18",
+    "parent_id": "0.5",
+    "level": 1,
+    "title": "18. The Eicosanoids: Prostaglandins, Thromboxanes, Leukotrienes, & Related Compounds",
+    "start_chunk": 3429
+  },
+  {
+    "node_id": "19",
+    "parent_id": "0.5",
+    "level": 1,
+    "title": "19. Nitric Oxide",
+    "start_chunk": 3553
+  },
+  {
+    "node_id": "20",
+    "parent_id": "0.5",
+    "level": 1,
+    "title": "20. Drugs Used in Asthma",
+    "start_chunk": 3612
+  },
+  {
+    "node_id": "0.6",
+    "parent_id": null,
+    "level": 0,
+    "title": "Section V Drugs That Act in the Central Nervous System",
+    "start_chunk": 3812
+  },
+  {
+    "node_id": "21",
+    "parent_id": "0.6",
+    "level": 1,
+    "title": "21. Introduction to the Pharmacology of CNS Drugs",
+    "start_chunk": 3812
+  },
+  {
+    "node_id": "22",
+    "parent_id": "0.6",
+    "level": 1,
+    "title": "22. Sedative-Hypnotic Drugs",
+    "start_chunk": 3907
+  },
+  {
+    "node_id": "23",
+    "parent_id": "0.6",
+    "level": 1,
+    "title": "23. The Alcohols",
+    "start_chunk": 4047
+  },
+  {
+    "node_id": "24",
+    "parent_id": "0.6",
+    "level": 1,
+    "title": "24. Antiseizure Drugs",
+    "start_chunk": 4202
+  },
+  {
+    "node_id": "25",
+    "parent_id": "0.6",
+    "level": 1,
+    "title": "25. General Anesthetics",
+    "start_chunk": 4415
+  },
+  {
+    "node_id": "26",
+    "parent_id": "0.6",
+    "level": 1,
+    "title": "26. Local Anesthetics",
+    "start_chunk": 4636
+  },
+  {
+    "node_id": "27",
+    "parent_id": "0.6",
+    "level": 1,
+    "title": "27. Skeletal Muscle Relaxants",
+    "start_chunk": 4760
+  },
+  {
+    "node_id": "28",
+    "parent_id": "0.6",
+    "level": 1,
+    "title": "28. Pharmacologic Management of Parkinsonism & Other Movement Disorders",
+    "start_chunk": 4961
+  },
+  {
+    "node_id": "29",
+    "parent_id": "0.6",
+    "level": 1,
+    "title": "29. Antipsychotic Agents & Lithium",
+    "start_chunk": 5182
+  },
+  {
+    "node_id": "30",
+    "parent_id": "0.6",
+    "level": 1,
+    "title": "30. Antidepressant Agents",
+    "start_chunk": 5438
+  },
+  {
+    "node_id": "31",
+    "parent_id": "0.6",
+    "level": 1,
+    "title": "31. Opioid Agonists & Antagonists",
+    "start_chunk": 5710
+  },
+  {
+    "node_id": "32",
+    "parent_id": "0.6",
+    "level": 1,
+    "title": "32. Drugs of Abuse",
+    "start_chunk": 5989
+  },
+  {
+    "node_id": "0.7",
+    "parent_id": null,
+    "level": 0,
+    "title": "Section VI Drugs Used to Treat Diseases of the Blood, Inflammation, & Gout",
+    "start_chunk": 6109
+  },
+  {
+    "node_id": "33",
+    "parent_id": "0.7",
+    "level": 1,
+    "title": "33. Agents Used in Cytopenias; Hematopoietic Growth Factors",
+    "start_chunk": 6110
+  },
+  {
+    "node_id": "34",
+    "parent_id": "0.7",
+    "level": 1,
+    "title": "34. Drugs Used in Disorders of Coagulation",
+    "start_chunk": 6267
+  },
+  {
+    "node_id": "35",
+    "parent_id": "0.7",
+    "level": 1,
+    "title": "35. Agents Used in Dyslipidemia",
+    "start_chunk": 6440
+  },
+  {
+    "node_id": "36",
+    "parent_id": "0.7",
+    "level": 1,
+    "title": "36. Nonsteroidal Anti-Inflammatory Drugs, Disease-Modifying Antirheumatic Drugs, Nonopioid Analgesics, & Drugs Used in Gout",
+    "start_chunk": 6604
+  },
+  {
+    "node_id": "0.8",
+    "parent_id": null,
+    "level": 0,
+    "title": "Section VII Endocrine Drugs",
+    "start_chunk": 7040
+  },
+  {
+    "node_id": "37",
+    "parent_id": "0.8",
+    "level": 1,
+    "title": "37. Hypothalamic & Pituitary Hormones",
+    "start_chunk": 7040
+  },
+  {
+    "node_id": "38",
+    "parent_id": "0.8",
+    "level": 1,
+    "title": "38. Thyroid & Antithyroid Drugs",
+    "start_chunk": 7257
+  },
+  {
+    "node_id": "39",
+    "parent_id": "0.8",
+    "level": 1,
+    "title": "39. Adrenocorticosteroids & Adrenocortical Antagonists",
+    "start_chunk": 7448
+  },
+  {
+    "node_id": "40",
+    "parent_id": "0.8",
+    "level": 1,
+    "title": "40. The Gonadal Hormones & Inhibitors",
+    "start_chunk": 7652
+  },
+  {
+    "node_id": "41",
+    "parent_id": "0.8",
+    "level": 1,
+    "title": "41. Pancreatic Hormones & Antidiabetic Drugs",
+    "start_chunk": 8060
+  },
+  {
+    "node_id": "42",
+    "parent_id": "0.8",
+    "level": 1,
+    "title": "42. Agents That Affect Bone Mineral Homeostasis",
+    "start_chunk": 8333
+  },
+  {
+    "node_id": "0.9",
+    "parent_id": null,
+    "level": 0,
+    "title": "Section VIII Chemotherapeutic Drugs",
+    "start_chunk": 8488
+  },
+  {
+    "node_id": "43",
+    "parent_id": "0.9",
+    "level": 1,
+    "title": "43. Beta-Lactam & Other Cell Wall- & Membrane-Active Antibiotics",
+    "start_chunk": 8488
+  },
+  {
+    "node_id": "44",
+    "parent_id": "0.9",
+    "level": 1,
+    "title": "44. Tetracyclines, Macrolides, Clindamycin, Chloramphenicol, Streptogramins, & Oxazolidinones",
+    "start_chunk": 8674
+  },
+  {
+    "node_id": "45",
+    "parent_id": "0.9",
+    "level": 1,
+    "title": "45. Aminoglycosides & Spectinomycin",
+    "start_chunk": 8794
+  },
+  {
+    "node_id": "46",
+    "parent_id": "0.9",
+    "level": 1,
+    "title": "46. Sulfonamides, Trimethoprim, & Quinolones",
+    "start_chunk": 8903
+  },
+  {
+    "node_id": "47",
+    "parent_id": "0.9",
+    "level": 1,
+    "title": "47. Antimycobacterial Drugs",
+    "start_chunk": 9041
+  },
+  {
+    "node_id": "48",
+    "parent_id": "0.9",
+    "level": 1,
+    "title": "48. Antifungal Agents",
+    "start_chunk": 9106
+  },
+  {
+    "node_id": "49",
+    "parent_id": "0.9",
+    "level": 1,
+    "title": "49. Antiviral Agents",
+    "start_chunk": 9211
+  },
+  {
+    "node_id": "50",
+    "parent_id": "0.9",
+    "level": 1,
+    "title": "50. Miscellaneous Antimicrobial Agents; Disinfectants, Antiseptics, & Sterilants",
+    "start_chunk": 9554
+  },
+  {
+    "node_id": "51",
+    "parent_id": "0.9",
+    "level": 1,
+    "title": "51. Clinical Use of Antimicrobial Agents",
+    "start_chunk": 9653
+  },
+  {
+    "node_id": "52",
+    "parent_id": "0.9",
+    "level": 1,
+    "title": "52. Antiprotozoal Drugs",
+    "start_chunk": 9814
+  },
+  {
+    "node_id": "53",
+    "parent_id": "0.9",
+    "level": 1,
+    "title": "53. Clinical Pharmacology of the Antihelminthic Drugs",
+    "start_chunk": 10105
+  },
+  {
+    "node_id": "54",
+    "parent_id": "0.9",
+    "level": 1,
+    "title": "54. Cancer Chemotherapy",
+    "start_chunk": 10266
+  },
+  {
+    "node_id": "55",
+    "parent_id": "0.9",
+    "level": 1,
+    "title": "55. Immunopharmacology",
+    "start_chunk": 10518
+  },
+  {
+    "node_id": "0.10",
+    "parent_id": null,
+    "level": 0,
+    "title": "Section IX Toxicology",
+    "start_chunk": 10761
+  },
+  {
+    "node_id": "56",
+    "parent_id": "0.10",
+    "level": 1,
+    "title": "56. Introduction to Toxicology: Occupational & Environmental",
+    "start_chunk": 10761
+  },
+  {
+    "node_id": "57",
+    "parent_id": "0.10",
+    "level": 1,
+    "title": "57. Heavy Metal Intoxication & Chelators",
+    "start_chunk": 10948
+  },
+  {
+    "node_id": "58",
+    "parent_id": "0.10",
+    "level": 1,
+    "title": "58. Management of the Poisoned Patient",
+    "start_chunk": 11105
+  },
+  {
+    "node_id": "0.11",
+    "parent_id": null,
+    "level": 0,
+    "title": "Section X Special Topics",
+    "start_chunk": 11249
+  },
+  {
+    "node_id": "59",
+    "parent_id": "0.11",
+    "level": 1,
+    "title": "59. Special Aspects of Perinatal & Pediatric Pharmacology",
+    "start_chunk": 11249
+  },
+  {
+    "node_id": "60",
+    "parent_id": "0.11",
+    "level": 1,
+    "title": "60. Special Aspects of Geriatric Pharmacology",
+    "start_chunk": 11348
+  },
+  {
+    "node_id": "61",
+    "parent_id": "0.11",
+    "level": 1,
+    "title": "61. Dermatologic Pharmacology",
+    "start_chunk": 11479
+  },
+  {
+    "node_id": "62",
+    "parent_id": "0.11",
+    "level": 1,
+    "title": "62. Drugs Used in the Treatment of Gastrointestinal Diseases",
+    "start_chunk": 11706
+  },
+  {
+    "node_id": "63",
+    "parent_id": "0.11",
+    "level": 1,
+    "title": "63. Therapeutic & Toxic Potential of Over-the-Counter Agents",
+    "start_chunk": 12128
+  },
+  {
+    "node_id": "64",
+    "parent_id": "0.11",
+    "level": 1,
+    "title": "64. Dietary Supplements & Herbal Medications",
+    "start_chunk": 12278
+  },
+  {
+    "node_id": "65",
+    "parent_id": "0.11",
+    "level": 1,
+    "title": "65. Rational Prescribing & Prescription Writing",
+    "start_chunk": 12458
+  },
+  {
+    "node_id": "66",
+    "parent_id": "0.11",
+    "level": 1,
+    "title": "66. Important Drug Interactions & Their Mechanisms",
+    "start_chunk": 12572
+  },
+  {
+    "node_id": "67",
+    "parent_id": null,
+    "level": 1,
+    "title": "Appendix: Vaccines, Immune Globulins, & Other Complex Biologic Products",
+    "start_chunk": 12763
+  }
+]
